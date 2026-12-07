@@ -1,5 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
+import { selectAffiliateOffer } from "../src/lib/affiliateOffer.mjs";
 import {
   getFreshModelAffiliateOffers,
   selectModelAffiliateOffers,
@@ -16,11 +17,11 @@ function offer({
   modelId = "tcl-55c6k",
   rank = 1,
   entityId = "onkron-tm6",
+  pathname = `/card/kronshteyn-${entityId}/123`,
   placementId = `model-${modelId}-r0${rank}-${entityId}`,
   vid = `krepitvmodel${modelId.replaceAll("-", "")}r0${rank}${entityId.replaceAll("-", "")}`,
 } = {}) {
   const clid = "12345678";
-  const pathname = `/card/kronshteyn-${entityId}/123`;
   const destination = new URL(`https://market.yandex.ru${pathname}`);
   destination.searchParams.set("clid", clid);
   destination.searchParams.set("vid", vid);
@@ -82,6 +83,20 @@ test("model parser возвращает только placements запрошен
   assert.ok(parsed.every((item) => item.model_id === "tcl-55c6k"));
   assert.deepEqual(parsed.map((item) => item.rank), [2, 1]);
   assert.ok(parsed.every((item) => item.id === item.placement_id));
+});
+
+test("карточка продавца Holder на 42″ не предлагается для TCL 43P7L при смене ранга и в монтажном комплекте", () => {
+  const modelId = "tcl-43p7l";
+  const entityId = "holder-lcds-5066";
+  const pathname = "/card/kronshteyn-dlya-televizora-holder-lcds-5066-chernyy-22-42-maks30kg-nastennyy-povorot-i-naklon/103193855557";
+  for (const rank of [1, 2, 3]) {
+    const listing = offer({ modelId, entityId, pathname, rank });
+    assert.deepEqual(getFreshModelAffiliateOffers(snapshot([listing]), { modelId, now }), []);
+  }
+  const listing = offer({ modelId, entityId, pathname }).offer;
+  const identity = { entityId, entityKind: "mount", pagePath: "/kronshteyny/holder-lcds-5066/" };
+  assert.equal(selectAffiliateOffer([listing], { ...identity, modelId }, { now }), null);
+  assert.equal(selectAffiliateOffer([listing], identity, { now }), listing);
 });
 
 test("model parser fail-closed отклоняет коллизии и неверную привязку", () => {

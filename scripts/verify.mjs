@@ -4,6 +4,7 @@ import { isDeepStrictEqual } from "node:util";
 import { fileURLToPath } from "node:url";
 import { validateCoverageManifest } from "./catalog/coverage-lib.mjs";
 import { validateMarketModelPages } from "./catalog/market-model-page-lib.mjs";
+import { isMarketOfferExcludedForModel } from "../web/src/lib/affiliateOffer.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const docs = path.join(root, "docs");
@@ -1674,6 +1675,12 @@ for (const placement of modelAffiliateSnapshot.placements.filter(
     }
     continue;
   }
+  if (isMarketOfferExcludedForModel(placement.offer, placement.model_id)) {
+    if (exactLinks.length !== 0) {
+      throw new Error(`На странице виден исключённый CTA: ${placement.placement_id}`);
+    }
+    continue;
+  }
   if (
     exactLinks.length !== 1
     || decodeHtmlAttribute(matchAttribute(exactLinks[0], "href")) !== placement.offer.affiliate_href
@@ -2457,13 +2464,18 @@ for (const href of ["/podbor/", "/modeli/", "/vesa/"]) {
 for (const model of models) {
   const route = `/modeli/${model.id}/`;
   const modelHtml = htmlByRoute.get(route);
-  const offerJumpCount = (modelHtml.match(/data-model-matches-jump="true"/g) ?? []).length;
+  const offerJumps = modelHtml.match(/<a\b[^>]*data-model-matches-jump="true"[^>]*>/gi) ?? [];
+  const jump = offerJumps[0];
+  const targetHref = matchAttribute(jump ?? "", "href");
+  const targetId = targetHref.startsWith("#") ? `id="${targetHref.slice(1)}"` : "";
   const offerTargetCount = (modelHtml.match(/id="podhodyashchie-kronshteyny"/g) ?? []).length;
   if (
-    offerJumpCount > 1 ||
+    offerJumps.length > 1 ||
     offerTargetCount !== 1 ||
-    (offerJumpCount === 1 &&
-      modelHtml.indexOf('data-model-matches-jump="true"') > modelHtml.indexOf('id="podhodyashchie-kronshteyny"'))
+    (jump &&
+      (!targetId ||
+        modelHtml.split(targetId).length !== 2 ||
+        modelHtml.indexOf(jump) > modelHtml.indexOf(targetId)))
   ) {
     throw new Error(`Ссылка на предложения и её цель не согласованы: ${route}`);
   }

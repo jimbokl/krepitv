@@ -267,6 +267,15 @@ article:has(> figure img[data-technical-image="true"]) > figure:has(img[data-tec
   grid-row: 1 / span 3;
   align-self: center;
 }
+
+[data-model-market-note] {
+  display: none;
+}
+
+#kronshteyny-na-markete:has(a[data-entity-id="kromax-flat-4"]) > [data-model-market-note] {
+  display: block;
+}
+
 article:has(> figure[data-editorial-scene="true"]) {
   display: grid;
   grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
@@ -481,8 +490,16 @@ article:has(> figure[data-editorial-scene="true"]) > figure[data-editorial-scene
   article:has(> figure[data-editorial-scene="true"]) { grid-template-columns: minmax(0, 1fr); }
   article:has(> figure img[data-technical-image="true"]) > figure:has(img[data-technical-image="true"]) {
     grid-column: 1;
-    grid-row: 4;
+    grid-row: var(--mobile-technical-image-row, 4);
     margin: 1rem 0;
+  }
+  article:has(> .model-market-jump) {
+    --mobile-technical-image-row: 5;
+  }
+  article:has(> .model-market-jump) > .model-market-jump {
+    grid-row: 4;
+    justify-self: start;
+    align-self: start;
   }
   article:has(> figure[data-editorial-scene="true"]) > figure[data-editorial-scene="true"] {
     grid-column: 1;
@@ -500,6 +517,15 @@ article:has(> figure[data-editorial-scene="true"]) > figure[data-editorial-scene
   }
   .seo-editorial-hero__intro p { margin-top: 0; }
   .seo-editorial-hero__image { height: clamp(14rem, 58vw, 26rem); }
+}
+
+@media (max-width: 374px) {
+  article:has(> .model-market-jump) {
+    padding-block-start: 1.75rem;
+  }
+  article:has(> .model-market-jump) > h1 {
+    font-size: 2.25rem;
+  }
 }
 
 @media (max-width: 650px) {

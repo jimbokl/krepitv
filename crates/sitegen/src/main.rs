@@ -2441,6 +2441,24 @@ fn model_page_body(
         .iter()
         .filter(|matched| matched.compatible && matched.fit_status == "conditional-fit")
         .count();
+    let market_tip = match tv.id.as_str() {
+        "tcl-55c6k" => Some("Перед покупкой сверьте винты с инструкцией своего телевизора."),
+        "tcl-43p7l" => Some(
+            "Для угла проверьте, хватит ли вылета поворотного кронштейна, чтобы экран не задевал стену.",
+        ),
+        "hisense-65u7s" => Some("Выбирайте кронштейн, рассчитанный на 65″."),
+        _ => None,
+    };
+    let show_market_route = market_tip.is_some() && verified_count > 0 && vesa_conflict.is_none();
+    static MARKET_OFFER_EXCLUSIONS: OnceLock<BTreeMap<String, Vec<String>>> = OnceLock::new();
+    let excluded_market_urls = MARKET_OFFER_EXCLUSIONS
+        .get_or_init(|| {
+            serde_json::from_str(include_str!(
+                "../../../data/affiliate/model-offer-exclusions.json"
+            ))
+            .expect("Исключения предложений должны быть корректным JSON")
+        })
+        .get(&tv.id);
     let compatible = matches
         .iter()
         .filter(|matched| matched.compatible)
@@ -2471,6 +2489,8 @@ fn model_page_body(
                 && placement.model_path == format!("/modeli/{}/", tv.id)
                 && (1..=3).contains(&placement.rank)
                 && placement.placement_id == placement.offer.id
+                && !excluded_market_urls
+                    .is_some_and(|urls| urls.contains(&placement.offer.market_source_url))
                 && vesa_conflict.is_none()
                 && is_publishable_affiliate_offer(&placement.offer, affiliate_now_seconds)
                 && matches.iter().any(|matched| {
@@ -2490,7 +2510,12 @@ fn model_page_body(
         })
         .collect::<Vec<_>>()
         .join("\n");
-    let affiliate_section_content = if affiliate_cards.is_empty() {
+    let affiliate_section_content = if affiliate_cards.is_empty() && show_market_route {
+        format!(
+            "<section class=\"border-b-2 border-ink py-8\"><h2 class=\"font-display text-3xl font-extrabold\">Предложения обновляются</h2><p class=\"mt-3 max-w-3xl text-muted\">Свежую точную карточку сейчас подтвердить не удалось. Подбор совместимости остаётся доступен без перехода в магазин.</p><a class=\"primary-button mt-5\" href=\"/podbor/?model={}\">Подобрать кронштейн по параметрам</a></section>",
+            escape_html(&tv.id),
+        )
+    } else if affiliate_cards.is_empty() {
         String::new()
     } else {
         format!(
@@ -2499,10 +2524,30 @@ fn model_page_body(
     };
     let affiliate_section =
         format!("<div data-model-offers-island=\"true\">{affiliate_section_content}</div>");
-    let model_intro = if vesa_conflict.is_some() {
-        "Официальные источники расходятся по расстоянию между отверстиями. Сначала измерьте VESA на своём телевизоре и сверьте инструкцию, затем выбирайте кронштейн. Ни один вариант ниже пока не подтверждён для этой модели."
+    let (early_offers, late_offers) = if show_market_route {
+        let market_note = if tv.id == "hisense-65u7s" {
+            "<p class=\"mt-6 border-l-2 border-action pl-4 text-sm leading-relaxed\" data-model-market-note=\"true\">В заголовке карточки KROMAX FLAT-4 на Маркете указан диапазон до 60″. Характеристики товара и <a class=\"font-semibold underline underline-offset-4\" href=\"https://www.kromax.ru/produce/tilt_frame/3462/\" rel=\"noreferrer\">паспорт производителя</a> указывают поддержку 65″.</p>"
+        } else {
+            ""
+        };
+        (
+            format!(
+                "<div id=\"kronshteyny-na-markete\" class=\"scroll-mt-24\">{market_note}{affiliate_section}</div>"
+            ),
+            String::new(),
+        )
     } else {
-        "Мы уже проверили размер крепления и вес этого телевизора. Ниже — кронштейны, которые подходят по паспортным данным. Стену и винты нужно проверить отдельно."
+        (String::new(), affiliate_section)
+    };
+    let model_intro = if vesa_conflict.is_some() {
+        "Официальные источники расходятся по расстоянию между отверстиями. Сначала измерьте VESA на своём телевизоре и сверьте инструкцию, затем выбирайте кронштейн. Ни один вариант ниже пока не подтверждён для этой модели.".to_string()
+    } else if let Some(tip) = market_tip {
+        format!(
+            "Размер крепления — {}×{} мм (VESA). {tip}",
+            tv.vesa_width_mm, tv.vesa_height_mm
+        )
+    } else {
+        "Мы уже проверили размер крепления и вес этого телевизора. Ниже — кронштейны, которые подходят по паспортным данным. Стену и винты нужно проверить отдельно.".to_string()
     };
     let mut context_candidates = vec![
         (
@@ -2559,7 +2604,9 @@ fn model_page_body(
             "<nav class=\"mt-5 border-y border-line\" aria-label=\"Связанные подборы\">{context_links}</nav>"
         )
     };
-    let offer_jump = if affiliate_cards.is_empty() || vesa_conflict.is_some() {
+    let offer_jump = if show_market_route {
+        "<a class=\"primary-button mt-5 model-market-jump\" data-model-matches-jump=\"true\" href=\"#kronshteyny-na-markete\">Посмотреть варианты ↓</a>".to_string()
+    } else if affiliate_cards.is_empty() || vesa_conflict.is_some() {
         String::new()
     } else {
         "<a class=\"primary-button mt-5\" data-model-matches-jump=\"true\" href=\"#podhodyashchie-kronshteyny\">Показать подходящие кронштейны ↓</a>".to_string()
@@ -2675,7 +2722,7 @@ fn model_page_body(
     };
 
     static_layout(&format!(
-        "<article class=\"mx-auto max-w-[1100px] px-5 py-12 sm:px-8\"><p class=\"font-mono text-xs uppercase text-action\">{model_stage_label} · {series} · {year}</p><h1 class=\"mt-3 font-display text-5xl font-extrabold sm:text-7xl\">Кронштейн для {title}</h1><p class=\"mt-5 max-w-3xl text-lg leading-relaxed text-muted\">{model_intro}</p>{commercial_section}{editorial_accountability}{technical_image}<dl class=\"mt-8 grid gap-4 border-y-2 border-ink py-6 sm:grid-cols-3\"><div><dt class=\"font-mono text-xs uppercase text-muted\">VESA</dt><dd class=\"mt-1 font-display text-2xl font-extrabold sm:text-3xl\">{vesa_fact}</dd></div><div><dt class=\"font-mono text-xs uppercase text-muted\">Диагональ</dt><dd class=\"mt-1 font-display text-3xl font-extrabold\">{diagonal}″</dd></div><div><dt class=\"font-mono text-xs uppercase text-muted\">{weight_label}</dt><dd class=\"mt-1 font-display text-3xl font-extrabold\">{weight} кг</dd><p class=\"mt-1 text-xs text-muted\">{weight_suffix}</p></div></dl><section class=\"grid gap-px border-b border-ink bg-ink md:grid-cols-3\" aria-label=\"Как проверена совместимость\"><article class=\"bg-paper p-5\"><p class=\"font-mono text-xs uppercase text-action\">01 · Отверстия</p><h2 class=\"mt-2 font-display text-2xl font-extrabold\">{vesa_proof_heading}</h2><p class=\"mt-3 text-sm leading-relaxed text-muted\">{vesa_proof}</p></article><article class=\"bg-paper p-5\"><p class=\"font-mono text-xs uppercase text-action\">02 · Нагрузка</p><h2 class=\"mt-2 font-display text-2xl font-extrabold\">Минимум {required_load:.2} кг</h2><p class=\"mt-3 text-sm leading-relaxed text-muted\">{weight_explanation} Номинальная нагрузка каждого показанного кронштейна не ниже этого порога.</p></article><article class=\"bg-paper p-5\"><p class=\"font-mono text-xs uppercase text-action\">03 · Результат</p><h2 class=\"mt-2 font-display text-2xl font-extrabold\">{result_heading}</h2><p class=\"mt-3 text-sm leading-relaxed text-muted\">{result_explanation}</p></article></section>{wall_mount_screws}{installation_kit_cta}{context_section}{affiliate_section}<section class=\"py-8\" id=\"podhodyashchie-kronshteyny\"><h2 class=\"font-display text-3xl font-extrabold\">{matches_heading}</h2><p class=\"mt-3 max-w-3xl text-muted\">{compatibility_lead}</p><div class=\"mt-5\">{compatible}</div></section><section class=\"border-t border-line py-8\"><h2 class=\"font-display text-3xl font-extrabold\">Размеры модели</h2><p class=\"mt-3 text-lg text-muted\">Серия {series}. {year_fact}. Корпус {width}×{height}×{depth} мм без подставки. Характеристики модели проверены {checked_at}.</p></section>{source_evidence}<section class=\"border-t border-line py-8\"><h2 class=\"font-display text-3xl font-extrabold\">Что сервис не подтверждает автоматически</h2><p class=\"mt-3 text-lg leading-relaxed text-muted\">Состояние стены, тип анкеров, скрытую проводку, перекрытие разъёмов и положение VESA относительно геометрического центра экрана необходимо проверить на месте.</p><a class=\"mt-5 inline-flex font-semibold text-action underline underline-offset-4\" href=\"/metodika/\">Открыть полную методику</a></section></article>",
+        "<article class=\"mx-auto max-w-[1100px] px-5 py-12 sm:px-8\"><p class=\"font-mono text-xs uppercase text-action\">{model_stage_label} · {series} · {year}</p><h1 class=\"mt-3 font-display text-5xl font-extrabold sm:text-7xl\">Кронштейн для {title}</h1><p class=\"mt-5 max-w-3xl text-lg leading-relaxed text-muted\">{model_intro}</p>{commercial_section}{editorial_accountability}{technical_image}<dl class=\"mt-8 grid gap-4 border-y-2 border-ink py-6 sm:grid-cols-3\"><div><dt class=\"font-mono text-xs uppercase text-muted\">VESA</dt><dd class=\"mt-1 font-display text-2xl font-extrabold sm:text-3xl\">{vesa_fact}</dd></div><div><dt class=\"font-mono text-xs uppercase text-muted\">Диагональ</dt><dd class=\"mt-1 font-display text-3xl font-extrabold\">{diagonal}″</dd></div><div><dt class=\"font-mono text-xs uppercase text-muted\">{weight_label}</dt><dd class=\"mt-1 font-display text-3xl font-extrabold\">{weight} кг</dd><p class=\"mt-1 text-xs text-muted\">{weight_suffix}</p></div></dl>{early_offers}<section class=\"grid gap-px border-b border-ink bg-ink md:grid-cols-3\" aria-label=\"Как проверена совместимость\"><article class=\"bg-paper p-5\"><p class=\"font-mono text-xs uppercase text-action\">01 · Отверстия</p><h2 class=\"mt-2 font-display text-2xl font-extrabold\">{vesa_proof_heading}</h2><p class=\"mt-3 text-sm leading-relaxed text-muted\">{vesa_proof}</p></article><article class=\"bg-paper p-5\"><p class=\"font-mono text-xs uppercase text-action\">02 · Нагрузка</p><h2 class=\"mt-2 font-display text-2xl font-extrabold\">Минимум {required_load:.2} кг</h2><p class=\"mt-3 text-sm leading-relaxed text-muted\">{weight_explanation} Номинальная нагрузка каждого показанного кронштейна не ниже этого порога.</p></article><article class=\"bg-paper p-5\"><p class=\"font-mono text-xs uppercase text-action\">03 · Результат</p><h2 class=\"mt-2 font-display text-2xl font-extrabold\">{result_heading}</h2><p class=\"mt-3 text-sm leading-relaxed text-muted\">{result_explanation}</p></article></section>{wall_mount_screws}{installation_kit_cta}{context_section}{late_offers}<section class=\"py-8\" id=\"podhodyashchie-kronshteyny\"><h2 class=\"font-display text-3xl font-extrabold\">{matches_heading}</h2><p class=\"mt-3 max-w-3xl text-muted\">{compatibility_lead}</p><div class=\"mt-5\">{compatible}</div></section><section class=\"border-t border-line py-8\"><h2 class=\"font-display text-3xl font-extrabold\">Размеры модели</h2><p class=\"mt-3 text-lg text-muted\">Серия {series}. {year_fact}. Корпус {width}×{height}×{depth} мм без подставки. Характеристики модели проверены {checked_at}.</p></section>{source_evidence}<section class=\"border-t border-line py-8\"><h2 class=\"font-display text-3xl font-extrabold\">Что сервис не подтверждает автоматически</h2><p class=\"mt-3 text-lg leading-relaxed text-muted\">Состояние стены, тип анкеров, скрытую проводку, перекрытие разъёмов и положение VESA относительно геометрического центра экрана необходимо проверить на месте.</p><a class=\"mt-5 inline-flex font-semibold text-action underline underline-offset-4\" href=\"/metodika/\">Открыть полную методику</a></section></article>",
         title = escape_html(&tv.title),
         model_intro = model_intro,
         vesa_proof = vesa_proof,
@@ -2695,7 +2742,8 @@ fn model_page_body(
         height = tv.height_mm,
         depth = tv.depth_mm,
         checked_at = escape_html(&tv.checked_at),
-        affiliate_section = affiliate_section,
+        early_offers = early_offers,
+        late_offers = late_offers,
         context_section = context_section,
         commercial_section = commercial_section,
         editorial_accountability = editorial_accountability,
@@ -8339,7 +8387,79 @@ mod tests {
             assert!(html.contains(&format!("href=\"/podbor/?model={}\"", tv.id)));
             assert_eq!(html.matches("data-model-installation-kit=").count(), 1);
             assert_eq!(html.matches("data-model-offers-island=\"true\"").count(), 1);
-            assert!(!html.contains("data-model-matches-jump=\"true\""));
+            if matches!(tv.id.as_str(), "tcl-55c6k" | "tcl-43p7l" | "hisense-65u7s") {
+                assert!(html.contains("href=\"#kronshteyny-na-markete\""));
+                assert_eq!(html.matches("id=\"kronshteyny-na-markete\"").count(), 1);
+                assert!(html.contains("Предложения обновляются"));
+                assert!(!html.contains("data-affiliate-offer-id="));
+            } else {
+                assert!(!html.contains("data-model-matches-jump=\"true\""));
+            }
+        }
+    }
+
+    #[test]
+    fn model_offers_route_keeps_verified_links_and_excludes_the_42_inch_listing() {
+        let root = workspace_root();
+        let models: Vec<TvModel> = read_json(&root.join("data/tv_models.json"));
+        let mounts: Vec<Mount> = read_json(&root.join("data/mounts.json"));
+        let checked_at = "2026-12-07T12:00:00Z";
+        for (model_id, rank, mount_id, should_display) in [
+            ("tcl-55c6k", 2, "kromax-dix-18", true),
+            ("hisense-65u7s", 3, "kromax-flat-4", true),
+            ("tcl-43p7l", 3, "holder-lcds-5066", false),
+        ] {
+            let tv = models.iter().find(|tv| tv.id == model_id).unwrap();
+            let matches = model_mount_matches(tv, &mounts);
+            let offer_id = format!("model-{model_id}-r{rank:02}-{mount_id}");
+            let source_url = if mount_id == "holder-lcds-5066" {
+                "https://market.yandex.ru/card/kronshteyn-dlya-televizora-holder-lcds-5066-chernyy-22-42-maks30kg-nastennyy-povorot-i-naklon/103193855557"
+            } else {
+                "https://market.yandex.ru/card/example/123"
+            };
+            let offer = super::PublicModelAffiliatePlacement {
+                placement_id: offer_id.clone(),
+                model_id: model_id.to_string(),
+                model_path: format!("/modeli/{model_id}/"),
+                rank,
+                offer: super::PublicAffiliateOffer {
+                    id: offer_id.clone(),
+                    market_source_url: source_url.to_string(),
+                    page_path: format!("/kronshteyny/{mount_id}/"),
+                    entity_kind: "mount".to_string(),
+                    entity_id: mount_id.to_string(),
+                    compliance_mode: "non_ad_storefront".to_string(),
+                    clid: "12345".to_string(),
+                    vid: "example".to_string(),
+                    affiliate_href: format!(
+                        "{source_url}?clid=12345&vid=example&distr_type=7&utm_source=partner_network&utm_campaign=12345"
+                    ),
+                    page_name: "POKUPKI_PRODUCT".to_string(),
+                    title: mount_id.to_string(),
+                    product_photo: "https://avatars.mds.yandex.net/example".to_string(),
+                    checked_at: checked_at.to_string(),
+                    eligibility: "publishable".to_string(),
+                    publishable: true,
+                    creative: None,
+                },
+            };
+            let html = model_page_body(
+                tv,
+                &matches,
+                &[offer],
+                parse_rfc3339_utc_seconds(checked_at).unwrap(),
+                &[],
+                None,
+            );
+            assert!(html.contains("href=\"#kronshteyny-na-markete\""));
+            assert_eq!(
+                html.contains(&format!("data-affiliate-offer-id=\"{offer_id}\"")),
+                should_display
+            );
+            assert!(
+                html.find("id=\"kronshteyny-na-markete\"").unwrap()
+                    < html.find("id=\"podhodyashchie-kronshteyny\"").unwrap()
+            );
         }
     }
 

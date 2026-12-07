@@ -103,7 +103,12 @@ export function GuidedSelectionPage({ catalog, embedded = false }) {
       : null
   ), [modelPortPassport, selectedModel, selectedMount, state.cables, state.mechanism, state.placement, state.wallProfile, wallFixingRecommendation]);
   const kit = useInstallationKit(kitValues, state.revision);
-  const affiliateOffer = selectedMount ? selectAffiliateOffer(catalog.affiliateOffers, { entityId: selectedMount.id, entityKind: "mount", pagePath: mountHref(selectedMount) }) : null;
+  const affiliateOffer = selectedMount ? selectAffiliateOffer(catalog.affiliateOffers, {
+    entityId: selectedMount.id,
+    entityKind: "mount",
+    modelId: selectedModel?.id,
+    pagePath: mountHref(selectedMount),
+  }) : null;
 
   useEffect(() => {
     if (kit.status !== "ready" || emittedRevisionRef.current === state.revision) return;

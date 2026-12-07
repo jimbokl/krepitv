@@ -1,5 +1,6 @@
 import {
   getAffiliatePresentation,
+  isMarketOfferExcludedForModel,
   MAX_AFFILIATE_AGE_MS,
 } from "./affiliateOffer.mjs";
 
@@ -98,7 +99,8 @@ export function getFreshModelAffiliateOffers(
     pathByModel.set(placement.model_id, placement.model_path);
     modelByPath.set(placement.model_path, placement.model_id);
 
-    if (modelId === null || placement.model_id === modelId) {
+    if ((modelId === null || placement.model_id === modelId)
+      && !isMarketOfferExcludedForModel(placement.offer, placement.model_id)) {
       flattened.push({
         ...placement.offer,
         placement_id: placement.placement_id,
@@ -140,6 +142,7 @@ export function selectModelAffiliateOffers(model, matches, offers, options) {
         offer?.model_id === model.id &&
         offer?.model_path === modelPath &&
         matchByMount.has(offer.entity_id) &&
+        !isMarketOfferExcludedForModel(offer, model.id) &&
         getAffiliatePresentation(offer, options),
     )
     .sort((left, right) => left.rank - right.rank)

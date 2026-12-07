@@ -1,3 +1,5 @@
+import modelOfferExclusions from "../../../data/affiliate/model-offer-exclusions.json" with { type: "json" };
+
 export const AFFILIATE_LINK_REL = "sponsored nofollow noopener noreferrer";
 export const MAX_AFFILIATE_AGE_MS = 48 * 60 * 60 * 1000;
 
@@ -130,13 +132,19 @@ export function getAffiliatePresentation(
   };
 }
 
+export function isMarketOfferExcludedForModel(offer, modelId) {
+  const excludedUrls = modelOfferExclusions[modelId];
+  return Array.isArray(excludedUrls) && excludedUrls.includes(offer?.market_source_url);
+}
+
 export function selectAffiliateOffer(offers, identity, options) {
-  const { pagePath, entityKind, entityId } = identity ?? {};
+  const { pagePath, entityKind, entityId, modelId } = identity ?? {};
   return (offers ?? []).find(
     (offer) =>
       offer.page_path === pagePath &&
       offer.entity_kind === entityKind &&
       offer.entity_id === entityId &&
+      !isMarketOfferExcludedForModel(offer, modelId) &&
       getAffiliatePresentation(offer, options),
   ) ?? null;
 }
