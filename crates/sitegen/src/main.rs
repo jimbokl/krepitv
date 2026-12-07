@@ -2525,14 +2525,17 @@ fn model_page_body(
     let affiliate_section =
         format!("<div data-model-offers-island=\"true\">{affiliate_section_content}</div>");
     let (early_offers, late_offers) = if show_market_route {
-        let market_note = if tv.id == "hisense-65u7s" {
-            "<p class=\"mt-6 border-l-2 border-action pl-4 text-sm leading-relaxed\" data-model-market-note=\"true\">В заголовке карточки KROMAX FLAT-4 на Маркете указан диапазон до 60″. Характеристики товара и <a class=\"font-semibold underline underline-offset-4\" href=\"https://www.kromax.ru/produce/tilt_frame/3462/\" rel=\"noreferrer\">паспорт производителя</a> указывают поддержку 65″.</p>"
+        let (scroll_margin, market_note) = if tv.id == "hisense-65u7s" {
+            (
+                "scroll-mt-6",
+                "<p class=\"mt-4 border-l-2 border-action pl-4 text-sm leading-snug\" data-model-market-note=\"true\">В заголовке на Маркете — до 60″. Характеристики и <a class=\"font-semibold underline underline-offset-4\" href=\"https://www.kromax.ru/produce/tilt_frame/3462/\" rel=\"noreferrer\">паспорт KROMAX</a> подтверждают 65″.</p>",
+            )
         } else {
-            ""
+            ("scroll-mt-24", "")
         };
         (
             format!(
-                "<div id=\"kronshteyny-na-markete\" class=\"scroll-mt-24\">{market_note}{affiliate_section}</div>"
+                "<div id=\"kronshteyny-na-markete\" class=\"{scroll_margin}\">{market_note}{affiliate_section}</div>"
             ),
             String::new(),
         )
