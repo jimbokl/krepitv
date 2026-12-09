@@ -1,30 +1,5 @@
 {
-  "generated_at": "2026-12-08T05:08:29.436Z",
-  "placements": [
-    {
-      "model_id": "blackton-bt-24fs34b",
-      "model_path": "/modeli/blackton-bt-24fs34b/",
-      "offer": {
-        "affiliate_href": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-holder-lcds-5066-chernyy-22-42-maks30kg-nastennyy-povorot-i-naklon/103193855557?refid=znolz7b7yxwh387ps5i40j2k0imzswlk&utm_referral_context=j69BRdl0gYUUPcWafpphb4q7t4b6_UMI7jDWJjy7mqTLSxpwHJJ6Ms2BDP0FKRyg7VQMHAOS7Tr5ovOmzo-QNh-P_253PuuXtj3FF9b-TZssCBA_pu-tiDs77xa6HtTlupieniZy1_reMgzgjKlXdSERuny1YFhhE2la4pgzarPet8saHPlGW9Gs8r-29bpTMhtOUc6lodiRNZbmhiAQ48gVCx-tApMmpVJWaFAFvcI9XuYYEfJktdbxLHGz9iOg&clid=15238076&vid=krepitvmodelblacktonbt24fs34br02holderlcds5066c1c363f58f05&mclid=1003&distr_type=7&utm_source=partner_network&pp=900&utm_medium=link&utm_campaign=15238076",
-        "checked_at": "2026-12-08T05:03:27.111Z",
-        "clid": "15238076",
-        "compliance_mode": "non_ad_storefront",
-        "creative": null,
-        "eligibility": "publishable",
-        "entity_id": "holder-lcds-5066",
-        "entity_kind": "mount",
-        "id": "model-blackton-bt-24fs34b-r02-holder-lcds-5066",
-        "market_source_url": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-holder-lcds-5066-chernyy-22-42-maks30kg-nastennyy-povorot-i-naklon/103193855557",
-        "page_name": "POKUPKI_PRODUCT",
-        "page_path": "/kronshteyny/holder-lcds-5066/",
-        "product_photo": "https://avatars.mds.yandex.net/get-mpic/6458782/img_id5653676195067944792.jpeg/optimize",
-        "publishable": true,
-        "title": "Кронштейн для телевизора Holder LCDS-5066, 22-42\", настенный, поворот и наклон, черный",
-        "vid": "krepitvmodelblacktonbt24fs34br02holderlcds5066c1c363f58f05"
-      },
-      "placement_id": "model-blackton-bt-24fs34b-r02-holder-lcds-5066",
-      "rank": 2
-    }
-  ],
+  "generated_at": "2026-12-09T01:57:20.192Z",
+  "placements": [],
   "schema_version": 1
 }

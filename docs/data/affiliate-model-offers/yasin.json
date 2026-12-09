@@ -1,30 +1,5 @@
 {
-  "generated_at": "2026-12-08T05:08:29.436Z",
-  "placements": [
-    {
-      "model_id": "yasin-32e9000",
-      "model_path": "/modeli/yasin-32e9000/",
-      "offer": {
-        "affiliate_href": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-holder-lcds-5066-chernyy-22-42-maks30kg-nastennyy-povorot-i-naklon/103193855557?refid=fd2q5vb7fk7tkl2vvsuw4dvkm0bzichp&utm_referral_context=fQzvPMnzYTHbvL4j3BXXLXrqxh3EsjmZOJ9XhBx9wIKHhAbmyAANEy8AXkBf6t4Z8HzKY1AAbvdpPejmAlUkSLAxyS9CKFeSWOCUl9dpCQkzElOicFtPU1KkpwoRDoo_HcloJcmqkVTgcjld2k_SsyAUtbPB7u-8r7uCiJY4l2UuBf3ummYYFGBJF87-IxmAbylge7_TtT2dNblsyOVvHzlew8b_AjwzHoR_50SQ5zM21mOlEttUweab7pngLtxs&clid=15238076&vid=krepitvmodelyasin32e9000r02holderlcds5066ea8cb32f3136&mclid=1003&distr_type=7&utm_source=partner_network&pp=900&utm_medium=link&utm_campaign=15238076",
-        "checked_at": "2026-12-08T05:08:28.373Z",
-        "clid": "15238076",
-        "compliance_mode": "non_ad_storefront",
-        "creative": null,
-        "eligibility": "publishable",
-        "entity_id": "holder-lcds-5066",
-        "entity_kind": "mount",
-        "id": "model-yasin-32e9000-r02-holder-lcds-5066",
-        "market_source_url": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-holder-lcds-5066-chernyy-22-42-maks30kg-nastennyy-povorot-i-naklon/103193855557",
-        "page_name": "POKUPKI_PRODUCT",
-        "page_path": "/kronshteyny/holder-lcds-5066/",
-        "product_photo": "https://avatars.mds.yandex.net/get-mpic/6458782/img_id5653676195067944792.jpeg/optimize",
-        "publishable": true,
-        "title": "Кронштейн для телевизора Holder LCDS-5066, 22-42\", настенный, поворот и наклон, черный",
-        "vid": "krepitvmodelyasin32e9000r02holderlcds5066ea8cb32f3136"
-      },
-      "placement_id": "model-yasin-32e9000-r02-holder-lcds-5066",
-      "rank": 2
-    }
-  ],
+  "generated_at": "2026-12-09T01:57:20.192Z",
+  "placements": [],
   "schema_version": 1
 }
