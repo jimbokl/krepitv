@@ -1,5 +1,30 @@
 {
-  "generated_at": "2026-12-09T18:01:46.791Z",
-  "placements": [],
+  "generated_at": "2026-12-10T19:48:58.110Z",
+  "placements": [
+    {
+      "model_id": "digma-dm-led32sbb39",
+      "model_path": "/modeli/digma-dm-led32sbb39/",
+      "offer": {
+        "affiliate_href": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-holder-lcds-5066-chernyy-22-42-maks30kg-nastennyy-povorot-i-naklon/103193855557?refid=69cvqhomqczyd50efjb5ci2wd2r7b9e2&utm_referral_context=VG0IY-0-B2-vCrSCiWA6xK5yWDCEqqZFBVfDQjfmUpAK0VEGfHYq0P1aFacaO3eORlmOjn6gkZThYKkAcZF76PZ-Z-TwqAaQLQ16EU2rwUkqbTWsSrTt01VNXlqLkv-TCtRVP5RErHOTG32sBlof2BBxuMZ_hqQa4fDyULofehgPSK1qHGQBtewZi0IuVWTgHneqyIqjSZDRJpIhBwE4RYkkSlNKhJ5xklr8whXzI1bC0LGNvDUjqVduT36umB0A&clid=15238076&vid=krepitvmodeldigmadmled32sbb39r02holderlcds5066866feacb75a7&mclid=1003&distr_type=7&utm_source=partner_network&pp=900&utm_medium=link&utm_campaign=15238076",
+        "checked_at": "2026-12-10T19:44:00.517Z",
+        "clid": "15238076",
+        "compliance_mode": "non_ad_storefront",
+        "creative": null,
+        "eligibility": "publishable",
+        "entity_id": "holder-lcds-5066",
+        "entity_kind": "mount",
+        "id": "model-digma-dm-led32sbb39-r02-holder-lcds-5066",
+        "market_source_url": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-holder-lcds-5066-chernyy-22-42-maks30kg-nastennyy-povorot-i-naklon/103193855557",
+        "page_name": "POKUPKI_PRODUCT",
+        "page_path": "/kronshteyny/holder-lcds-5066/",
+        "product_photo": "https://avatars.mds.yandex.net/get-mpic/6458782/img_id5653676195067944792.jpeg/optimize",
+        "publishable": true,
+        "title": "Кронштейн для телевизора Holder LCDS-5066, 22-42\", настенный, поворот и наклон, черный",
+        "vid": "krepitvmodeldigmadmled32sbb39r02holderlcds5066866feacb75a7"
+      },
+      "placement_id": "model-digma-dm-led32sbb39-r02-holder-lcds-5066",
+      "rank": 2
+    }
+  ],
   "schema_version": 1
 }

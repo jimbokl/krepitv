@@ -1,5 +1,126 @@
 {
-  "generated_at": "2026-12-09T18:01:46.791Z",
-  "placements": [],
+  "generated_at": "2026-12-10T19:48:58.110Z",
+  "placements": [
+    {
+      "model_id": "sber-sdx-32f2139",
+      "model_path": "/modeli/sber-sdx-32f2139/",
+      "offer": {
+        "affiliate_href": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-holder-lcds-5066-chernyy-22-42-maks30kg-nastennyy-povorot-i-naklon/103193855557?refid=rdfh45c3s1tm0g7xvfxtzm4hcltzhaan&utm_referral_context=D4kKCAX--9AvKH7kuRaGVhEHLW7Ut0lplNRA_Mjzg1Atc8Ylqk_rViSRJeXwZF9dM2VvUd-oQEk0NO_-LHuZqwY0pqAESpzQDBxFyLD7pR-srmaJD8lo9W8J-SdVI746QMGadr2w3xmofg66m4v8wRLcSOSq2IgJphvXpqQzPMfnytzIzKvO4hHLeZ24Bwxgi3dxqW5LF8T0RD1r43WR8sH6AReotbdIBH9OvaBClyreDRmcL_AAekiUt9B6dvid&clid=15238076&vid=krepitvmodelsbersdx32f2139r02holderlcds5066c87c1bf07105&mclid=1003&distr_type=7&utm_source=partner_network&pp=900&utm_medium=link&utm_campaign=15238076",
+        "checked_at": "2026-12-10T19:47:06.775Z",
+        "clid": "15238076",
+        "compliance_mode": "non_ad_storefront",
+        "creative": null,
+        "eligibility": "publishable",
+        "entity_id": "holder-lcds-5066",
+        "entity_kind": "mount",
+        "id": "model-sber-sdx-32f2139-r02-holder-lcds-5066",
+        "market_source_url": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-holder-lcds-5066-chernyy-22-42-maks30kg-nastennyy-povorot-i-naklon/103193855557",
+        "page_name": "POKUPKI_PRODUCT",
+        "page_path": "/kronshteyny/holder-lcds-5066/",
+        "product_photo": "https://avatars.mds.yandex.net/get-mpic/6458782/img_id5653676195067944792.jpeg/optimize",
+        "publishable": true,
+        "title": "Кронштейн для телевизора Holder LCDS-5066, 22-42\", настенный, поворот и наклон, черный",
+        "vid": "krepitvmodelsbersdx32f2139r02holderlcds5066c87c1bf07105"
+      },
+      "placement_id": "model-sber-sdx-32f2139-r02-holder-lcds-5066",
+      "rank": 2
+    },
+    {
+      "model_id": "sber-sdx-32f3112",
+      "model_path": "/modeli/sber-sdx-32f3112/",
+      "offer": {
+        "affiliate_href": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-holder-lcds-5066-chernyy-22-42-maks30kg-nastennyy-povorot-i-naklon/103193855557?refid=9dpocgh4xqlay9taq9u05wg0t1duxmvr&utm_referral_context=verHdKhFhT9hOT9VdiXSZnEgpkKesAvOpplNeXmy5pU840I6pHEO5OSezwZq2rcKqTuXyYOOXBYuN_cNeFtkp094ctp77lL_znkMLfr9cvgbltOkK9ka4e1MVgQ3V-pgoXK9-X4WEDOwzg_0pvZN6OP-Vg56ttVWpd6tXhevkBl4xnheXzg3Gw-xeUIBUU8w-gtXMWBU2b0NpPPX4KW9I9iX64rRXyKLw1to0KTQQwglBxUYMEa0z3-t4HuczqnE&clid=15238076&vid=krepitvmodelsbersdx32f3112r02holderlcds50664f200f9d504f&mclid=1003&distr_type=7&utm_source=partner_network&pp=900&utm_medium=link&utm_campaign=15238076",
+        "checked_at": "2026-12-10T19:47:08.717Z",
+        "clid": "15238076",
+        "compliance_mode": "non_ad_storefront",
+        "creative": null,
+        "eligibility": "publishable",
+        "entity_id": "holder-lcds-5066",
+        "entity_kind": "mount",
+        "id": "model-sber-sdx-32f3112-r02-holder-lcds-5066",
+        "market_source_url": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-holder-lcds-5066-chernyy-22-42-maks30kg-nastennyy-povorot-i-naklon/103193855557",
+        "page_name": "POKUPKI_PRODUCT",
+        "page_path": "/kronshteyny/holder-lcds-5066/",
+        "product_photo": "https://avatars.mds.yandex.net/get-mpic/6458782/img_id5653676195067944792.jpeg/optimize",
+        "publishable": true,
+        "title": "Кронштейн для телевизора Holder LCDS-5066, 22-42\", настенный, поворот и наклон, черный",
+        "vid": "krepitvmodelsbersdx32f3112r02holderlcds50664f200f9d504f"
+      },
+      "placement_id": "model-sber-sdx-32f3112-r02-holder-lcds-5066",
+      "rank": 2
+    },
+    {
+      "model_id": "sber-sdx-32h3113",
+      "model_path": "/modeli/sber-sdx-32h3113/",
+      "offer": {
+        "affiliate_href": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-holder-lcds-5066-chernyy-22-42-maks30kg-nastennyy-povorot-i-naklon/103193855557?refid=xeep3jhpehpvej4e5ho4nmh582rvhbzo&utm_referral_context=Eh0h6jxlZtUNbiy4xVilhjf9m8yUqoSxRTPx22uRCyr2pX9hq2oM9RGB36Qw_3lCmLSsJ_mzp107tiRo6c0Y8i7ueGkAcJgoadcMsxYHgFFr2QpgeZfrZPFD4K48wT-M-ho_2C5bzGnAkJcHypKgbFTQu3SomkET6BuxoKvrt5_G3MIKeqmrm8TIJ8slDBHFPt_wJ_Q4rU8auBkeK1kKlwRdlzbKcTiy65oDvroyKjDx6kLFj4HR7z3QamXsO6Qd&clid=15238076&vid=krepitvmodelsbersdx32h3113r02holderlcds50662e2af7bb8d8a&mclid=1003&distr_type=7&utm_source=partner_network&pp=900&utm_medium=link&utm_campaign=15238076",
+        "checked_at": "2026-12-10T19:47:10.738Z",
+        "clid": "15238076",
+        "compliance_mode": "non_ad_storefront",
+        "creative": null,
+        "eligibility": "publishable",
+        "entity_id": "holder-lcds-5066",
+        "entity_kind": "mount",
+        "id": "model-sber-sdx-32h3113-r02-holder-lcds-5066",
+        "market_source_url": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-holder-lcds-5066-chernyy-22-42-maks30kg-nastennyy-povorot-i-naklon/103193855557",
+        "page_name": "POKUPKI_PRODUCT",
+        "page_path": "/kronshteyny/holder-lcds-5066/",
+        "product_photo": "https://avatars.mds.yandex.net/get-mpic/6458782/img_id5653676195067944792.jpeg/optimize",
+        "publishable": true,
+        "title": "Кронштейн для телевизора Holder LCDS-5066, 22-42\", настенный, поворот и наклон, черный",
+        "vid": "krepitvmodelsbersdx32h3113r02holderlcds50662e2af7bb8d8a"
+      },
+      "placement_id": "model-sber-sdx-32h3113-r02-holder-lcds-5066",
+      "rank": 2
+    },
+    {
+      "model_id": "sber-sdx-32h3114",
+      "model_path": "/modeli/sber-sdx-32h3114/",
+      "offer": {
+        "affiliate_href": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-holder-lcds-5066-chernyy-22-42-maks30kg-nastennyy-povorot-i-naklon/103193855557?refid=yshrnmiya635py2cosii85p4m79iaq8g&utm_referral_context=sm3Xz6Df-1_lpSp4wryG5v8NYuXm012FOeniakkxmUBcY733BsCrqBCb8T3_M2qr6wZKRzLM8mbqUjLOZz3b9T5fn_opWBV2ucs4WaVbDb51WehyOl5UUh3PpcVpKNwv8bBUjpmj6q11iGlKsvfLckLWq7UF2g8izi0VbPVVoX9AorlCIFXVri09wUPNfA9jb4rcdEbMPgsTPRIwmiG9h6_mTSGIrxaqUak60s0pVvmGrBL4bNTytHaM4Vq4h-BN&clid=15238076&vid=krepitvmodelsbersdx32h3114r02holderlcds50660d16b684e5cd&mclid=1003&distr_type=7&utm_source=partner_network&pp=900&utm_medium=link&utm_campaign=15238076",
+        "checked_at": "2026-12-10T19:47:13.202Z",
+        "clid": "15238076",
+        "compliance_mode": "non_ad_storefront",
+        "creative": null,
+        "eligibility": "publishable",
+        "entity_id": "holder-lcds-5066",
+        "entity_kind": "mount",
+        "id": "model-sber-sdx-32h3114-r02-holder-lcds-5066",
+        "market_source_url": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-holder-lcds-5066-chernyy-22-42-maks30kg-nastennyy-povorot-i-naklon/103193855557",
+        "page_name": "POKUPKI_PRODUCT",
+        "page_path": "/kronshteyny/holder-lcds-5066/",
+        "product_photo": "https://avatars.mds.yandex.net/get-mpic/6458782/img_id5653676195067944792.jpeg/optimize",
+        "publishable": true,
+        "title": "Кронштейн для телевизора Holder LCDS-5066, 22-42\", настенный, поворот и наклон, черный",
+        "vid": "krepitvmodelsbersdx32h3114r02holderlcds50660d16b684e5cd"
+      },
+      "placement_id": "model-sber-sdx-32h3114-r02-holder-lcds-5066",
+      "rank": 2
+    },
+    {
+      "model_id": "sber-sdx-43f3000dba",
+      "model_path": "/modeli/sber-sdx-43f3000dba/",
+      "offer": {
+        "affiliate_href": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-holder-lcds-5066-chernyy-22-42-maks30kg-nastennyy-povorot-i-naklon/103193855557?refid=wuyp1icog6jdw347e8z1e5sg3aw7agmx&utm_referral_context=GrCDbhjNf0CLBhCc196th71qH12ncFf4DD3Q5spLQ2w2pqu07NQOcU03Z_0RnLaPRxWnTvJ9fx6wEuGVz-EFpIZ4SZrMLFwutu19iVReC0FGMrB0BFsCrwICGuzXyu9YF5i-kVvX76Z0NEG6gM8BsQI42MJ14Pnvnfmxply3l83oSL-2xUwFgP4QHkfD3tocC9Px-6Rq9IkqenTOBnDroDhtjRxT0Mwg-yf4St-sgvfOwjY38TNvmb6NdDa2AltW&clid=15238076&vid=krepitvmodelsbersdx43f3000dbar02holderlcds5066f30eb6f0b664&mclid=1003&distr_type=7&utm_source=partner_network&pp=900&utm_medium=link&utm_campaign=15238076",
+        "checked_at": "2026-12-10T19:47:15.248Z",
+        "clid": "15238076",
+        "compliance_mode": "non_ad_storefront",
+        "creative": null,
+        "eligibility": "publishable",
+        "entity_id": "holder-lcds-5066",
+        "entity_kind": "mount",
+        "id": "model-sber-sdx-43f3000dba-r02-holder-lcds-5066",
+        "market_source_url": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-holder-lcds-5066-chernyy-22-42-maks30kg-nastennyy-povorot-i-naklon/103193855557",
+        "page_name": "POKUPKI_PRODUCT",
+        "page_path": "/kronshteyny/holder-lcds-5066/",
+        "product_photo": "https://avatars.mds.yandex.net/get-mpic/6458782/img_id5653676195067944792.jpeg/optimize",
+        "publishable": true,
+        "title": "Кронштейн для телевизора Holder LCDS-5066, 22-42\", настенный, поворот и наклон, черный",
+        "vid": "krepitvmodelsbersdx43f3000dbar02holderlcds5066f30eb6f0b664"
+      },
+      "placement_id": "model-sber-sdx-43f3000dba-r02-holder-lcds-5066",
+      "rank": 2
+    }
+  ],
   "schema_version": 1
 }

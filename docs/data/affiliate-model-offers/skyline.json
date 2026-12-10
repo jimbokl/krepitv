@@ -1,5 +1,30 @@
 {
-  "generated_at": "2026-12-09T18:01:46.791Z",
-  "placements": [],
+  "generated_at": "2026-12-10T19:48:58.110Z",
+  "placements": [
+    {
+      "model_id": "skyline-43lst6575",
+      "model_path": "/modeli/skyline-43lst6575/",
+      "offer": {
+        "affiliate_href": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-holder-lcds-5066-chernyy-22-42-maks30kg-nastennyy-povorot-i-naklon/103193855557?refid=699wykc7ju3c6mu9r1bwxmv9jm06uj1c&utm_referral_context=VvHknYpBwGIXpLS41EwkBK0Pc5xHWnSfYlh7FBCi_I9UWadWtHex5wGwaun4n-qw-Efiug-fAO2N4R_kbnOKpY4JwlwjpvO49F8uKBOIs7WbOedRGYUnSXG1IlWo0srS6o3PdS3UhVxB1jxaUnR4h3gn2haxgj0LHJ_EfFnE1fvCfVc4Z_uToXHnGobrAtf9fBHVMOn_FAv1GibSj4FXM4qc6YKJCO3a69uxaLGKrkGf0pYe3s7gfvsboeweh1Pp&clid=15238076&vid=krepitvmodelskyline43lst6575r02holderlcds506634112c4291d3&mclid=1003&distr_type=7&utm_source=partner_network&pp=900&utm_medium=link&utm_campaign=15238076",
+        "checked_at": "2026-12-10T19:47:17.268Z",
+        "clid": "15238076",
+        "compliance_mode": "non_ad_storefront",
+        "creative": null,
+        "eligibility": "publishable",
+        "entity_id": "holder-lcds-5066",
+        "entity_kind": "mount",
+        "id": "model-skyline-43lst6575-r02-holder-lcds-5066",
+        "market_source_url": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-holder-lcds-5066-chernyy-22-42-maks30kg-nastennyy-povorot-i-naklon/103193855557",
+        "page_name": "POKUPKI_PRODUCT",
+        "page_path": "/kronshteyny/holder-lcds-5066/",
+        "product_photo": "https://avatars.mds.yandex.net/get-mpic/6458782/img_id5653676195067944792.jpeg/optimize",
+        "publishable": true,
+        "title": "Кронштейн для телевизора Holder LCDS-5066, 22-42\", настенный, поворот и наклон, черный",
+        "vid": "krepitvmodelskyline43lst6575r02holderlcds506634112c4291d3"
+      },
+      "placement_id": "model-skyline-43lst6575-r02-holder-lcds-5066",
+      "rank": 2
+    }
+  ],
   "schema_version": 1
 }

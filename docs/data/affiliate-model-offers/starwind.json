@@ -1,5 +1,78 @@
 {
-  "generated_at": "2026-12-09T18:01:46.791Z",
-  "placements": [],
+  "generated_at": "2026-12-10T19:48:58.110Z",
+  "placements": [
+    {
+      "model_id": "starwind-sw-led24sg304",
+      "model_path": "/modeli/starwind-sw-led24sg304/",
+      "offer": {
+        "affiliate_href": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-holder-lcds-5066-chernyy-22-42-maks30kg-nastennyy-povorot-i-naklon/103193855557?refid=k1d47615u2sdyqy4da6pwq37tfywr2j5&utm_referral_context=5Gaf2799r_OfD7VZG_ILk1XlAmYymGkp4XEFjosrk_33RJCtrgw4DZ-4hJUnebxw4Bc-2wvXjCsYiWNs-yr2Nr1QSVprdXil1TgwioSfjkrMSOBbDmYYFG36grWOqqU08n3B7Mi2PwcwqAlZPZR5GWR_WvInWNdR6TjcL-IIsXlZ5Na0nwhnmz_a5C2nwC9GhZcXoO-tpuAFBD0mkqPa_feCG4Ry8o3pnf81zlbv_fC_puYmhLwUpXyCdNn8zMQF&clid=15238076&vid=krepitvmodelstarwindswled24sg304r02holderlcds506667aefcdc32f4&mclid=1003&distr_type=7&utm_source=partner_network&pp=900&utm_medium=link&utm_campaign=15238076",
+        "checked_at": "2026-12-10T19:47:19.286Z",
+        "clid": "15238076",
+        "compliance_mode": "non_ad_storefront",
+        "creative": null,
+        "eligibility": "publishable",
+        "entity_id": "holder-lcds-5066",
+        "entity_kind": "mount",
+        "id": "model-starwind-sw-led24sg304-r02-holder-lcds-5066",
+        "market_source_url": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-holder-lcds-5066-chernyy-22-42-maks30kg-nastennyy-povorot-i-naklon/103193855557",
+        "page_name": "POKUPKI_PRODUCT",
+        "page_path": "/kronshteyny/holder-lcds-5066/",
+        "product_photo": "https://avatars.mds.yandex.net/get-mpic/6458782/img_id5653676195067944792.jpeg/optimize",
+        "publishable": true,
+        "title": "Кронштейн для телевизора Holder LCDS-5066, 22-42\", настенный, поворот и наклон, черный",
+        "vid": "krepitvmodelstarwindswled24sg304r02holderlcds506667aefcdc32f4"
+      },
+      "placement_id": "model-starwind-sw-led24sg304-r02-holder-lcds-5066",
+      "rank": 2
+    },
+    {
+      "model_id": "starwind-sw-led32bg200",
+      "model_path": "/modeli/starwind-sw-led32bg200/",
+      "offer": {
+        "affiliate_href": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-holder-lcds-5066-chernyy-22-42-maks30kg-nastennyy-povorot-i-naklon/103193855557?refid=3uv7vurgqk2fw59x3yif394obvyjl0b3&utm_referral_context=kJTQ5s_ye-hd3puxY-Ny7Uqd9Qgw-tNAOdXPEabrkRUi72rbzxrceF5DVpbLpNVSc1BLjLj24RvuMR-fw3z0J4RRy1iIy36nd2f321_vFaQ2mfFUBgSc5DvOKtSt5rRicE1l-WJgJZPubRAeLNBx6yrx8BSsw3A9IkZAEeYEF04cVOyAdIXLq5CmcH_DCHOYO7z6X_yXhgIWpyULAoSnY5uif29GP6VjIeObD6-v0R9mQq5KbcM7L_hAcrchIzBS&clid=15238076&vid=krepitvmodelstarwindswled32bg200r02holderlcds50665a0b063105ce&mclid=1003&distr_type=7&utm_source=partner_network&pp=900&utm_medium=link&utm_campaign=15238076",
+        "checked_at": "2026-12-10T19:47:21.270Z",
+        "clid": "15238076",
+        "compliance_mode": "non_ad_storefront",
+        "creative": null,
+        "eligibility": "publishable",
+        "entity_id": "holder-lcds-5066",
+        "entity_kind": "mount",
+        "id": "model-starwind-sw-led32bg200-r02-holder-lcds-5066",
+        "market_source_url": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-holder-lcds-5066-chernyy-22-42-maks30kg-nastennyy-povorot-i-naklon/103193855557",
+        "page_name": "POKUPKI_PRODUCT",
+        "page_path": "/kronshteyny/holder-lcds-5066/",
+        "product_photo": "https://avatars.mds.yandex.net/get-mpic/6458782/img_id5653676195067944792.jpeg/optimize",
+        "publishable": true,
+        "title": "Кронштейн для телевизора Holder LCDS-5066, 22-42\", настенный, поворот и наклон, черный",
+        "vid": "krepitvmodelstarwindswled32bg200r02holderlcds50665a0b063105ce"
+      },
+      "placement_id": "model-starwind-sw-led32bg200-r02-holder-lcds-5066",
+      "rank": 2
+    },
+    {
+      "model_id": "starwind-sw-led40sg300",
+      "model_path": "/modeli/starwind-sw-led40sg300/",
+      "offer": {
+        "affiliate_href": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-holder-lcds-5066-chernyy-22-42-maks30kg-nastennyy-povorot-i-naklon/103193855557?refid=w3na7pycbbzekl8sbrsok83h7v9g4ksg&utm_referral_context=gl6cs24AQ0iDFWXnUISCdh1uZJRuTWItseQOKXMbAgELBl16kFTwTJ6-ugXNGfZpbsNNprN1r2edO0VRBQId03e7mtTLwgtbR9zQG5r-LBi6p9OxzLR8v0IS93cX_rSCRlNyzPZYQfv1LVpAibSkoH3IwUDqOM2RaupyS1qhVcQ6454x6jn9jbEhXvLEd54eNQ4hi5ofb2O56ECVW0-eQd1MoUIpg9OVrmvAQh3-R4ClmU2ssdsn9oS_n9Oupbs-&clid=15238076&vid=krepitvmodelstarwindswled40sg300r02holderlcds5066eca94a2553dc&mclid=1003&distr_type=7&utm_source=partner_network&pp=900&utm_medium=link&utm_campaign=15238076",
+        "checked_at": "2026-12-10T19:47:23.235Z",
+        "clid": "15238076",
+        "compliance_mode": "non_ad_storefront",
+        "creative": null,
+        "eligibility": "publishable",
+        "entity_id": "holder-lcds-5066",
+        "entity_kind": "mount",
+        "id": "model-starwind-sw-led40sg300-r02-holder-lcds-5066",
+        "market_source_url": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-holder-lcds-5066-chernyy-22-42-maks30kg-nastennyy-povorot-i-naklon/103193855557",
+        "page_name": "POKUPKI_PRODUCT",
+        "page_path": "/kronshteyny/holder-lcds-5066/",
+        "product_photo": "https://avatars.mds.yandex.net/get-mpic/6458782/img_id5653676195067944792.jpeg/optimize",
+        "publishable": true,
+        "title": "Кронштейн для телевизора Holder LCDS-5066, 22-42\", настенный, поворот и наклон, черный",
+        "vid": "krepitvmodelstarwindswled40sg300r02holderlcds5066eca94a2553dc"
+      },
+      "placement_id": "model-starwind-sw-led40sg300-r02-holder-lcds-5066",
+      "rank": 2
+    }
+  ],
   "schema_version": 1
 }

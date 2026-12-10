@@ -1,5 +1,30 @@
 {
-  "generated_at": "2026-12-09T18:01:46.791Z",
-  "placements": [],
+  "generated_at": "2026-12-10T19:48:58.110Z",
+  "placements": [
+    {
+      "model_id": "asano-32lh1110t",
+      "model_path": "/modeli/asano-32lh1110t/",
+      "offer": {
+        "affiliate_href": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-holder-lcds-5066-chernyy-22-42-maks30kg-nastennyy-povorot-i-naklon/103193855557?refid=nv79y6wsysvdnp91p1oh8k5ruf6l3cih&utm_referral_context=-kg4QAqOd4BZu3Zfa7HIpQNLbZwvUbxIU1lOgWbLhEJQaOVKs9MWuwMFiJBP67h0o3xBS_67yJNLChP8uwqyRUgygD93uKreF4MgRSHmFpP6nC-09fsV3dPtN512byNChRAjDBJ_xzONzaCYWqn4keXDrpNHJp7-vipzsjp0mm0M3Lko-ayRIn8LKH0-c9E67CJDFwbCfNvMgdnZFIbgnFd8DnIB5jjiNRPE1TpPjG2stfiF1zQf3IDVT7vBKgw9&clid=15238076&vid=krepitvmodelasano32lh1110tr02holderlcds506676da4b7b7ecb&mclid=1003&distr_type=7&utm_source=partner_network&pp=900&utm_medium=link&utm_campaign=15238076",
+        "checked_at": "2026-12-10T19:43:38.411Z",
+        "clid": "15238076",
+        "compliance_mode": "non_ad_storefront",
+        "creative": null,
+        "eligibility": "publishable",
+        "entity_id": "holder-lcds-5066",
+        "entity_kind": "mount",
+        "id": "model-asano-32lh1110t-r02-holder-lcds-5066",
+        "market_source_url": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-holder-lcds-5066-chernyy-22-42-maks30kg-nastennyy-povorot-i-naklon/103193855557",
+        "page_name": "POKUPKI_PRODUCT",
+        "page_path": "/kronshteyny/holder-lcds-5066/",
+        "product_photo": "https://avatars.mds.yandex.net/get-mpic/6458782/img_id5653676195067944792.jpeg/optimize",
+        "publishable": true,
+        "title": "Кронштейн для телевизора Holder LCDS-5066, 22-42\", настенный, поворот и наклон, черный",
+        "vid": "krepitvmodelasano32lh1110tr02holderlcds506676da4b7b7ecb"
+      },
+      "placement_id": "model-asano-32lh1110t-r02-holder-lcds-5066",
+      "rank": 2
+    }
+  ],
   "schema_version": 1
 }

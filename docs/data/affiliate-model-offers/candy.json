@@ -1,5 +1,54 @@
 {
-  "generated_at": "2026-12-09T18:01:46.791Z",
-  "placements": [],
+  "generated_at": "2026-12-10T19:48:58.110Z",
+  "placements": [
+    {
+      "model_id": "candy-uno-32",
+      "model_path": "/modeli/candy-uno-32/",
+      "offer": {
+        "affiliate_href": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-holder-lcds-5066-chernyy-22-42-maks30kg-nastennyy-povorot-i-naklon/103193855557?refid=ydmvimivpcorrhxqmvo8nipj8mcj67ve&utm_referral_context=iTszgDr0wvFvyxFE5HIFISbDvi1TZBAZAUIOxG-tssiPubcPn2n8ogLkaX_a8J6ePWC2qzBSpCsG5MNO-Qr_1W3ivfR2_0QPaYWG98acq0rmPwnpM4tZL2fYMGsfSzzp3ApPFmC6Cjo6DoUgVDcCC_V30fbjP9PuLJE_cpLdybCBRoaiFijBwRcg4jUcbvxyIOsH_Sbt1r-vyMEFt8KvOatkfXs3Wi0uvirIV7vHyYL8oII2iG19kindIKtdVpBp&clid=15238076&vid=krepitvmodelcandyuno32r02holderlcds50663e02337963f7&mclid=1003&distr_type=7&utm_source=partner_network&pp=900&utm_medium=link&utm_campaign=15238076",
+        "checked_at": "2026-12-10T19:43:56.574Z",
+        "clid": "15238076",
+        "compliance_mode": "non_ad_storefront",
+        "creative": null,
+        "eligibility": "publishable",
+        "entity_id": "holder-lcds-5066",
+        "entity_kind": "mount",
+        "id": "model-candy-uno-32-r02-holder-lcds-5066",
+        "market_source_url": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-holder-lcds-5066-chernyy-22-42-maks30kg-nastennyy-povorot-i-naklon/103193855557",
+        "page_name": "POKUPKI_PRODUCT",
+        "page_path": "/kronshteyny/holder-lcds-5066/",
+        "product_photo": "https://avatars.mds.yandex.net/get-mpic/6458782/img_id5653676195067944792.jpeg/optimize",
+        "publishable": true,
+        "title": "Кронштейн для телевизора Holder LCDS-5066, 22-42\", настенный, поворот и наклон, черный",
+        "vid": "krepitvmodelcandyuno32r02holderlcds50663e02337963f7"
+      },
+      "placement_id": "model-candy-uno-32-r02-holder-lcds-5066",
+      "rank": 2
+    },
+    {
+      "model_id": "candy-uno-43-uhd",
+      "model_path": "/modeli/candy-uno-43-uhd/",
+      "offer": {
+        "affiliate_href": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-holder-lcds-5066-chernyy-22-42-maks30kg-nastennyy-povorot-i-naklon/103193855557?refid=e3dxnhcl4zcm2v19087w22hmpu09t9fb&utm_referral_context=Vnxr90J3x4Sgae5gUq8MLY__FoY6r-ERpl0KxQ76qzGZWTNwCxE_2C3jkEzxUbPjtj1lX1s_P4ZlwMj8P_HBL-dS1VxJf-oMlfJ_eQxXcT7y_m4nTuZ8dX5i8XH64DXIbk3TXQ9FODjTbXGPwPAGMDR52ewkJAStHefApAXrlLqywzz-4JvR9E8EMeSIqn6DPgNFjv-oFUzKnuOZKoQereaBIOTP6rzRarhLETnypvxo0b0ej2YT_povlVOr-EhJ&clid=15238076&vid=krepitvmodelcandyuno43uhdr02holderlcds5066d6669f9c7534&mclid=1003&distr_type=7&utm_source=partner_network&pp=900&utm_medium=link&utm_campaign=15238076",
+        "checked_at": "2026-12-10T19:43:58.515Z",
+        "clid": "15238076",
+        "compliance_mode": "non_ad_storefront",
+        "creative": null,
+        "eligibility": "publishable",
+        "entity_id": "holder-lcds-5066",
+        "entity_kind": "mount",
+        "id": "model-candy-uno-43-uhd-r02-holder-lcds-5066",
+        "market_source_url": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-holder-lcds-5066-chernyy-22-42-maks30kg-nastennyy-povorot-i-naklon/103193855557",
+        "page_name": "POKUPKI_PRODUCT",
+        "page_path": "/kronshteyny/holder-lcds-5066/",
+        "product_photo": "https://avatars.mds.yandex.net/get-mpic/6458782/img_id5653676195067944792.jpeg/optimize",
+        "publishable": true,
+        "title": "Кронштейн для телевизора Holder LCDS-5066, 22-42\", настенный, поворот и наклон, черный",
+        "vid": "krepitvmodelcandyuno43uhdr02holderlcds5066d6669f9c7534"
+      },
+      "placement_id": "model-candy-uno-43-uhd-r02-holder-lcds-5066",
+      "rank": 2
+    }
+  ],
   "schema_version": 1
 }

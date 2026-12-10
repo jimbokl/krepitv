@@ -1,5 +1,30 @@
 {
-  "generated_at": "2026-12-09T18:01:46.791Z",
-  "placements": [],
+  "generated_at": "2026-12-10T19:48:58.110Z",
+  "placements": [
+    {
+      "model_id": "akai-ta32bh500",
+      "model_path": "/modeli/akai-ta32bh500/",
+      "offer": {
+        "affiliate_href": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-holder-lcds-5066-chernyy-22-42-maks30kg-nastennyy-povorot-i-naklon/103193855557?refid=9ijwkzlmt651j6dk6blyngakwhnzajsm&utm_referral_context=eBaNEt_v974xrF78DQeApVGdi_REgIxw-gFepqXL4RboIh0CBvPK5IPg7rikrtxMO7cFUap6PkZZRvqO3amNwjGpek6c3iT1hFik6UN6pUW_BG9BcjaXSp98mfcfGXRWSsEcHJK1dQ05-ZnhxRJz2gtbzwUAFLvkPrjxpwbB9qiMA8MWZ1Vi7NP-CedD2gAb651_g3Xco-4YAL_ZZDhxs5rg6rJhVdQ53eAZkEN9XQKojJ8gWQ8rNRX2AUTlIwCF&clid=15238076&vid=krepitvmodelakaita32bh500r02holderlcds50669ad44893a77b&mclid=1003&distr_type=7&utm_source=partner_network&pp=900&utm_medium=link&utm_campaign=15238076",
+        "checked_at": "2026-12-10T19:43:36.415Z",
+        "clid": "15238076",
+        "compliance_mode": "non_ad_storefront",
+        "creative": null,
+        "eligibility": "publishable",
+        "entity_id": "holder-lcds-5066",
+        "entity_kind": "mount",
+        "id": "model-akai-ta32bh500-r02-holder-lcds-5066",
+        "market_source_url": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-holder-lcds-5066-chernyy-22-42-maks30kg-nastennyy-povorot-i-naklon/103193855557",
+        "page_name": "POKUPKI_PRODUCT",
+        "page_path": "/kronshteyny/holder-lcds-5066/",
+        "product_photo": "https://avatars.mds.yandex.net/get-mpic/6458782/img_id5653676195067944792.jpeg/optimize",
+        "publishable": true,
+        "title": "Кронштейн для телевизора Holder LCDS-5066, 22-42\", настенный, поворот и наклон, черный",
+        "vid": "krepitvmodelakaita32bh500r02holderlcds50669ad44893a77b"
+      },
+      "placement_id": "model-akai-ta32bh500-r02-holder-lcds-5066",
+      "rank": 2
+    }
+  ],
   "schema_version": 1
 }

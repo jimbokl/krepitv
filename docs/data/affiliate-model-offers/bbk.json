@@ -1,5 +1,150 @@
 {
-  "generated_at": "2026-12-09T18:01:46.791Z",
-  "placements": [],
+  "generated_at": "2026-12-10T19:48:58.110Z",
+  "placements": [
+    {
+      "model_id": "bbk-32lem-1045-ts2c",
+      "model_path": "/modeli/bbk-32lem-1045-ts2c/",
+      "offer": {
+        "affiliate_href": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-holder-lcds-5066-chernyy-22-42-maks30kg-nastennyy-povorot-i-naklon/103193855557?refid=wgcd3ujbcs2qqyuhvx925d6j67hoouxy&utm_referral_context=WKFzlUORrhKTpZ0C_crFFUjvHVxB7aPjPoIjpsBQl-sF5V13OAIn85hc7lu_hrYxYZT-NXqYNZ__GgyKrP07JU5pO2YbWZpahYyMnWAfHA554jVdIDMhtlrlWHQ1G6YTK1sXlXRk_bYN7OylY6KTeW1CB5QdqC0mWYb3D24hcaCcjCwal-ljOUzINEGdjuGbi323TqaR6zgNRDHsBNPDDk_fw676PW7gqIbXy7KBNPe-CgCTaXVsLF_CLeyKckHp&clid=15238076&vid=krepitvmodelbbk32lem1045ts2cr02holderlcds506670f3ece28085&mclid=1003&distr_type=7&utm_source=partner_network&pp=900&utm_medium=link&utm_campaign=15238076",
+        "checked_at": "2026-12-10T19:43:40.335Z",
+        "clid": "15238076",
+        "compliance_mode": "non_ad_storefront",
+        "creative": null,
+        "eligibility": "publishable",
+        "entity_id": "holder-lcds-5066",
+        "entity_kind": "mount",
+        "id": "model-bbk-32lem-1045-ts2c-r02-holder-lcds-5066",
+        "market_source_url": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-holder-lcds-5066-chernyy-22-42-maks30kg-nastennyy-povorot-i-naklon/103193855557",
+        "page_name": "POKUPKI_PRODUCT",
+        "page_path": "/kronshteyny/holder-lcds-5066/",
+        "product_photo": "https://avatars.mds.yandex.net/get-mpic/6458782/img_id5653676195067944792.jpeg/optimize",
+        "publishable": true,
+        "title": "Кронштейн для телевизора Holder LCDS-5066, 22-42\", настенный, поворот и наклон, черный",
+        "vid": "krepitvmodelbbk32lem1045ts2cr02holderlcds506670f3ece28085"
+      },
+      "placement_id": "model-bbk-32lem-1045-ts2c-r02-holder-lcds-5066",
+      "rank": 2
+    },
+    {
+      "model_id": "bbk-32lem-1075-ts2c",
+      "model_path": "/modeli/bbk-32lem-1075-ts2c/",
+      "offer": {
+        "affiliate_href": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-holder-lcds-5066-chernyy-22-42-maks30kg-nastennyy-povorot-i-naklon/103193855557?refid=z3nwttuqd4ckvknnmlcymo51wdo2g4w7&utm_referral_context=4gpMOjHhNKkHH8Dh9tr-58XHZhAGj_FXb87k4XL6Ss8fJJMu1N9J-OO0BuN-0SBoBa1V1yNH1JGijnVgerzu264C8fsSXQorD1RwMoQBH-f4LhHh6L7ExIIzMwh0fx0WInCju4GuoextS3IMO-kiDh-0aUaI5JHIe3e_2fQbkkUDHiDIVaZ_i7t-xdOojhuptGtyDphOD5bRU0LPiRIKYPRTrDQztHCLHff-sNvWzXxXpUaIpNTdbNMRBOPmdx4D&clid=15238076&vid=krepitvmodelbbk32lem1075ts2cr02holderlcds506654e842ce823e&mclid=1003&distr_type=7&utm_source=partner_network&pp=900&utm_medium=link&utm_campaign=15238076",
+        "checked_at": "2026-12-10T19:43:42.313Z",
+        "clid": "15238076",
+        "compliance_mode": "non_ad_storefront",
+        "creative": null,
+        "eligibility": "publishable",
+        "entity_id": "holder-lcds-5066",
+        "entity_kind": "mount",
+        "id": "model-bbk-32lem-1075-ts2c-r02-holder-lcds-5066",
+        "market_source_url": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-holder-lcds-5066-chernyy-22-42-maks30kg-nastennyy-povorot-i-naklon/103193855557",
+        "page_name": "POKUPKI_PRODUCT",
+        "page_path": "/kronshteyny/holder-lcds-5066/",
+        "product_photo": "https://avatars.mds.yandex.net/get-mpic/6458782/img_id5653676195067944792.jpeg/optimize",
+        "publishable": true,
+        "title": "Кронштейн для телевизора Holder LCDS-5066, 22-42\", настенный, поворот и наклон, черный",
+        "vid": "krepitvmodelbbk32lem1075ts2cr02holderlcds506654e842ce823e"
+      },
+      "placement_id": "model-bbk-32lem-1075-ts2c-r02-holder-lcds-5066",
+      "rank": 2
+    },
+    {
+      "model_id": "bbk-32lex-7235-fts2c",
+      "model_path": "/modeli/bbk-32lex-7235-fts2c/",
+      "offer": {
+        "affiliate_href": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-holder-lcds-5066-chernyy-22-42-maks30kg-nastennyy-povorot-i-naklon/103193855557?refid=ur0nzbbvv2aiby0qlytml8rz4euk4k01&utm_referral_context=2FvzgUNQYpvYNVUZ3zcysZSlfOSqQll0hvl58U_ifxfsS1DjUW0Hy4ei7F3J_CNqZbomL_J8hvQIFByKBc0QNWFsy_O0xsnHqsEtFq0a-EXvltJxgab2O9VUz2TQ9joKKI5kpRypBZX2Dg5pCp9Md1rpL2x77b9UwlRex1Rd-WXQKnot6X5ArCh9IfLXiPB4IYRhxS5Rz6waIqSsog817Cc27rjZLLiB10U3h7g2qcAjn1YkX2b5bFoFVgWQ9LWa&clid=15238076&vid=krepitvmodelbbk32lex7235fts2cr02holderlcds5066a7ea9b9bb3c8&mclid=1003&distr_type=7&utm_source=partner_network&pp=900&utm_medium=link&utm_campaign=15238076",
+        "checked_at": "2026-12-10T19:43:44.354Z",
+        "clid": "15238076",
+        "compliance_mode": "non_ad_storefront",
+        "creative": null,
+        "eligibility": "publishable",
+        "entity_id": "holder-lcds-5066",
+        "entity_kind": "mount",
+        "id": "model-bbk-32lex-7235-fts2c-r02-holder-lcds-5066",
+        "market_source_url": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-holder-lcds-5066-chernyy-22-42-maks30kg-nastennyy-povorot-i-naklon/103193855557",
+        "page_name": "POKUPKI_PRODUCT",
+        "page_path": "/kronshteyny/holder-lcds-5066/",
+        "product_photo": "https://avatars.mds.yandex.net/get-mpic/6458782/img_id5653676195067944792.jpeg/optimize",
+        "publishable": true,
+        "title": "Кронштейн для телевизора Holder LCDS-5066, 22-42\", настенный, поворот и наклон, черный",
+        "vid": "krepitvmodelbbk32lex7235fts2cr02holderlcds5066a7ea9b9bb3c8"
+      },
+      "placement_id": "model-bbk-32lex-7235-fts2c-r02-holder-lcds-5066",
+      "rank": 2
+    },
+    {
+      "model_id": "bbk-32lex-7244-ts2c",
+      "model_path": "/modeli/bbk-32lex-7244-ts2c/",
+      "offer": {
+        "affiliate_href": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-holder-lcds-5066-chernyy-22-42-maks30kg-nastennyy-povorot-i-naklon/103193855557?refid=sk4hjm37drzgayv47g731vcowvwmn3u9&utm_referral_context=ULpneQzq9--PHAVXj6vLwhvjS2NpH6BQwZqqAvOr82kF7uDpTNWEGSn8dwQuicm8MZ9lOfCDcK0pIn4sRSLLx4K57KW8he3063fPnCQwOIrzwjVOfHlbMYRS7l6O7EfEk0GQRjNFZpdBiI9omvbWfeljhdVsQJc2NQo5DHoX6EznLGQYJScw6yFqvFPzb1lq_jqf8oCO9aV15xrF51Jdqs1WGLbSQIpNfRJSX_F5VztBwp5Oec4tiIVR3Tebr330&clid=15238076&vid=krepitvmodelbbk32lex7244ts2cr02holderlcds50660ba604c46bc8&mclid=1003&distr_type=7&utm_source=partner_network&pp=900&utm_medium=link&utm_campaign=15238076",
+        "checked_at": "2026-12-10T19:43:46.503Z",
+        "clid": "15238076",
+        "compliance_mode": "non_ad_storefront",
+        "creative": null,
+        "eligibility": "publishable",
+        "entity_id": "holder-lcds-5066",
+        "entity_kind": "mount",
+        "id": "model-bbk-32lex-7244-ts2c-r02-holder-lcds-5066",
+        "market_source_url": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-holder-lcds-5066-chernyy-22-42-maks30kg-nastennyy-povorot-i-naklon/103193855557",
+        "page_name": "POKUPKI_PRODUCT",
+        "page_path": "/kronshteyny/holder-lcds-5066/",
+        "product_photo": "https://avatars.mds.yandex.net/get-mpic/6458782/img_id5653676195067944792.jpeg/optimize",
+        "publishable": true,
+        "title": "Кронштейн для телевизора Holder LCDS-5066, 22-42\", настенный, поворот и наклон, черный",
+        "vid": "krepitvmodelbbk32lex7244ts2cr02holderlcds50660ba604c46bc8"
+      },
+      "placement_id": "model-bbk-32lex-7244-ts2c-r02-holder-lcds-5066",
+      "rank": 2
+    },
+    {
+      "model_id": "bbk-40lem-1030-fts2c",
+      "model_path": "/modeli/bbk-40lem-1030-fts2c/",
+      "offer": {
+        "affiliate_href": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-holder-lcds-5066-chernyy-22-42-maks30kg-nastennyy-povorot-i-naklon/103193855557?refid=l312fjo0u9wxg7ynqa11uss6jbiuyoul&utm_referral_context=GQY803Jc3BD62UqqpGQuQWmhE9DwS4QdHppE37So_0zIRSRn1MoaursYIOFG7qyh9mMcGZX4UXwLaiN5U_gcUwcCqcmV1hh-LhhV1M6UsLDCsUh-j7N9f3HVqkWcdo_uALcmvTychCs22AGFFs1tSS0McoJK2REIiV7ZgZjcLHFxvODI0nX518it76W1qD5zDAOy9KYj0KCCEsaKwFbUXG9XIpmScIOmSrt5ae2r8DwCm0TohSaVQNP1zc1-o9ai&clid=15238076&vid=krepitvmodelbbk40lem1030fts2cr02holderlcds50667c3e32724e86&mclid=1003&distr_type=7&utm_source=partner_network&pp=900&utm_medium=link&utm_campaign=15238076",
+        "checked_at": "2026-12-10T19:43:48.501Z",
+        "clid": "15238076",
+        "compliance_mode": "non_ad_storefront",
+        "creative": null,
+        "eligibility": "publishable",
+        "entity_id": "holder-lcds-5066",
+        "entity_kind": "mount",
+        "id": "model-bbk-40lem-1030-fts2c-r02-holder-lcds-5066",
+        "market_source_url": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-holder-lcds-5066-chernyy-22-42-maks30kg-nastennyy-povorot-i-naklon/103193855557",
+        "page_name": "POKUPKI_PRODUCT",
+        "page_path": "/kronshteyny/holder-lcds-5066/",
+        "product_photo": "https://avatars.mds.yandex.net/get-mpic/6458782/img_id5653676195067944792.jpeg/optimize",
+        "publishable": true,
+        "title": "Кронштейн для телевизора Holder LCDS-5066, 22-42\", настенный, поворот и наклон, черный",
+        "vid": "krepitvmodelbbk40lem1030fts2cr02holderlcds50667c3e32724e86"
+      },
+      "placement_id": "model-bbk-40lem-1030-fts2c-r02-holder-lcds-5066",
+      "rank": 2
+    },
+    {
+      "model_id": "bbk-43lex-7247-fts2c",
+      "model_path": "/modeli/bbk-43lex-7247-fts2c/",
+      "offer": {
+        "affiliate_href": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-holder-lcds-5066-chernyy-22-42-maks30kg-nastennyy-povorot-i-naklon/103193855557?refid=f3hjigs9pujsyebtk244umywk7mg9nr2&utm_referral_context=ZbMMurosXoq6QRtQpdvq0vgh4n7g6yVbmas1ELNv9BH_YdzKp78CTCBF3ABeyikZMw22r0T71Mp_c14Z6y7BbsrD-XzQVlk9XgT6hJt5gAIFBz8uHKt7zpS0tYeyQyzUlmU_Xzc9uhCqJ9FrSVntWZSWAKaKd2j1KMQPo67K_yLmA8mh93DnZVWcsJqm7651TRNG5LL5pSftVnT4T_9CNkjDyosUthMtWosP4WO3qRBKgufah6Ddh21ux2JipYLa&clid=15238076&vid=krepitvmodelbbk43lex7247fts2cr02holderlcds50662763b1f0a5fc&mclid=1003&distr_type=7&utm_source=partner_network&pp=900&utm_medium=link&utm_campaign=15238076",
+        "checked_at": "2026-12-10T19:43:50.525Z",
+        "clid": "15238076",
+        "compliance_mode": "non_ad_storefront",
+        "creative": null,
+        "eligibility": "publishable",
+        "entity_id": "holder-lcds-5066",
+        "entity_kind": "mount",
+        "id": "model-bbk-43lex-7247-fts2c-r02-holder-lcds-5066",
+        "market_source_url": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-holder-lcds-5066-chernyy-22-42-maks30kg-nastennyy-povorot-i-naklon/103193855557",
+        "page_name": "POKUPKI_PRODUCT",
+        "page_path": "/kronshteyny/holder-lcds-5066/",
+        "product_photo": "https://avatars.mds.yandex.net/get-mpic/6458782/img_id5653676195067944792.jpeg/optimize",
+        "publishable": true,
+        "title": "Кронштейн для телевизора Holder LCDS-5066, 22-42\", настенный, поворот и наклон, черный",
+        "vid": "krepitvmodelbbk43lex7247fts2cr02holderlcds50662763b1f0a5fc"
+      },
+      "placement_id": "model-bbk-43lex-7247-fts2c-r02-holder-lcds-5066",
+      "rank": 2
+    }
+  ],
   "schema_version": 1
 }
