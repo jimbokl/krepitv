@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-10T19:48:58.110Z",
+  "generated_at": "2026-12-11T21:00:22.502Z",
   "placements": [
     {
       "model_id": "sber-sdx-32f2139",
       "model_path": "/modeli/sber-sdx-32f2139/",
       "offer": {
-        "affiliate_href": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-holder-lcds-5066-chernyy-22-42-maks30kg-nastennyy-povorot-i-naklon/103193855557?refid=rdfh45c3s1tm0g7xvfxtzm4hcltzhaan&utm_referral_context=D4kKCAX--9AvKH7kuRaGVhEHLW7Ut0lplNRA_Mjzg1Atc8Ylqk_rViSRJeXwZF9dM2VvUd-oQEk0NO_-LHuZqwY0pqAESpzQDBxFyLD7pR-srmaJD8lo9W8J-SdVI746QMGadr2w3xmofg66m4v8wRLcSOSq2IgJphvXpqQzPMfnytzIzKvO4hHLeZ24Bwxgi3dxqW5LF8T0RD1r43WR8sH6AReotbdIBH9OvaBClyreDRmcL_AAekiUt9B6dvid&clid=15238076&vid=krepitvmodelsbersdx32f2139r02holderlcds5066c87c1bf07105&mclid=1003&distr_type=7&utm_source=partner_network&pp=900&utm_medium=link&utm_campaign=15238076",
-        "checked_at": "2026-12-10T19:47:06.775Z",
+        "affiliate_href": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-holder-lcds-5066-chernyy-22-42-maks30kg-nastennyy-povorot-i-naklon/103193855557?refid=18o741eq6oc8hr9paoq67l2rgzjt5d05&utm_referral_context=KZT8L_J1FfIVpYbdyDOq_PXPgmM60PpJVaHYJf19i2XqLoJgxoNDBcIRXpZ3tkOQtHwlhK9xoc7wLpSAur0l5okM8ncXU_-Hv9uj6FodSn0cpkgeydVsRPWKSmDf0WIESkoaoIoMwzDhtCqxB4AROAtoQSZaBiVjlojRGcEWwJViwQylGcodTjNuHocoZ0te90arEPBmkaP_iamCzeuWvOAo8Zkd4waaqhfK81_LC1FuYVn-2ah1vAWH2LN2wpW7&clid=15238076&vid=krepitvmodelsbersdx32f2139r02holderlcds5066c87c1bf07105&mclid=1003&distr_type=7&utm_source=partner_network&pp=900&utm_medium=link&utm_campaign=15238076",
+        "checked_at": "2026-12-11T20:58:40.260Z",
         "clid": "15238076",
         "compliance_mode": "non_ad_storefront",
         "creative": null,
@@ -26,11 +26,35 @@
       "rank": 2
     },
     {
+      "model_id": "sber-sdx-32f2139",
+      "model_path": "/modeli/sber-sdx-32f2139/",
+      "offer": {
+        "affiliate_href": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-nastennyy-naklonno-povorotnyy-kromax-atlantis-45--do-65-dyuymov--vesa-400x400/103730423130?refid=86yzj0vclrxfxi9xf92bhpgndkoawx1k&utm_referral_context=mqwDKk4laJb_pGIAMZJZzoafKA9iBa_GEqJvqmTjawt41-TCNJxMd62uVU8eUz5eDNfd-fzUHcse_1YRsjRzrOsd_yf6plq4O0tQO_xcRTj4J0ygyryglUGTQZN_9HGh8wb_mcLuzGGJYo4vAIu-NWzfIsXfjZlCJuOTECmd8r21yM1ze6Y-wVT-WTqSsWL17hV8wJU_ht82WfsqnjS06XOCE4MlY9cL04p8jXjgdO7D71pryz_agdTcxzE-V-0T&clid=15238076&vid=krepitvmodelsbersdx32f2139r03kromaxatlantis4535ed59984bfe&mclid=1003&distr_type=7&utm_source=partner_network&pp=900&utm_medium=link&utm_campaign=15238076",
+        "checked_at": "2026-12-11T20:58:40.903Z",
+        "clid": "15238076",
+        "compliance_mode": "non_ad_storefront",
+        "creative": null,
+        "eligibility": "publishable",
+        "entity_id": "kromax-atlantis-45",
+        "entity_kind": "mount",
+        "id": "model-sber-sdx-32f2139-r03-kromax-atlantis-45",
+        "market_source_url": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-nastennyy-naklonno-povorotnyy-kromax-atlantis-45--do-65-dyuymov--vesa-400x400/103730423130",
+        "page_name": "POKUPKI_PRODUCT",
+        "page_path": "/kronshteyny/kromax-atlantis-45/",
+        "product_photo": "https://avatars.mds.yandex.net/get-mpic/18207042/2a0000019a9b76101cbf1678097257740f59/optimize",
+        "publishable": true,
+        "title": "Кронштейн для телевизора настенный наклонно-поворотный Kromax ATLANTIS-45 / до 65 дюймов / vesa 400x400",
+        "vid": "krepitvmodelsbersdx32f2139r03kromaxatlantis4535ed59984bfe"
+      },
+      "placement_id": "model-sber-sdx-32f2139-r03-kromax-atlantis-45",
+      "rank": 3
+    },
+    {
       "model_id": "sber-sdx-32f3112",
       "model_path": "/modeli/sber-sdx-32f3112/",
       "offer": {
-        "affiliate_href": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-holder-lcds-5066-chernyy-22-42-maks30kg-nastennyy-povorot-i-naklon/103193855557?refid=9dpocgh4xqlay9taq9u05wg0t1duxmvr&utm_referral_context=verHdKhFhT9hOT9VdiXSZnEgpkKesAvOpplNeXmy5pU840I6pHEO5OSezwZq2rcKqTuXyYOOXBYuN_cNeFtkp094ctp77lL_znkMLfr9cvgbltOkK9ka4e1MVgQ3V-pgoXK9-X4WEDOwzg_0pvZN6OP-Vg56ttVWpd6tXhevkBl4xnheXzg3Gw-xeUIBUU8w-gtXMWBU2b0NpPPX4KW9I9iX64rRXyKLw1to0KTQQwglBxUYMEa0z3-t4HuczqnE&clid=15238076&vid=krepitvmodelsbersdx32f3112r02holderlcds50664f200f9d504f&mclid=1003&distr_type=7&utm_source=partner_network&pp=900&utm_medium=link&utm_campaign=15238076",
-        "checked_at": "2026-12-10T19:47:08.717Z",
+        "affiliate_href": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-holder-lcds-5066-chernyy-22-42-maks30kg-nastennyy-povorot-i-naklon/103193855557?refid=9vi2e2825o33nh5sf0tntoxksrfzpcz2&utm_referral_context=an4CgQyH9ESpIYqxRP5u4hk7GL7YWojok6_dHZQveKspykxRjsvD4_k5a5j0dk_lZp1CFsShZHP2G3duLVLlm6CJcsBclk-23uqyJZY0wRjB7WYC0hQ1LNpQVGbmrwaYapaAElnE1_ouW3xnnzLXsrv_JToDrl3eeU5b5XEt4tvjKnhWpQC-WaiUzfZYljL3m3mB8lhLGSNwv7FqLFGroMJBtSuThujlnscl5ZOvMR_HCflCW_P6wfH-8w4HEkwv&clid=15238076&vid=krepitvmodelsbersdx32f3112r02holderlcds50664f200f9d504f&mclid=1003&distr_type=7&utm_source=partner_network&pp=900&utm_medium=link&utm_campaign=15238076",
+        "checked_at": "2026-12-11T20:58:42.142Z",
         "clid": "15238076",
         "compliance_mode": "non_ad_storefront",
         "creative": null,
@@ -50,11 +74,35 @@
       "rank": 2
     },
     {
+      "model_id": "sber-sdx-32f3112",
+      "model_path": "/modeli/sber-sdx-32f3112/",
+      "offer": {
+        "affiliate_href": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-nastennyy-naklonno-povorotnyy-kromax-atlantis-45--do-65-dyuymov--vesa-400x400/103730423130?refid=9i3d3iauihgpm2ssetht6bavr4r6g7uf&utm_referral_context=XtMqrQh77CwoSZtYOQ0wiBv_RfBJ3W8K71TIKAqCBN0JrTWqKYTH_JlamFTxcvLkjq2-rXER7ZSRTzrsfwJobMseXYyWxaIOq-iFqZISjkPFmnIIgPGJh0YPDgDj94mcvxeKFDEouiRSO0EFZIER7g-5Wrc6TjpJ0nnDJZYEwvTvXDrRs0dS39PNa-M7k-RCESPI--fxC-ir_SBBiIsMcrVSaXsvEwo12zb07GADia_YVe8EeOo65zuL_TGmj8DD&clid=15238076&vid=krepitvmodelsbersdx32f3112r03kromaxatlantis4565b6d9cdc42b&mclid=1003&distr_type=7&utm_source=partner_network&pp=900&utm_medium=link&utm_campaign=15238076",
+        "checked_at": "2026-12-11T20:58:42.748Z",
+        "clid": "15238076",
+        "compliance_mode": "non_ad_storefront",
+        "creative": null,
+        "eligibility": "publishable",
+        "entity_id": "kromax-atlantis-45",
+        "entity_kind": "mount",
+        "id": "model-sber-sdx-32f3112-r03-kromax-atlantis-45",
+        "market_source_url": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-nastennyy-naklonno-povorotnyy-kromax-atlantis-45--do-65-dyuymov--vesa-400x400/103730423130",
+        "page_name": "POKUPKI_PRODUCT",
+        "page_path": "/kronshteyny/kromax-atlantis-45/",
+        "product_photo": "https://avatars.mds.yandex.net/get-mpic/18207042/2a0000019a9b76101cbf1678097257740f59/optimize",
+        "publishable": true,
+        "title": "Кронштейн для телевизора настенный наклонно-поворотный Kromax ATLANTIS-45 / до 65 дюймов / vesa 400x400",
+        "vid": "krepitvmodelsbersdx32f3112r03kromaxatlantis4565b6d9cdc42b"
+      },
+      "placement_id": "model-sber-sdx-32f3112-r03-kromax-atlantis-45",
+      "rank": 3
+    },
+    {
       "model_id": "sber-sdx-32h3113",
       "model_path": "/modeli/sber-sdx-32h3113/",
       "offer": {
-        "affiliate_href": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-holder-lcds-5066-chernyy-22-42-maks30kg-nastennyy-povorot-i-naklon/103193855557?refid=xeep3jhpehpvej4e5ho4nmh582rvhbzo&utm_referral_context=Eh0h6jxlZtUNbiy4xVilhjf9m8yUqoSxRTPx22uRCyr2pX9hq2oM9RGB36Qw_3lCmLSsJ_mzp107tiRo6c0Y8i7ueGkAcJgoadcMsxYHgFFr2QpgeZfrZPFD4K48wT-M-ho_2C5bzGnAkJcHypKgbFTQu3SomkET6BuxoKvrt5_G3MIKeqmrm8TIJ8slDBHFPt_wJ_Q4rU8auBkeK1kKlwRdlzbKcTiy65oDvroyKjDx6kLFj4HR7z3QamXsO6Qd&clid=15238076&vid=krepitvmodelsbersdx32h3113r02holderlcds50662e2af7bb8d8a&mclid=1003&distr_type=7&utm_source=partner_network&pp=900&utm_medium=link&utm_campaign=15238076",
-        "checked_at": "2026-12-10T19:47:10.738Z",
+        "affiliate_href": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-holder-lcds-5066-chernyy-22-42-maks30kg-nastennyy-povorot-i-naklon/103193855557?refid=9rn1f9030uuqfjpenojxa00oonlmw6f7&utm_referral_context=3_5LYheMHseFLJMsBskcTxrFRatI3Ls_kYt29bDn3J8yQyBwJ1ZT_z292ah4KOCjDacH61n8zI7KDFYVqSvffthGLPVIIxNfMp73PsGcrX4IOkxVWp8dyEDGAJE31qTKEGY7A6BYLpH3OX6kG1ga5IJ2ATHkdpt16kpXi2wdtIBTWNQ5R11eR95WRFdJxmEQNVx5p7iSAePTl-_49vfaprQmKX8IXFN81PgmgbluNEayUdX1ZOefx_eFc8CAFoQE&clid=15238076&vid=krepitvmodelsbersdx32h3113r02holderlcds50662e2af7bb8d8a&mclid=1003&distr_type=7&utm_source=partner_network&pp=900&utm_medium=link&utm_campaign=15238076",
+        "checked_at": "2026-12-11T20:58:43.961Z",
         "clid": "15238076",
         "compliance_mode": "non_ad_storefront",
         "creative": null,
@@ -74,11 +122,35 @@
       "rank": 2
     },
     {
+      "model_id": "sber-sdx-32h3113",
+      "model_path": "/modeli/sber-sdx-32h3113/",
+      "offer": {
+        "affiliate_href": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-nastennyy-naklonno-povorotnyy-kromax-atlantis-45--do-65-dyuymov--vesa-400x400/103730423130?refid=91dvfcpekzxarzn1ex5t733cpptj1r21&utm_referral_context=IWeRqaC5-8nc6IojcfmukAthcEgSHwC4ewks7SIBgSDZtstrWKc9IJ_jOv7DVE6G_OKieps3fEISfZGeF-vWjKZ0wyZfc3QbKx0Gqee28frlInVSpDDqcb3W3PmInmeEFznvnyjFEzNqQ8lKQaAum6RMPsSXdHbZEZh8o70nmXBraVHAkESUDGT9CFq6fzkEzQFiiBmUGxfVURfvuYvSd_Lf7MjwTVUInf3naGKJUH765odB7JJUJoR5sENpBUhe&clid=15238076&vid=krepitvmodelsbersdx32h3113r03kromaxatlantis4567ebba372d22&mclid=1003&distr_type=7&utm_source=partner_network&pp=900&utm_medium=link&utm_campaign=15238076",
+        "checked_at": "2026-12-11T20:58:44.573Z",
+        "clid": "15238076",
+        "compliance_mode": "non_ad_storefront",
+        "creative": null,
+        "eligibility": "publishable",
+        "entity_id": "kromax-atlantis-45",
+        "entity_kind": "mount",
+        "id": "model-sber-sdx-32h3113-r03-kromax-atlantis-45",
+        "market_source_url": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-nastennyy-naklonno-povorotnyy-kromax-atlantis-45--do-65-dyuymov--vesa-400x400/103730423130",
+        "page_name": "POKUPKI_PRODUCT",
+        "page_path": "/kronshteyny/kromax-atlantis-45/",
+        "product_photo": "https://avatars.mds.yandex.net/get-mpic/18207042/2a0000019a9b76101cbf1678097257740f59/optimize",
+        "publishable": true,
+        "title": "Кронштейн для телевизора настенный наклонно-поворотный Kromax ATLANTIS-45 / до 65 дюймов / vesa 400x400",
+        "vid": "krepitvmodelsbersdx32h3113r03kromaxatlantis4567ebba372d22"
+      },
+      "placement_id": "model-sber-sdx-32h3113-r03-kromax-atlantis-45",
+      "rank": 3
+    },
+    {
       "model_id": "sber-sdx-32h3114",
       "model_path": "/modeli/sber-sdx-32h3114/",
       "offer": {
-        "affiliate_href": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-holder-lcds-5066-chernyy-22-42-maks30kg-nastennyy-povorot-i-naklon/103193855557?refid=yshrnmiya635py2cosii85p4m79iaq8g&utm_referral_context=sm3Xz6Df-1_lpSp4wryG5v8NYuXm012FOeniakkxmUBcY733BsCrqBCb8T3_M2qr6wZKRzLM8mbqUjLOZz3b9T5fn_opWBV2ucs4WaVbDb51WehyOl5UUh3PpcVpKNwv8bBUjpmj6q11iGlKsvfLckLWq7UF2g8izi0VbPVVoX9AorlCIFXVri09wUPNfA9jb4rcdEbMPgsTPRIwmiG9h6_mTSGIrxaqUak60s0pVvmGrBL4bNTytHaM4Vq4h-BN&clid=15238076&vid=krepitvmodelsbersdx32h3114r02holderlcds50660d16b684e5cd&mclid=1003&distr_type=7&utm_source=partner_network&pp=900&utm_medium=link&utm_campaign=15238076",
-        "checked_at": "2026-12-10T19:47:13.202Z",
+        "affiliate_href": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-holder-lcds-5066-chernyy-22-42-maks30kg-nastennyy-povorot-i-naklon/103193855557?refid=4a0qvab8iseb1egpbrkucs5asbq6uykj&utm_referral_context=drjh45OF9Mz0-jJtIUgq_ceEBJ_IZrcopcOg8bvqOf-sEwGXSxMHOqRVaW7b35KnCXz-dlRnGA97FMaDLWI5uacLeGC6yxnMWzHo7hBtxW1RFWemYDHlwDjWLCwZHjOjZ_jqu1GoJZOE782P5SzzagyGfmIWB5H1dPTwy27WO3LaDNOyaoy7hs9ONC6ceHIGrsvjWH7usPL6CF-aTqZdi6v32IbGV3RvOyg_QiAguXWbUu28N77972xBmXeuCGNJ&clid=15238076&vid=krepitvmodelsbersdx32h3114r02holderlcds50660d16b684e5cd&mclid=1003&distr_type=7&utm_source=partner_network&pp=900&utm_medium=link&utm_campaign=15238076",
+        "checked_at": "2026-12-11T20:58:45.974Z",
         "clid": "15238076",
         "compliance_mode": "non_ad_storefront",
         "creative": null,
@@ -98,11 +170,35 @@
       "rank": 2
     },
     {
+      "model_id": "sber-sdx-32h3114",
+      "model_path": "/modeli/sber-sdx-32h3114/",
+      "offer": {
+        "affiliate_href": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-nastennyy-naklonno-povorotnyy-kromax-atlantis-45--do-65-dyuymov--vesa-400x400/103730423130?refid=8ku8z1nbk5py5dwqgitj4l4j57772z12&utm_referral_context=5E2GELn2sPyVKdaU4oajwCLNnRmew4mPgVxpHo7_uxRSti-PuZs2sSLSGKdH9mDjtPwhqsV1cy7ZUfD5Pr0iyAA7vX3MznDmwDW77UojWIMYbNPEePRPulm9SRcVamFtBUXT0G7p_xa4wZfcdEaIuk9slSke-97Y_o_Mgi6TvrVvw3Fvih7ov8zciOGN4Ft0kb0jVqIZyTXb9jaCo6oXvkLjW-R9iR2KR4G-sIFbaHIW1zKQY2A8pggo2zoPduGF&clid=15238076&vid=krepitvmodelsbersdx32h3114r03kromaxatlantis4501393ba13dd0&mclid=1003&distr_type=7&utm_source=partner_network&pp=900&utm_medium=link&utm_campaign=15238076",
+        "checked_at": "2026-12-11T20:58:46.588Z",
+        "clid": "15238076",
+        "compliance_mode": "non_ad_storefront",
+        "creative": null,
+        "eligibility": "publishable",
+        "entity_id": "kromax-atlantis-45",
+        "entity_kind": "mount",
+        "id": "model-sber-sdx-32h3114-r03-kromax-atlantis-45",
+        "market_source_url": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-nastennyy-naklonno-povorotnyy-kromax-atlantis-45--do-65-dyuymov--vesa-400x400/103730423130",
+        "page_name": "POKUPKI_PRODUCT",
+        "page_path": "/kronshteyny/kromax-atlantis-45/",
+        "product_photo": "https://avatars.mds.yandex.net/get-mpic/18207042/2a0000019a9b76101cbf1678097257740f59/optimize",
+        "publishable": true,
+        "title": "Кронштейн для телевизора настенный наклонно-поворотный Kromax ATLANTIS-45 / до 65 дюймов / vesa 400x400",
+        "vid": "krepitvmodelsbersdx32h3114r03kromaxatlantis4501393ba13dd0"
+      },
+      "placement_id": "model-sber-sdx-32h3114-r03-kromax-atlantis-45",
+      "rank": 3
+    },
+    {
       "model_id": "sber-sdx-43f3000dba",
       "model_path": "/modeli/sber-sdx-43f3000dba/",
       "offer": {
-        "affiliate_href": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-holder-lcds-5066-chernyy-22-42-maks30kg-nastennyy-povorot-i-naklon/103193855557?refid=wuyp1icog6jdw347e8z1e5sg3aw7agmx&utm_referral_context=GrCDbhjNf0CLBhCc196th71qH12ncFf4DD3Q5spLQ2w2pqu07NQOcU03Z_0RnLaPRxWnTvJ9fx6wEuGVz-EFpIZ4SZrMLFwutu19iVReC0FGMrB0BFsCrwICGuzXyu9YF5i-kVvX76Z0NEG6gM8BsQI42MJ14Pnvnfmxply3l83oSL-2xUwFgP4QHkfD3tocC9Px-6Rq9IkqenTOBnDroDhtjRxT0Mwg-yf4St-sgvfOwjY38TNvmb6NdDa2AltW&clid=15238076&vid=krepitvmodelsbersdx43f3000dbar02holderlcds5066f30eb6f0b664&mclid=1003&distr_type=7&utm_source=partner_network&pp=900&utm_medium=link&utm_campaign=15238076",
-        "checked_at": "2026-12-10T19:47:15.248Z",
+        "affiliate_href": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-holder-lcds-5066-chernyy-22-42-maks30kg-nastennyy-povorot-i-naklon/103193855557?refid=5ztkr2ov3z3n3mirdgproc94uf16wc6k&utm_referral_context=Ay78W9ybEvGv2D8HWFEsUQoiOKwk19VXnXMFW7OxkdVXnSIGM-uCj5obwY2O3vJtCTs8VHFqQhApxOQRiolqBsAADfPF_WDBAFUReydeBtCoqzNSceZkRVWiBm7AB65vjKPvcgNLgvRNcibBI-K0Gky24tnHEsN0WS2A8I3gL13jYxVOpMQMC2CGjfyfNL1NX-3jF6YbwLq5JWcizLhcMtPu4b-UZ5ra4lhxIBUx2fHKCalHmwrUP_WzQZSqOsk6&clid=15238076&vid=krepitvmodelsbersdx43f3000dbar02holderlcds5066f30eb6f0b664&mclid=1003&distr_type=7&utm_source=partner_network&pp=900&utm_medium=link&utm_campaign=15238076",
+        "checked_at": "2026-12-11T20:58:47.995Z",
         "clid": "15238076",
         "compliance_mode": "non_ad_storefront",
         "creative": null,
@@ -120,6 +216,30 @@
       },
       "placement_id": "model-sber-sdx-43f3000dba-r02-holder-lcds-5066",
       "rank": 2
+    },
+    {
+      "model_id": "sber-sdx-43f3000dba",
+      "model_path": "/modeli/sber-sdx-43f3000dba/",
+      "offer": {
+        "affiliate_href": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-nastennyy-naklonno-povorotnyy-kromax-atlantis-45--do-65-dyuymov--vesa-400x400/103730423130?refid=x16vnh07xzjxdx8ngjgttfe1xpfdaicj&utm_referral_context=d4OdlJqxPgtFkcXmj2GTOuFakZaTa1Bziey1f_vT_Qe2CLrXfzhMBsfayJbxxOQw73z6sOPLyPoylNz2dP7rwyeDowFQc3uvAt_rx0dROz0ophq9LY6mW02r9vR_3TT6buJekx3H9B_Oj8Bm1ZC9PSEfGbJumooSzriH3GhgJgh0wS1n9fj7j1JMKu2egGXMDp8Ix426Otpldd9GqpecOgqL9U4AMqtkFrV986e7lBZz4Fl8aRtDMZ9DzNqHgxgc&clid=15238076&vid=krepitvmodelsbersdx43f3000dbar03kromaxatlantis45d783e7cb893a&mclid=1003&distr_type=7&utm_source=partner_network&pp=900&utm_medium=link&utm_campaign=15238076",
+        "checked_at": "2026-12-11T20:58:48.592Z",
+        "clid": "15238076",
+        "compliance_mode": "non_ad_storefront",
+        "creative": null,
+        "eligibility": "publishable",
+        "entity_id": "kromax-atlantis-45",
+        "entity_kind": "mount",
+        "id": "model-sber-sdx-43f3000dba-r03-kromax-atlantis-45",
+        "market_source_url": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-nastennyy-naklonno-povorotnyy-kromax-atlantis-45--do-65-dyuymov--vesa-400x400/103730423130",
+        "page_name": "POKUPKI_PRODUCT",
+        "page_path": "/kronshteyny/kromax-atlantis-45/",
+        "product_photo": "https://avatars.mds.yandex.net/get-mpic/18207042/2a0000019a9b76101cbf1678097257740f59/optimize",
+        "publishable": true,
+        "title": "Кронштейн для телевизора настенный наклонно-поворотный Kromax ATLANTIS-45 / до 65 дюймов / vesa 400x400",
+        "vid": "krepitvmodelsbersdx43f3000dbar03kromaxatlantis45d783e7cb893a"
+      },
+      "placement_id": "model-sber-sdx-43f3000dba-r03-kromax-atlantis-45",
+      "rank": 3
     }
   ],
   "schema_version": 1

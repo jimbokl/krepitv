@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-10T19:48:58.110Z",
+  "generated_at": "2026-12-11T21:00:22.502Z",
   "placements": [
     {
       "model_id": "xiaomi-tv-a-43-2025",
       "model_path": "/modeli/xiaomi-tv-a-43-2025/",
       "offer": {
-        "affiliate_href": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-holder-lcds-5066-chernyy-22-42-maks30kg-nastennyy-povorot-i-naklon/103193855557?refid=o3ywe1qg1h2w6rbtzz2e5c8c9nvov66w&utm_referral_context=gV5Aeptfa-m1xZX6d_FnFHCH-E3EI1aUEkH1IHNUPM011W-EQF9bdalcwYQRE74XGntdhwCEjxi6dbi2ApFAEt0CT8yWb4Akkf614Rr1Il3oMAyNXfV65ue2Uj8Nk3n1ZjrVMPFkEwjCXHWkUhfjvoof4Ceg7Q0FZoTY4b604APIuOW6CAwltbcU7QzAQyOACZb0Wo2EwE3k-ixYuXwO7gHpqinJs-fWqRtfDOtUspRPyutDLxDFXHaNub0AqxYm&clid=15238076&vid=krepitvmodelxiaomitva432025r02holderlcds506652a4fb6bbe90&mclid=1003&distr_type=7&utm_source=partner_network&pp=900&utm_medium=link&utm_campaign=15238076",
-        "checked_at": "2026-12-10T19:48:36.921Z",
+        "affiliate_href": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-holder-lcds-5066-chernyy-22-42-maks30kg-nastennyy-povorot-i-naklon/103193855557?refid=3qcvo3rk86deo946a3laaxprbq4poelq&utm_referral_context=KxKMCkNflTJYGx4cBBauxxAJb-EDkyFmzWXmfAR8slrSGfC8Dg3JQFZxa1ZpCdmsaBhgHy9MNgcF5LHuF-bBqEVJmSFbdr_YnCRhkXjkJySp2Hqd6w6A6q4qrx-R0dXoK-v1sk7haiCNT5z7xByrN1ycNAPIVqOY9YZ84Dotf7xLk2lp0yyV1GAfIpy2i9U_OAuPCBuRvjdC0RFsWLScAOJ-177Va9VvOUF4K-BU6JUCV5DSnlNKYZSBeB5xhdBO&clid=15238076&vid=krepitvmodelxiaomitva432025r02holderlcds506652a4fb6bbe90&mclid=1003&distr_type=7&utm_source=partner_network&pp=900&utm_medium=link&utm_campaign=15238076",
+        "checked_at": "2026-12-11T21:00:02.696Z",
         "clid": "15238076",
         "compliance_mode": "non_ad_storefront",
         "creative": null,
@@ -26,11 +26,35 @@
       "rank": 2
     },
     {
+      "model_id": "xiaomi-tv-a-43-2025",
+      "model_path": "/modeli/xiaomi-tv-a-43-2025/",
+      "offer": {
+        "affiliate_href": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-nastennyy-naklonno-povorotnyy-kromax-atlantis-45--do-65-dyuymov--vesa-400x400/103730423130?refid=dx1dk5mr7gsj05pttna89mnkjqwafsze&utm_referral_context=bbLe3HIfWBb2ZtlP2k9Pa7Aoj8HqJPPO1_bOJVNRBAql5Ky1HMo0KTQwR2yye81p5PvRk1kZPs5Ky994Id2lUHr0_185oqxW5FQRomlpLZzKGGIqnx90na0Hs-oe1cPvkC685il8hlBc-_7mIPSQUvlr6b_FW3RiCQHZD9zdGNCJ8QFP2auizGysW6ZpLSu_UfplIfuvwvqhGmiwP4EG81spFE52hJbveP7h4dvVOf5CI12jbHeTsJArXbQghMCb&clid=15238076&vid=krepitvmodelxiaomitva432025r03kromaxatlantis453e5f957fa112&mclid=1003&distr_type=7&utm_source=partner_network&pp=900&utm_medium=link&utm_campaign=15238076",
+        "checked_at": "2026-12-11T21:00:03.308Z",
+        "clid": "15238076",
+        "compliance_mode": "non_ad_storefront",
+        "creative": null,
+        "eligibility": "publishable",
+        "entity_id": "kromax-atlantis-45",
+        "entity_kind": "mount",
+        "id": "model-xiaomi-tv-a-43-2025-r03-kromax-atlantis-45",
+        "market_source_url": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-nastennyy-naklonno-povorotnyy-kromax-atlantis-45--do-65-dyuymov--vesa-400x400/103730423130",
+        "page_name": "POKUPKI_PRODUCT",
+        "page_path": "/kronshteyny/kromax-atlantis-45/",
+        "product_photo": "https://avatars.mds.yandex.net/get-mpic/18207042/2a0000019a9b76101cbf1678097257740f59/optimize",
+        "publishable": true,
+        "title": "Кронштейн для телевизора настенный наклонно-поворотный Kromax ATLANTIS-45 / до 65 дюймов / vesa 400x400",
+        "vid": "krepitvmodelxiaomitva432025r03kromaxatlantis453e5f957fa112"
+      },
+      "placement_id": "model-xiaomi-tv-a-43-2025-r03-kromax-atlantis-45",
+      "rank": 3
+    },
+    {
       "model_id": "xiaomi-tv-a-50-2025",
       "model_path": "/modeli/xiaomi-tv-a-50-2025/",
       "offer": {
-        "affiliate_href": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-holder-lcds-5066-chernyy-22-42-maks30kg-nastennyy-povorot-i-naklon/103193855557?refid=ixzvavb5vkihc14r9yek30p1mczg2bg6&utm_referral_context=KLawUGpHGJuzGUgemKHhvNcWyU5KdtAEC6XMpb3ipyjZbHRPjQqNHxrAPRlsy2tcHc3wYtMfA2idEBtwCwbneuSCqY2wNs69_AcOjqMJu2k2RjCTvIb9lYFiiNUZ6rsCobovMroxB9niQkVmzpNE-EUHb_d02hJt4R9gF3MY1VJrWD-F42awrhFNf4Qy8kGxKqEVSYk1__WozGrt6y2cDEnE2MKZOAwVz-Hhqql4tg3b2nlVhRDo4fzbwV0WZHIl&clid=15238076&vid=krepitvmodelxiaomitva502025r02holderlcds50664317696c3e01&mclid=1003&distr_type=7&utm_source=partner_network&pp=900&utm_medium=link&utm_campaign=15238076",
-        "checked_at": "2026-12-10T19:48:38.885Z",
+        "affiliate_href": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-holder-lcds-5066-chernyy-22-42-maks30kg-nastennyy-povorot-i-naklon/103193855557?refid=zwe7lf3leorlm3imyn7c1hexzu5o8zl8&utm_referral_context=_JspwLOYc2CwsrdecV2HOLMBupCVYJIOZRYRrRKq38oORDjwMnccHeYAV_mm21GccdSZnD4DVQao5oM71S2gR0dsKsGQrEh_D0024GykvRsoiuFjk-k2JtRzz2xr3vF9ZSvbH69IYe36svJ_nZOO5LElABzGJP40pvTXb95YMX_iFCpkexA-ifCIFkVgdSry-O0kEURw4VoGMwCNc333fFKC9vb6hpeU7RZv2oDouh1-I4mtIHQLp5iTe3LDSbLe&clid=15238076&vid=krepitvmodelxiaomitva502025r02holderlcds50664317696c3e01&mclid=1003&distr_type=7&utm_source=partner_network&pp=900&utm_medium=link&utm_campaign=15238076",
+        "checked_at": "2026-12-11T21:00:04.645Z",
         "clid": "15238076",
         "compliance_mode": "non_ad_storefront",
         "creative": null,
@@ -50,11 +74,59 @@
       "rank": 2
     },
     {
+      "model_id": "xiaomi-tv-a-50-2025",
+      "model_path": "/modeli/xiaomi-tv-a-50-2025/",
+      "offer": {
+        "affiliate_href": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-nastennyy-naklonno-povorotnyy-kromax-atlantis-45--do-65-dyuymov--vesa-400x400/103730423130?refid=epowwvfo8mmlm8qwnsskuqug6qhyoxdn&utm_referral_context=zX2_F3l_5nLU5Ri_FYHCWyVCfWhe7dr2oVDGm4jbp6PSPwFPyZTNB3Y4F-TU7O3fb2R1qcqmPogbOY42ft95cI13aD1ce5I8XZ13_0mnYRe99wCpdvjPs0PDTX-L8WmkjK4bSfSARrcXVCqIZmh6466wXVrrc3FpjXmmhvrxIefl6u0GIsnBsOOCuUofB0zT9c_h4LeXdlRl_n9rY4_c6klYhR7IwEOfDt4UPGbdTWUaCBTdyZn2ZmbV67RqYerl&clid=15238076&vid=krepitvmodelxiaomitva502025r03kromaxatlantis45ff6d3d9c1e88&mclid=1003&distr_type=7&utm_source=partner_network&pp=900&utm_medium=link&utm_campaign=15238076",
+        "checked_at": "2026-12-11T21:00:05.242Z",
+        "clid": "15238076",
+        "compliance_mode": "non_ad_storefront",
+        "creative": null,
+        "eligibility": "publishable",
+        "entity_id": "kromax-atlantis-45",
+        "entity_kind": "mount",
+        "id": "model-xiaomi-tv-a-50-2025-r03-kromax-atlantis-45",
+        "market_source_url": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-nastennyy-naklonno-povorotnyy-kromax-atlantis-45--do-65-dyuymov--vesa-400x400/103730423130",
+        "page_name": "POKUPKI_PRODUCT",
+        "page_path": "/kronshteyny/kromax-atlantis-45/",
+        "product_photo": "https://avatars.mds.yandex.net/get-mpic/18207042/2a0000019a9b76101cbf1678097257740f59/optimize",
+        "publishable": true,
+        "title": "Кронштейн для телевизора настенный наклонно-поворотный Kromax ATLANTIS-45 / до 65 дюймов / vesa 400x400",
+        "vid": "krepitvmodelxiaomitva502025r03kromaxatlantis45ff6d3d9c1e88"
+      },
+      "placement_id": "model-xiaomi-tv-a-50-2025-r03-kromax-atlantis-45",
+      "rank": 3
+    },
+    {
       "model_id": "xiaomi-tv-a-55-2025",
       "model_path": "/modeli/xiaomi-tv-a-55-2025/",
       "offer": {
-        "affiliate_href": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-nastennyy-naklonno-povorotnyy-kromax-dix-18--do-65-dyuymov--vesa-400x400/103730426851?refid=2o8cub98h1n3ruj6j98t4e12b060j9l2&utm_referral_context=tQ17-hHnYG0bIo_nP3vVGyBfjrWAFDaX-WBshQxSEmcelPWb0YkxxbAUM6YSAFqyuIqvAmdVoQ_x-xd9WyOiRF5-kS0fxQvQ6F0ZzMuFWRKjzZ5Bq7lP-0FOSfj0kBcYsYpDBgu5qA2SPch6MFb8OmKCb3wCFhBdBM88k_efkcQ5UUDor4BxsPLlnS6TI2gS5VWAjXj2zHxC8Q47D5iIaMzua0NhqqTOanmhhbwTOSIvmlgnBc2CL3rC2Jb_gEls&clid=15238076&vid=krepitvmodelxiaomitva552025r02kromaxdix186a9755d15baf&mclid=1003&distr_type=7&utm_source=partner_network&pp=900&utm_medium=link&utm_campaign=15238076",
-        "checked_at": "2026-12-10T19:48:40.931Z",
+        "affiliate_href": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-nastennyy-naklonno-povorotnyy-kromax-atlantis-45--do-65-dyuymov--vesa-400x400/103730423130?refid=il16jw1l23u4anjbum67uxs98hlr7omf&utm_referral_context=BUt2Fw6g-YxMM1bfN6P9-nsgEbHwMpFfNaymiACe5XmhMYjBxeq8udPkErH_QBQKNR6GvWlHCiYxj5KQ-zZ5HKIWxWDafFOvKSH4tlsK7OYCC_VfGSyvs9mE31bwhLmMqCQd13GdP9VKt4wR3dus2XfC6gChqdfopZBcE1i7s5q4C3m59pNaeQUzDpnysQXVnxU9oj1ZXMyI0mM0EYWO5iXbFLjjJm1H6M4ixRXbJNzephc16l_VP8vBN81guDcf&clid=15238076&vid=krepitvmodelxiaomitva552025r01kromaxatlantis453f708c36870c&mclid=1003&distr_type=7&utm_source=partner_network&pp=900&utm_medium=link&utm_campaign=15238076",
+        "checked_at": "2026-12-11T21:00:05.837Z",
+        "clid": "15238076",
+        "compliance_mode": "non_ad_storefront",
+        "creative": null,
+        "eligibility": "publishable",
+        "entity_id": "kromax-atlantis-45",
+        "entity_kind": "mount",
+        "id": "model-xiaomi-tv-a-55-2025-r01-kromax-atlantis-45",
+        "market_source_url": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-nastennyy-naklonno-povorotnyy-kromax-atlantis-45--do-65-dyuymov--vesa-400x400/103730423130",
+        "page_name": "POKUPKI_PRODUCT",
+        "page_path": "/kronshteyny/kromax-atlantis-45/",
+        "product_photo": "https://avatars.mds.yandex.net/get-mpic/18207042/2a0000019a9b76101cbf1678097257740f59/optimize",
+        "publishable": true,
+        "title": "Кронштейн для телевизора настенный наклонно-поворотный Kromax ATLANTIS-45 / до 65 дюймов / vesa 400x400",
+        "vid": "krepitvmodelxiaomitva552025r01kromaxatlantis453f708c36870c"
+      },
+      "placement_id": "model-xiaomi-tv-a-55-2025-r01-kromax-atlantis-45",
+      "rank": 1
+    },
+    {
+      "model_id": "xiaomi-tv-a-55-2025",
+      "model_path": "/modeli/xiaomi-tv-a-55-2025/",
+      "offer": {
+        "affiliate_href": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-nastennyy-naklonno-povorotnyy-kromax-dix-18--do-65-dyuymov--vesa-400x400/103730426851?refid=un3m70ozpmz3wyqx27hf4jaqj3mn9ar1&utm_referral_context=6kMvIHSH3aIHgfsJfVqo5VTdo57G98REXo8Gxcc9sabXAqlFbw4Aji4vrfUhigr2czMaGFXNy_D3jt2_MU0sJ5fJjzcA30wT5ovEYFv2fOY5Jw6u0T5mVUXzSIGKznfn2oZ6jmMVb3oVo5UWPZ3tIwBjNCHaWYofDj8hkTeXMYzOQBeBftCDBf1k9QB9LDUaIQVcxUKnzp0Pg6a9J1yWFmCTYgQ36l3LKB8QDYGytBUAcOGaXr4XYuGsPz9SF1NC&clid=15238076&vid=krepitvmodelxiaomitva552025r02kromaxdix186a9755d15baf&mclid=1003&distr_type=7&utm_source=partner_network&pp=900&utm_medium=link&utm_campaign=15238076",
+        "checked_at": "2026-12-11T21:00:06.438Z",
         "clid": "15238076",
         "compliance_mode": "non_ad_storefront",
         "creative": null,
@@ -77,8 +149,8 @@
       "model_id": "xiaomi-tv-a-55-2025",
       "model_path": "/modeli/xiaomi-tv-a-55-2025/",
       "offer": {
-        "affiliate_href": "https://market.yandex.ru/card/kromax-flat-4-black-nastennyy-kronshteyn-dlya-ledlcd-televizorov-dlya-tv-32-60/103196138017?refid=2vpx03ifq525gn9q1aw5fr5jfk9l5l6k&utm_referral_context=kTWVNG58OY267yGoudx4dnqNEias_gkw-CmhDFiBws-ASRTdHSk8bOdLDf6G1naP5VhwAHk37txSmf9zutdxeQmdd1umMsavNZMKNeJOtLAvdQOdim1fHzgtbaYMNBRa_1o2sD4RPHZITsvxsgqd666qnNj75YilyabuHAaC6hokft9Im_n48af2vvZBL5IAz4rKvuAJYEOAbKdBS7mIyD-ewv1BR3CP01CiQv_31WKneVA26vfrvw,,&clid=15238076&vid=krepitvmodelxiaomitva552025r03kromaxflat4fc1cbc365aa3&mclid=1003&distr_type=7&utm_source=partner_network&pp=900&utm_medium=link&utm_campaign=15238076",
-        "checked_at": "2026-12-10T19:48:41.575Z",
+        "affiliate_href": "https://market.yandex.ru/card/kromax-flat-4-black-nastennyy-kronshteyn-dlya-ledlcd-televizorov-dlya-tv-32-60/103196138017?refid=volwuyq9zzs2y0tue4qdy5zwnv5dos0c&utm_referral_context=ImkJPHgNdZSxoUsgy-eGUtOe1MLeq-Fmuoqn9ZEJR95y8jAjztBDEeaaS8tL2t6Azv2wX6MHDpCbU3aG0qPtu8j0Y5RU0s5v-FsqF2au8cS_plgQL04LBVCpXcurA0rzJC--TdzXPDJFi1p6dI1jjsJRiKvuHWFy2bdSx70ilQlGAvnqjWV7lU1_p6jdkRWnkjM3EXsIv2H6lNOrj7Gy3o-dEkvOaxmc9j320tmNTQuEMylERcbuYQ,,&clid=15238076&vid=krepitvmodelxiaomitva552025r03kromaxflat4fc1cbc365aa3&mclid=1003&distr_type=7&utm_source=partner_network&pp=900&utm_medium=link&utm_campaign=15238076",
+        "checked_at": "2026-12-11T21:00:07.060Z",
         "clid": "15238076",
         "compliance_mode": "non_ad_storefront",
         "creative": null,
@@ -98,11 +170,35 @@
       "rank": 3
     },
     {
+      "model_id": "xiaomi-tv-a-pro-32-2026",
+      "model_path": "/modeli/xiaomi-tv-a-pro-32-2026/",
+      "offer": {
+        "affiliate_href": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-nastennyy-naklonno-povorotnyy-kromax-atlantis-45--do-65-dyuymov--vesa-400x400/103730423130?refid=agvg81km5k6uz9tf91am3r5jlbwwmc06&utm_referral_context=635RXdK8nDyXgfECKl0Zn0JkmgWClhfyXhenNmjQfia2vby9ZWecHNwlQHkTKrATxvS-f1cotzx7Ni9w34O9G59WnfryVXrbu9qhXh-hMJKHNhkLd9YSEkAjGJEsM65TaoPr9aOmhw2-ALa5AcVX4KU66z9RmDOy7YicX_hG0JDon6ubNkVSAlY9eQb82D4R9b3boJb5pvEDHENTfeJHKM_of2OKT8HQ_626ZWBzUIi5kGE1WPJDA5vH7o74qt8C&clid=15238076&vid=krepitvmodelxiaomitvapro322026r01kromaxatlantis45f064b7767f3f&mclid=1003&distr_type=7&utm_source=partner_network&pp=900&utm_medium=link&utm_campaign=15238076",
+        "checked_at": "2026-12-11T21:00:07.681Z",
+        "clid": "15238076",
+        "compliance_mode": "non_ad_storefront",
+        "creative": null,
+        "eligibility": "publishable",
+        "entity_id": "kromax-atlantis-45",
+        "entity_kind": "mount",
+        "id": "model-xiaomi-tv-a-pro-32-2026-r01-kromax-atlantis-45",
+        "market_source_url": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-nastennyy-naklonno-povorotnyy-kromax-atlantis-45--do-65-dyuymov--vesa-400x400/103730423130",
+        "page_name": "POKUPKI_PRODUCT",
+        "page_path": "/kronshteyny/kromax-atlantis-45/",
+        "product_photo": "https://avatars.mds.yandex.net/get-mpic/18207042/2a0000019a9b76101cbf1678097257740f59/optimize",
+        "publishable": true,
+        "title": "Кронштейн для телевизора настенный наклонно-поворотный Kromax ATLANTIS-45 / до 65 дюймов / vesa 400x400",
+        "vid": "krepitvmodelxiaomitvapro322026r01kromaxatlantis45f064b7767f3f"
+      },
+      "placement_id": "model-xiaomi-tv-a-pro-32-2026-r01-kromax-atlantis-45",
+      "rank": 1
+    },
+    {
       "model_id": "xiaomi-tv-a-pro-43-2025",
       "model_path": "/modeli/xiaomi-tv-a-pro-43-2025/",
       "offer": {
-        "affiliate_href": "https://market.yandex.ru/card/kronshteyn-na-stenu-dlya-televizora-32-65-onkron-nn24-fiksirovannyy-do-50-kg-chernyy/102126398329?refid=ovb78ol7ipwys938sw167hanh6gejbcq&utm_referral_context=zsTjQZq1uQ4xud3lnyUI5MF5j9a-nFMdT4KRP3OZ09dMiXp_Yh-A_86sb_2Xj_voxCs0dBEEV00ig13XtMNQU3dlxZKN2lcj5j70WCIawblzmaQbAQoGxA7v5e2Ndx0sMP0bt46ofc9u2ZS3dx7MX5za9kMMSti_Q0G6Yi7OlveSrFrX1I_UUkwRjfzvNB0TRrSGDFOgo7p5WMHzFCwWTU3nk42TCq-Vo-CXkpOPHGwWnWBx0P0j34jleSig9K1z&clid=15238076&vid=krepitvmodelxiaomitvapro432025r03onkronnn24f3c1e7a492f4&mclid=1003&distr_type=7&utm_source=partner_network&pp=900&utm_medium=link&utm_campaign=15238076",
-        "checked_at": "2026-12-10T19:48:45.571Z",
+        "affiliate_href": "https://market.yandex.ru/card/kronshteyn-na-stenu-dlya-televizora-32-65-onkron-nn24-fiksirovannyy-do-50-kg-chernyy/102126398329?refid=w3usve8ttotubrlzdds1gntif76zf98a&utm_referral_context=p9mISrT_GsahV3p_I3EvOFwEguONK761QD_iddJqrY7eQrFmP_VgyjiLjGDDGbPnWGaLaZeTGyNnMEHExVAzTCVr-Mpc9GHEWCeGm3c-EfTZQ23SC5EpccIv5awVBwuw3LqkwRn_ZrEzEkxNn0R1I61WOMHRKx0XkzE8h_bh9F6_AMMToVGYLyCMIQVltVGRSaGNAAhINRK_FtC-6Q6u9XA_5jWIFWbAc4RPbMF655SvoNcEb9Ar7yZJEnwnl62J&clid=15238076&vid=krepitvmodelxiaomitvapro432025r03onkronnn24f3c1e7a492f4&mclid=1003&distr_type=7&utm_source=partner_network&pp=900&utm_medium=link&utm_campaign=15238076",
+        "checked_at": "2026-12-11T21:00:10.847Z",
         "clid": "15238076",
         "compliance_mode": "non_ad_storefront",
         "creative": null,
@@ -125,8 +221,8 @@
       "model_id": "xiaomi-tv-a-pro-55-2025",
       "model_path": "/modeli/xiaomi-tv-a-pro-55-2025/",
       "offer": {
-        "affiliate_href": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-nastennyy-naklonno-povorotnyy-kromax-dix-18--do-65-dyuymov--vesa-400x400/103730426851?refid=a02syo78mnpqpy352sux6gc1pcqxflts&utm_referral_context=dzmgJnzGHKC7V91NX3DxgGHfSvzKlvOSLkPqSlpfVYuIwB_UfX3ltR5PTX88p2aNC-pmrK_2bQqqwvJ92aPNLFU5ZzZAtrR5ZcEfdYBnt4HW5CbujtBw-nULvAZ89lovwddgZ7oym4aTihdfGFnGk-DNuAThTrnpu-hCFK4HnlGAxMd6c1AajGmUPcu7V67IrU6Awv6cF0NI4toSY-JMGsU2SRAwRwSJ3smLArGXMmbSg2lR7MKLFeTJsNxghqOb&clid=15238076&vid=krepitvmodelxiaomitvapro552025r02kromaxdix181fecfdf0fb02&mclid=1003&distr_type=7&utm_source=partner_network&pp=900&utm_medium=link&utm_campaign=15238076",
-        "checked_at": "2026-12-10T19:48:46.919Z",
+        "affiliate_href": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-nastennyy-naklonno-povorotnyy-kromax-dix-18--do-65-dyuymov--vesa-400x400/103730426851?refid=duthh33lz4ftgg7r1pcm75xcgz3b1to2&utm_referral_context=ysTsZQtmaP_rVDIdwPCDk33cKmzmLe52ItpOoyvjZ8XLhR5oNTILB8P9kNxiOsHA1WuFXbwfel2qLQRiEWx8kTCJ5WLBAW6LR5sXVY6fdPOp5cjzGW8i6ILg6jqqza27M27cY5BUsnIBv4hZdK61ZvcKSx-Iix3-EPQxSHvGfvEbW99M0NAcwlZJ3AHitmu0ANzJywHNyFZ-B7FLQc8b5Lz2p2473V5cNZLCJTUJ-i3DJpz5tpjpXoTHUU5J78TB&clid=15238076&vid=krepitvmodelxiaomitvapro552025r02kromaxdix181fecfdf0fb02&mclid=1003&distr_type=7&utm_source=partner_network&pp=900&utm_medium=link&utm_campaign=15238076",
+        "checked_at": "2026-12-11T21:00:12.067Z",
         "clid": "15238076",
         "compliance_mode": "non_ad_storefront",
         "creative": null,
@@ -149,8 +245,8 @@
       "model_id": "xiaomi-tv-a-pro-55-2025",
       "model_path": "/modeli/xiaomi-tv-a-pro-55-2025/",
       "offer": {
-        "affiliate_href": "https://market.yandex.ru/card/kromax-flat-4-black-nastennyy-kronshteyn-dlya-ledlcd-televizorov-dlya-tv-32-60/103196138017?refid=6gun3nci81eyk4082l4n8xa9ftplsf82&utm_referral_context=W5N51pVRwIHLmDqr5gTQiZaUX4iH4ZvvJawYQQgQJXZVkXCBqU5Cd9c0qz0unMMKFjcchHsI-mRjLEN7dTJ2TGRRQL7MpDsXXA4PTzd4V0s11kgiwqbT5n1F4eP7VdHxM3piLCKq-7fcvJ_kxR_DkbOmHHWWgVIt0D1p7sQbQRBlJaIsK3j-79oxPKr9eVS9Vwk1KGAGZeFYnJTupNmSY9RWydvp59ECioG7wM_aSc-gk85grHm1og,,&clid=15238076&vid=krepitvmodelxiaomitvapro552025r03kromaxflat4f1f7c00addb2&mclid=1003&distr_type=7&utm_source=partner_network&pp=900&utm_medium=link&utm_campaign=15238076",
-        "checked_at": "2026-12-10T19:48:47.590Z",
+        "affiliate_href": "https://market.yandex.ru/card/kromax-flat-4-black-nastennyy-kronshteyn-dlya-ledlcd-televizorov-dlya-tv-32-60/103196138017?refid=p5jf206rjvl14h8rkdgvdbinrrtqnx5j&utm_referral_context=zozuv2lL5XlzW_0J5TU0T6tiNIkw3ikFINnNcyxfdihhq7p92l3x5bP082AKs2tiNhjwUdJLITJBDeWtQ_s22b9xEwTr5pdS9ZY1FKeWxRdWzUH7v_k_6C3jX3kBW8BPlriSDcXk8JTVkrAJF8taS9hSSr3HtOClDJuPMon60NALww4cjNxhch7AW4GmWrTrS3gzKmTM1DGjuYuTnxWS7jcF_53nxMYtuavMM3ZwpztyZeytZqHPEQ,,&clid=15238076&vid=krepitvmodelxiaomitvapro552025r03kromaxflat4f1f7c00addb2&mclid=1003&distr_type=7&utm_source=partner_network&pp=900&utm_medium=link&utm_campaign=15238076",
+        "checked_at": "2026-12-11T21:00:12.698Z",
         "clid": "15238076",
         "compliance_mode": "non_ad_storefront",
         "creative": null,
@@ -173,8 +269,8 @@
       "model_id": "xiaomi-tv-a-pro-55-2026",
       "model_path": "/modeli/xiaomi-tv-a-pro-55-2026/",
       "offer": {
-        "affiliate_href": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-nastennyy-naklonno-povorotnyy-kromax-dix-18--do-65-dyuymov--vesa-400x400/103730426851?refid=ov2a0eufchweal1jxnfc6kcv5ie4uc4y&utm_referral_context=BLB3G7qTnE5RH4q7ueRZAJ_XrXS7S3G7Di_Ac-2Fqfik90HuX_WCIFBcoO88V_23OWZVqHOAF-K0UrJeFacljU5LVd62sy7qQitaFFh-5rC_U6Zz-czRcLYR51ibutjTmgHhcOTGVHVulWjpaR6FBjwOXOtfomO-GFXzH2UsDMbsVywIcEbMVbQhor563Uc4cu6JHSEFTKlhI0C77rYJqL6s-ufCpMuHV0_trIGJ_FSy9zBt6QhJbGWckTVq03BM&clid=15238076&vid=krepitvmodelxiaomitvapro552026r01kromaxdix185df4e239c2df&mclid=1003&distr_type=7&utm_source=partner_network&pp=900&utm_medium=link&utm_campaign=15238076",
-        "checked_at": "2026-12-10T19:48:48.260Z",
+        "affiliate_href": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-nastennyy-naklonno-povorotnyy-kromax-dix-18--do-65-dyuymov--vesa-400x400/103730426851?refid=mydi067eflnu1x21vp5z752eu5kjlydr&utm_referral_context=NMJOoxotRdRzlG2xbeaxempbpF4oaL1f6jSypl5eM_a1TaRQ1cENqznm-Av5ht31xnDeW_k0rajSPIeYqYBQCbfjznfpTVhazqZvXLjJKES0tBj7Wb13-8O6qeq4lgfre-r9hwFtyaBtLIwcPZIc7MVxlSzUcE6ylf1WOyLzo0emyt53fDS-Dg0KG9Dd07gEm4tPweQVt4T4xoWMjLa3WC7e7ZGfP35BIvgCAXiHV-_zECNSn0_S4UvN9c47lPlX&clid=15238076&vid=krepitvmodelxiaomitvapro552026r01kromaxdix185df4e239c2df&mclid=1003&distr_type=7&utm_source=partner_network&pp=900&utm_medium=link&utm_campaign=15238076",
+        "checked_at": "2026-12-11T21:00:13.306Z",
         "clid": "15238076",
         "compliance_mode": "non_ad_storefront",
         "creative": null,
@@ -197,8 +293,8 @@
       "model_id": "xiaomi-tv-a-pro-55-2026",
       "model_path": "/modeli/xiaomi-tv-a-pro-55-2026/",
       "offer": {
-        "affiliate_href": "https://market.yandex.ru/card/kronshteyn-na-stenu-dlya-televizora-32-65-onkron-nn24-fiksirovannyy-do-50-kg-chernyy/102126398329?refid=u47c9g0r9ouoahppl13xmfiucr4q3ua2&utm_referral_context=jhqqVHLRfeFlExL9og9pWMEJvcS0X5MGdtXZciQTftHLtSDcDkt6tncArwCeO__kUXoj6GwKZlgwOqbg5r_JSrqaFLmCyvojSRALoknrx4_Kg8OramH_omMIz2jhF_vgtpheMCLAXaXXk01bOXkS9ZQiKVQD3j1qpC4qqDrC78rUUDHWdpgNJxC7bGvef_X_-2cezec_R5-7D8H7QTDxpZ091X0IirUtQGgEOaoU8F1UayA1F5er_nVpcHFKOxdV&clid=15238076&vid=krepitvmodelxiaomitvapro552026r02onkronnn24fa18038d4e12&mclid=1003&distr_type=7&utm_source=partner_network&pp=900&utm_medium=link&utm_campaign=15238076",
-        "checked_at": "2026-12-10T19:48:48.970Z",
+        "affiliate_href": "https://market.yandex.ru/card/kronshteyn-na-stenu-dlya-televizora-32-65-onkron-nn24-fiksirovannyy-do-50-kg-chernyy/102126398329?refid=d8880xjep1q36flqr7wn18sxorpgydq1&utm_referral_context=4gDQB6mg5TSQKHLHoo5uw8FZ-tV3WABQjKyKa1fHhneUqqPDqYFMh1QDwa3X5N0XbkwDbsIxpQRgP99ua8rLcli9tNhGl5wT5kd9YxeP8tRRPxPsovnYTpjB7nCqirvnGVGNOXm9XFmSXDN6Be23B_1qaiTPaHhH7x_Vjcy_NmQ4UcWQ_eCC5awqMJrjZUK8al5DFVozrjK1g9pDM6GmP9g3tZUWcMvtmcjd4z01DsghdpNXnD9HJ3tC4D438pBk&clid=15238076&vid=krepitvmodelxiaomitvapro552026r02onkronnn24fa18038d4e12&mclid=1003&distr_type=7&utm_source=partner_network&pp=900&utm_medium=link&utm_campaign=15238076",
+        "checked_at": "2026-12-11T21:00:13.904Z",
         "clid": "15238076",
         "compliance_mode": "non_ad_storefront",
         "creative": null,
@@ -221,8 +317,8 @@
       "model_id": "xiaomi-tv-a-pro-55-2026",
       "model_path": "/modeli/xiaomi-tv-a-pro-55-2026/",
       "offer": {
-        "affiliate_href": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-onkron-tm5-bw/4559285774?refid=j72dj0yomk533lqlg0sitkh31hop2fc3&utm_referral_context=YYWslW0D1v3uSx40YtK2oY9taE6O5LB5X8T9GELGQ_ddP_tc1wc8eNfJd8leNzEguijfoZYHFQS_8FDdBBA-Syea4zVeTWUIfh8pBANfWuZlatl7b3yRkTMInkt63QSd0_pSUZE5Yliv6cTLLYxjgsLI7kEVq145up1Ej7M24xhVEjpuBxcl22YTky7l78pnLccWL32CWIzIeud_QRzi8ZbTxByZYZFXgFVMGYIczNG9HVGIAqlYl5sG9pTu-OKG&clid=15238076&vid=krepitvmodelxiaomitvapro552026r03onkrontm5bw6dceb6c12a49&mclid=1003&distr_type=7&utm_source=partner_network&pp=900&utm_medium=link&utm_campaign=15238076",
-        "checked_at": "2026-12-10T19:48:49.695Z",
+        "affiliate_href": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-onkron-tm5-bw/4559285774?refid=ibm215pf2lftd0f7c8d3v5xspx199trb&utm_referral_context=WRNr_CNC32dq_rFsiZzd-oZYjacOgQ5QRegiZGd3lF-GIi0aNFBBQpn_WE3xkguRbckkTtpDz2QSNZXwzvyqNcb04hcLYBCeVZrnlSDay8P7SRh_EVgkx4CFqrJ71-1wfTKaonwE5sbEmv0ox8tFxd6vpblsdvjuFh4QHvYB3XHi_erb3VoOsBmADhR8YJE4-oqawpoB3Inai6QJL09e_WBxwYr29ihFCepXyeIptGbMvS-2wjO6g-KgrwOjGNLr&clid=15238076&vid=krepitvmodelxiaomitvapro552026r03onkrontm5bw6dceb6c12a49&mclid=1003&distr_type=7&utm_source=partner_network&pp=900&utm_medium=link&utm_campaign=15238076",
+        "checked_at": "2026-12-11T21:00:14.708Z",
         "clid": "15238076",
         "compliance_mode": "non_ad_storefront",
         "creative": null,
@@ -245,8 +341,8 @@
       "model_id": "xiaomi-tv-a-pro-65-2025",
       "model_path": "/modeli/xiaomi-tv-a-pro-65-2025/",
       "offer": {
-        "affiliate_href": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-nastennyy-naklonno-povorotnyy-kromax-dix-18--do-65-dyuymov--vesa-400x400/103730426851?refid=mxdnlgvgbqzz7a7lcml47nt61k4iudmb&utm_referral_context=SdGErze1iJn6bNQHxUlXIC2iAG4HaLN4CYj87Ymv6PGjun5ETOxy1a6FP9ItUNpNLmTV_W8hBiGy7Wv7y1HYm4YFUYgfGZKCPV6w-joxedo7QI8_zC7we6jCp8mRSlpODiOMVc56Y5HA_lJs7KX25Ig1laM9tebJ1aTe3UKJP1cE3Grzmm4loTpg3u_BVI8C0bHM-GhEgygtbIY9tFd9SQ1-hBDRP2sieaXw4hTJsaEQphco-JZChUvDPjNa05vB&clid=15238076&vid=krepitvmodelxiaomitvapro652025r03kromaxdix1808adb7452373&mclid=1003&distr_type=7&utm_source=partner_network&pp=900&utm_medium=link&utm_campaign=15238076",
-        "checked_at": "2026-12-10T19:48:51.662Z",
+        "affiliate_href": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-nastennyy-naklonno-povorotnyy-kromax-dix-18--do-65-dyuymov--vesa-400x400/103730426851?refid=xiotl8y66uaylvatjdikq42fnmg2iicy&utm_referral_context=OZ2Be5oWxuIZVK6vofVMPgYZroJR4nCN0Uvm9hSMXDzOXtU7RRqSn1qcebyPC8tfiJ5-Xs9Jt2_enHEWcif5qS_kKc0ef1_t8rrHAySA5vK257Uo9hQmzQEXKr70-8YgxIime7NOh2E6mtoCbA8uCrD2Hf09fjxdaKmyaPCkoHqdtSiCDqEUlZ8K6DCqSgNY1KIemx4NMOiO1TPMUYubHQIBn_9R43QPhPX0cxzpSdQq2q-Jxd5O80luFH3s9JkZ&clid=15238076&vid=krepitvmodelxiaomitvapro652025r03kromaxdix1808adb7452373&mclid=1003&distr_type=7&utm_source=partner_network&pp=900&utm_medium=link&utm_campaign=15238076",
+        "checked_at": "2026-12-11T21:00:16.548Z",
         "clid": "15238076",
         "compliance_mode": "non_ad_storefront",
         "creative": null,
@@ -269,8 +365,32 @@
       "model_id": "xiaomi-tv-s-pro-mini-led-55-2026",
       "model_path": "/modeli/xiaomi-tv-s-pro-mini-led-55-2026/",
       "offer": {
-        "affiliate_href": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-nastennyy-naklonno-povorotnyy-kromax-dix-18--do-65-dyuymov--vesa-400x400/103730426851?refid=p2plmmga0fg2agsn5ahfy6fbohvcx3dm&utm_referral_context=sqKRG63eemJDj8vmioMgz_4X9fy1cZjrCw1WC7ntHw9DamLNz2E23-jXh-N494z7Zf5PXtOsPU0UjK5LIhCtrDdOiAFpjQwHTBGTTGyKgDrS6URABHb4Gtr1zjSlG-saTkg9pDEwK4bynr8ISeQ5UBoaPbpn6s1fdOkfeaEJTS0zkus2KM0CwhpKZVbbtsedp_9iFG1L6Y1afCzmwQ858sgVVQWoFgWkJgJHJ47f0Jit2EMzOtPpIulA2JP72kLd&clid=15238076&vid=krepitvmodelxiaomitvsprominiled552026r02kromaxdix18910b13257ee5&mclid=1003&distr_type=7&utm_source=partner_network&pp=900&utm_medium=link&utm_campaign=15238076",
-        "checked_at": "2026-12-10T19:48:53.015Z",
+        "affiliate_href": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-nastennyy-naklonno-povorotnyy-kromax-atlantis-45--do-65-dyuymov--vesa-400x400/103730423130?refid=8f96w3eke4wpjua6i7rtmlbajqar8s9r&utm_referral_context=5kUh8NqrShfVTT16vI70DMtY1AakVnr6eio164TAJqWwnu9rIAlA9IXI69E1oemJFoGrpL873xo8fkBkMePOnI-Y7GgVT9bK_VpBBuLB1CyCILS8zojI0c19AK4iE8GhSg18zAsrluTMyOf7KR6eDNDCg8ZMwMUmi0FGE9Ttx8UlXT7X33xZ_glkSIBNjg0H6-y1jEtKmG-yRZoOdMLt6Zh0J9HOm7qk9iMP8XwZz8C6yePkwn0Si0q5E_yDFxSF&clid=15238076&vid=krepitvmodelxiaomitvsprominiled552026r01kromaxatlantis45de9f4c2a65f4&mclid=1003&distr_type=7&utm_source=partner_network&pp=900&utm_medium=link&utm_campaign=15238076",
+        "checked_at": "2026-12-11T21:00:17.213Z",
+        "clid": "15238076",
+        "compliance_mode": "non_ad_storefront",
+        "creative": null,
+        "eligibility": "publishable",
+        "entity_id": "kromax-atlantis-45",
+        "entity_kind": "mount",
+        "id": "model-xiaomi-tv-s-pro-mini-led-55-2026-r01-kromax-atlantis-45",
+        "market_source_url": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-nastennyy-naklonno-povorotnyy-kromax-atlantis-45--do-65-dyuymov--vesa-400x400/103730423130",
+        "page_name": "POKUPKI_PRODUCT",
+        "page_path": "/kronshteyny/kromax-atlantis-45/",
+        "product_photo": "https://avatars.mds.yandex.net/get-mpic/18207042/2a0000019a9b76101cbf1678097257740f59/optimize",
+        "publishable": true,
+        "title": "Кронштейн для телевизора настенный наклонно-поворотный Kromax ATLANTIS-45 / до 65 дюймов / vesa 400x400",
+        "vid": "krepitvmodelxiaomitvsprominiled552026r01kromaxatlantis45de9f4c2a65f4"
+      },
+      "placement_id": "model-xiaomi-tv-s-pro-mini-led-55-2026-r01-kromax-atlantis-45",
+      "rank": 1
+    },
+    {
+      "model_id": "xiaomi-tv-s-pro-mini-led-55-2026",
+      "model_path": "/modeli/xiaomi-tv-s-pro-mini-led-55-2026/",
+      "offer": {
+        "affiliate_href": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-nastennyy-naklonno-povorotnyy-kromax-dix-18--do-65-dyuymov--vesa-400x400/103730426851?refid=s73t1oimw0ygx3ygs5fvoa6zrcn566ud&utm_referral_context=UZ5_mGZPiKgnMbWQ5XENhOdrar5wQ_O9ZJ9Q0oWWZhr4VYInok412E-l9bYK-PsawldQSMfugT9EH_nuQ4RoNWTz714yln6ks5-XztJJGypoN4Cu3kq-zhg-b5dB-ZeEN9teAblvFn9zSTAlSqNwTRQL-_2cNbO3h5tnC7-2U_JP2Glb6mUKs3GTW8nk-tWoYS0_Pxsi8WJGkD-YkUj3K7QR-P8VFDWidcF0RpsK8b_2dibQzERqkxlqS1FM3rCW&clid=15238076&vid=krepitvmodelxiaomitvsprominiled552026r02kromaxdix18910b13257ee5&mclid=1003&distr_type=7&utm_source=partner_network&pp=900&utm_medium=link&utm_campaign=15238076",
+        "checked_at": "2026-12-11T21:00:17.818Z",
         "clid": "15238076",
         "compliance_mode": "non_ad_storefront",
         "creative": null,
@@ -293,8 +413,8 @@
       "model_id": "xiaomi-tv-s-pro-mini-led-55-2026",
       "model_path": "/modeli/xiaomi-tv-s-pro-mini-led-55-2026/",
       "offer": {
-        "affiliate_href": "https://market.yandex.ru/card/kromax-flat-4-black-nastennyy-kronshteyn-dlya-ledlcd-televizorov-dlya-tv-32-60/103196138017?refid=9cawymq6s9w8bi4aqa1sdyt5bucar10t&utm_referral_context=Bo8OO41UjwnL2ZhIRyxNAJsV_cQXnckja2-VPyCCeniFexAQvP9sC1VrN2Q5PRoEfqP59EBUYqQoWJJUi37DyWgMaa8syKb5l7n6pszEjHv9T-m_E93F02qNs_VSNrqmGE2fNQRP-BZrQup61ZXOyXM3io8rY0cQHuU5t8vP2Z5511LVFW7g0qif-XIDL7Cs85MQFnqN1GoZssapa8XWQWEtpBvk56qTWYXF8dh128ffZ_XIeglt9w,,&clid=15238076&vid=krepitvmodelxiaomitvsprominiled552026r03kromaxflat4a2d101aeb7cf&mclid=1003&distr_type=7&utm_source=partner_network&pp=900&utm_medium=link&utm_campaign=15238076",
-        "checked_at": "2026-12-10T19:48:53.677Z",
+        "affiliate_href": "https://market.yandex.ru/card/kromax-flat-4-black-nastennyy-kronshteyn-dlya-ledlcd-televizorov-dlya-tv-32-60/103196138017?refid=poouomsom51q7m2zxtpzbf8z8748fl5e&utm_referral_context=hIh_-tgjY2i-jDe5GtyUYbvtW9tlbTbEADflsR3jZa1hM2WEAD2KilcKX7zAbloxXn53qNuOHOxuUC47X9SJ8O9N0zfZ9FnSLChboYhKKGbPAHXAKQwnxQg_FNYEtSTb1C2zsNNyeuHPeeGaFHg4z2cNSwViKo9Rdde-SdqgoUEWuHf55scWI32NqfdSkpemaaawJm9fla0XLv5dti3yD6ZIpXrN6bmBjt8ZsjaT-orYgFU0B_8LMA,,&clid=15238076&vid=krepitvmodelxiaomitvsprominiled552026r03kromaxflat4a2d101aeb7cf&mclid=1003&distr_type=7&utm_source=partner_network&pp=900&utm_medium=link&utm_campaign=15238076",
+        "checked_at": "2026-12-11T21:00:18.438Z",
         "clid": "15238076",
         "compliance_mode": "non_ad_storefront",
         "creative": null,
@@ -317,8 +437,8 @@
       "model_id": "xiaomi-tv-s-pro-mini-led-75-2026",
       "model_path": "/modeli/xiaomi-tv-s-pro-mini-led-75-2026/",
       "offer": {
-        "affiliate_href": "https://market.yandex.ru/card/kronshteyn-dlya-televizorov-onkron-tm6-chernyy/5720427358?refid=6qlrogw0lmd2ok2py27relapqpnoponl&utm_referral_context=-Kyy_4MXz2_IJyGHtDHrJEJ-7dCZZXnbki5z-XmovCZtipWIHYdswvj2cJWcVid4CHPvuDOICNjImzzKz3LHut-H6jYB4Qb8P31c0y8vSe4u69KSXlwuTr2MImnjmPgFAY7-02pIPMQ4bFmy2iIEEciMaDwdBJCkYeSSvI5dr4viaNCd6Mqfjr5ry-vQsquqM9_cdJK4Cs4cOPGjytnNByy2Q9lg0fZfpArGmueXvIDDHWK0fpnLaB3dmVwnD5zp&clid=15238076&vid=krepitvmodelxiaomitvsprominiled752026r02onkrontm6447ba02eb92c&mclid=1003&distr_type=7&utm_source=partner_network&pp=900&utm_medium=link&utm_campaign=15238076",
-        "checked_at": "2026-12-10T19:48:55.030Z",
+        "affiliate_href": "https://market.yandex.ru/card/kronshteyn-dlya-televizorov-onkron-tm6-chernyy/5720427358?refid=ojfsbz1vixjsikz8skhnd4eiqhqff225&utm_referral_context=YQE5vZNu6JwMpWLt9uFiruIiK_zri1-yvR0ImrbqqkJLEtt6bJ-iJ0rU8D7M7Ks6NkDEljjt6pqwftNWuMTr7FyDzeqa0z-kqeuVHuTYZF85v9r4PvvZ92I-oVYHauePmKDcM4MbwTpzwvT4ia5eG_4dHtuhKkhn2fyLFJy55F5ndhV9rfiyO3vfl8VqqFh8at27xEgDSwtK_JJ79iVTZCOsfelspjt-QbTmI1gijIc2xmBvSqdmQIC7Ew6GvN3F&clid=15238076&vid=krepitvmodelxiaomitvsprominiled752026r02onkrontm6447ba02eb92c&mclid=1003&distr_type=7&utm_source=partner_network&pp=900&utm_medium=link&utm_campaign=15238076",
+        "checked_at": "2026-12-11T21:00:19.669Z",
         "clid": "15238076",
         "compliance_mode": "non_ad_storefront",
         "creative": null,

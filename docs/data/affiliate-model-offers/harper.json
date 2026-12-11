@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-10T19:48:58.110Z",
+  "generated_at": "2026-12-11T21:00:22.502Z",
   "placements": [
     {
       "model_id": "harper-24r470t",
       "model_path": "/modeli/harper-24r470t/",
       "offer": {
-        "affiliate_href": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-holder-lcds-5066-chernyy-22-42-maks30kg-nastennyy-povorot-i-naklon/103193855557?refid=66nrxlwo1bjld4id8lgnnjouwijtphvj&utm_referral_context=hNDoECYWSjgBZJx41a5c3XRlYcnHgxW6FlRSUs6vdq5rVujpal8As3AQWAz76Mnpmk6Ogs2yvogppRmOs1N8W1HSJvn13D9NW5R0ZYlRaLzhKLvayVBCS54z6YHcj553T2ZaUER0eETcJ8kUTo6mpF9yYKlv5uj16BRCzd7sSu50f8NcImk9T3ROr5tcUfLiJHRtA_VKoPHLoW9b1Tf7tUW5dJ62rQAhPE0G3Bc5STmY4Cl1GUsO8gjd-NSyoW5D&clid=15238076&vid=krepitvmodelharper24r470tr02holderlcds5066354a3a2f1aea&mclid=1003&distr_type=7&utm_source=partner_network&pp=900&utm_medium=link&utm_campaign=15238076",
-        "checked_at": "2026-12-10T19:44:02.553Z",
+        "affiliate_href": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-holder-lcds-5066-chernyy-22-42-maks30kg-nastennyy-povorot-i-naklon/103193855557?refid=gjlpc3iuzc5vtsfbp5p94li2yjetrpz8&utm_referral_context=0kO7Neywmje0Qqjop1tMpzAp3yTWpVCcXiSh2wVDF1TG841l0VpLn1e2tIx20NhP0IAeFOutdD2_GkKAU_EaAN5D5m1025LPzpePlhejibkoVBs3l9XcbmH6qaUfyNYpofUhpeBIDRxh34ecqBlNkNrtZoM-XCj2SwpotWy3z2Ua42QBpL3bssqYosozmLTFckqAlS_nw048YpGTYVFrNjxyKQx2_SzKZ8vs5FIV0VCULwthQAGueDKOnLGXbfUv&clid=15238076&vid=krepitvmodelharper24r470tr02holderlcds5066354a3a2f1aea&mclid=1003&distr_type=7&utm_source=partner_network&pp=900&utm_medium=link&utm_campaign=15238076",
+        "checked_at": "2026-12-11T20:55:49.148Z",
         "clid": "15238076",
         "compliance_mode": "non_ad_storefront",
         "creative": null,
@@ -26,11 +26,35 @@
       "rank": 2
     },
     {
+      "model_id": "harper-24r470t",
+      "model_path": "/modeli/harper-24r470t/",
+      "offer": {
+        "affiliate_href": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-nastennyy-naklonno-povorotnyy-kromax-atlantis-45--do-65-dyuymov--vesa-400x400/103730423130?refid=d43h1podnvua2w2xwfnmklfct19iqt22&utm_referral_context=QeQnQyn3D6rX_NOD6iB8_HojnzSiLGTuvMDhH-E41n67GM-3k8p-ynNCyWXaFTTp80rUVXPQ8qhkZOxCKsUUSm1Iwve2LgE37uC5-J01WLfSW2CnufZHxFXVg0GFHa7aKf-bd8T1SXT0_N4MiwLzdQMvWefY1zX7LxWY5WsGGei7fQQZOE13aBul8JnQ2u_wgH8g5xKig-tFGo3LSf3Q35APKo1Sx1pMxJgOkmywSRGJGNo36_xmys5Wj0KK7-7F&clid=15238076&vid=krepitvmodelharper24r470tr03kromaxatlantis45ee41a2fadad8&mclid=1003&distr_type=7&utm_source=partner_network&pp=900&utm_medium=link&utm_campaign=15238076",
+        "checked_at": "2026-12-11T20:55:49.757Z",
+        "clid": "15238076",
+        "compliance_mode": "non_ad_storefront",
+        "creative": null,
+        "eligibility": "publishable",
+        "entity_id": "kromax-atlantis-45",
+        "entity_kind": "mount",
+        "id": "model-harper-24r470t-r03-kromax-atlantis-45",
+        "market_source_url": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-nastennyy-naklonno-povorotnyy-kromax-atlantis-45--do-65-dyuymov--vesa-400x400/103730423130",
+        "page_name": "POKUPKI_PRODUCT",
+        "page_path": "/kronshteyny/kromax-atlantis-45/",
+        "product_photo": "https://avatars.mds.yandex.net/get-mpic/18207042/2a0000019a9b76101cbf1678097257740f59/optimize",
+        "publishable": true,
+        "title": "Кронштейн для телевизора настенный наклонно-поворотный Kromax ATLANTIS-45 / до 65 дюймов / vesa 400x400",
+        "vid": "krepitvmodelharper24r470tr03kromaxatlantis45ee41a2fadad8"
+      },
+      "placement_id": "model-harper-24r470t-r03-kromax-atlantis-45",
+      "rank": 3
+    },
+    {
       "model_id": "harper-32r670t",
       "model_path": "/modeli/harper-32r670t/",
       "offer": {
-        "affiliate_href": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-holder-lcds-5066-chernyy-22-42-maks30kg-nastennyy-povorot-i-naklon/103193855557?refid=nsl2m2039lpho9gap8s90i56m8w4ddlz&utm_referral_context=zOt7l9rXxGtqluYLeyFYAEHwN5LNtt8PsFYddtfDel3XEroQjhRa90f9HMYmPLXdAXFc8_9DQWLvtieqUfAMwWAVhaHwp5xLarEEEUzh81l6Momm9vDJbhJ07CGTxQSqUGNMiBZzzpfwCUCT2IUg1Wx5FTFhJhBNvUGtcQPBjEsHUMlN9s5hrkybw6sTtwDZ70DR6W5EJWfGoZcjMrGX_CsGg_QprQTny42C__zi_6dfJy-3z9lPKQVPx34eYRra&clid=15238076&vid=krepitvmodelharper32r670tr02holderlcds5066bfbe59499581&mclid=1003&distr_type=7&utm_source=partner_network&pp=900&utm_medium=link&utm_campaign=15238076",
-        "checked_at": "2026-12-10T19:44:04.533Z",
+        "affiliate_href": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-holder-lcds-5066-chernyy-22-42-maks30kg-nastennyy-povorot-i-naklon/103193855557?refid=dpswbo5jjyb3qy9urrxdkvtk1x5sht9s&utm_referral_context=-0LAuI8Ax5TJD8f-h1dBkh1xIFqX7U78RdS0rIe8_0X4495Kvq2T6yHpnBTZrvPIC_6IotlfPllevPtgwWSXqB6bRTkU4YQT2uDhvCiJn026WDUBFPTDSnUir-OSfaoZf_7D_gZZfHVxrIOxLYXYViwKVbmgESjgcMIRvsxQt4opCfopk0g9T9__OIy7KG6gh5QFYEq2L67JUdzzvw6_S3_iZ1rBHHz5mD-5QVShqqxuMPkX7EGMKjWqqFU72T5K&clid=15238076&vid=krepitvmodelharper32r670tr02holderlcds5066bfbe59499581&mclid=1003&distr_type=7&utm_source=partner_network&pp=900&utm_medium=link&utm_campaign=15238076",
+        "checked_at": "2026-12-11T20:55:50.940Z",
         "clid": "15238076",
         "compliance_mode": "non_ad_storefront",
         "creative": null,
@@ -50,11 +74,35 @@
       "rank": 2
     },
     {
+      "model_id": "harper-32r670t",
+      "model_path": "/modeli/harper-32r670t/",
+      "offer": {
+        "affiliate_href": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-nastennyy-naklonno-povorotnyy-kromax-atlantis-45--do-65-dyuymov--vesa-400x400/103730423130?refid=29f5e32os0d82x55h9dd41a752252gk8&utm_referral_context=7EmbO_zazelqcJC4mM3i5PJ35H0NnhhM6M87WRLPvypHEx5wW1e8HGgszfXzgyX6MpXpzlRklYC612ym-8eKRvJT33BUcdu4n1bckzTt6aOT-CANbScCGHkVJPtVh15gbw_nlqfgGN9DCWU8J8DeCHeVL2EEnarVQB_Xg-AN_PNHlNtCswSp1FJCLRfR1L9sxGkOcCnLt0NdwFFOUJYFcB_YQWTO8-5H1JRecWE-unuNiQSjG9dmbUDXAL0JkR7F&clid=15238076&vid=krepitvmodelharper32r670tr03kromaxatlantis45194857c58c3b&mclid=1003&distr_type=7&utm_source=partner_network&pp=900&utm_medium=link&utm_campaign=15238076",
+        "checked_at": "2026-12-11T20:55:51.550Z",
+        "clid": "15238076",
+        "compliance_mode": "non_ad_storefront",
+        "creative": null,
+        "eligibility": "publishable",
+        "entity_id": "kromax-atlantis-45",
+        "entity_kind": "mount",
+        "id": "model-harper-32r670t-r03-kromax-atlantis-45",
+        "market_source_url": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-nastennyy-naklonno-povorotnyy-kromax-atlantis-45--do-65-dyuymov--vesa-400x400/103730423130",
+        "page_name": "POKUPKI_PRODUCT",
+        "page_path": "/kronshteyny/kromax-atlantis-45/",
+        "product_photo": "https://avatars.mds.yandex.net/get-mpic/18207042/2a0000019a9b76101cbf1678097257740f59/optimize",
+        "publishable": true,
+        "title": "Кронштейн для телевизора настенный наклонно-поворотный Kromax ATLANTIS-45 / до 65 дюймов / vesa 400x400",
+        "vid": "krepitvmodelharper32r670tr03kromaxatlantis45194857c58c3b"
+      },
+      "placement_id": "model-harper-32r670t-r03-kromax-atlantis-45",
+      "rank": 3
+    },
+    {
       "model_id": "harper-40f720t",
       "model_path": "/modeli/harper-40f720t/",
       "offer": {
-        "affiliate_href": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-holder-lcds-5066-chernyy-22-42-maks30kg-nastennyy-povorot-i-naklon/103193855557?refid=gx8z2cceda3hkxb3ezfzzocsfrvz8smm&utm_referral_context=Oa6e6noq0BYuPfCLXBfcpDQZ6cGOtO6RLbHuH7fo_fvay4Bw918ZZ8j8k-OXlUu0NwQtsV20SNpf6GyT5A-0JKiu3y-ICXWr8erw9eQa-E3oWAABqGzBnidbM_ghth4b3INYfj7Bvol1qqGnys2Q1DRrMqDF2sR_PaEzs_EvPUxP-2JCq0Vmuen400INngQYBzJr-Oo0Emth1lCX14jiCYzMu3bGp9S_XIfBFQexG1rB8oUqzxcR1-vTymq5s0tA&clid=15238076&vid=krepitvmodelharper40f720tr02holderlcds5066995259f064b8&mclid=1003&distr_type=7&utm_source=partner_network&pp=900&utm_medium=link&utm_campaign=15238076",
-        "checked_at": "2026-12-10T19:44:06.501Z",
+        "affiliate_href": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-holder-lcds-5066-chernyy-22-42-maks30kg-nastennyy-povorot-i-naklon/103193855557?refid=k3c4h2p8179to9bosfxs1s3sq3rh2rvq&utm_referral_context=legVIn2_Pau7g_CHRBkhWNgIZVKEq5yWFjItlXf5z8Q-nWfkvqKaGh_VhLBJc_NDkyuyfoveyt9FAY2tyL-keYJ_2nY1otHRqPYO1aPj1TSVm39I1LR1a5uBScSkhaYHyyu39DdypUJ9WVOUFztNGReV45e6KfDMtr0FdhV3f6qxmR0pMedPA-6VBqa4wMYNLs4V2xKCx4svjMnjV-G963_BmyS52wTeQiRLn1GCCO38nIUs_-TqBorIrYd3Lv4K&clid=15238076&vid=krepitvmodelharper40f720tr02holderlcds5066995259f064b8&mclid=1003&distr_type=7&utm_source=partner_network&pp=900&utm_medium=link&utm_campaign=15238076",
+        "checked_at": "2026-12-11T20:55:52.796Z",
         "clid": "15238076",
         "compliance_mode": "non_ad_storefront",
         "creative": null,
@@ -74,11 +122,35 @@
       "rank": 2
     },
     {
+      "model_id": "harper-40f720t",
+      "model_path": "/modeli/harper-40f720t/",
+      "offer": {
+        "affiliate_href": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-nastennyy-naklonno-povorotnyy-kromax-atlantis-45--do-65-dyuymov--vesa-400x400/103730423130?refid=yj7pbqy1jwg2brpgcod9c0mecrm6uuty&utm_referral_context=fUQfelxcUfH6BgOVz_CmzFQtV_JiWHS-kGsNGUm1OSSSyyDV3trCL74AAwFNKHx7fCsPqFmYoYy4dQysvFAwXMM_-bqUUaUYbP3UPAyX7MIzzyJ_nMgczT7vuNJYY0KtN-VQk3Md4CI0YE6lLWeqqiKec4Ow24swcoVH2YVMnZ870vv5f04_vVT5J3QvoimwhGilhZ8qjVIPmXp7AvGhkYxKsVyDlpVd3aaTZCD_gqXZY4Y52e13ftc5WULAjx-e&clid=15238076&vid=krepitvmodelharper40f720tr03kromaxatlantis45fc67b4822dbc&mclid=1003&distr_type=7&utm_source=partner_network&pp=900&utm_medium=link&utm_campaign=15238076",
+        "checked_at": "2026-12-11T20:55:53.405Z",
+        "clid": "15238076",
+        "compliance_mode": "non_ad_storefront",
+        "creative": null,
+        "eligibility": "publishable",
+        "entity_id": "kromax-atlantis-45",
+        "entity_kind": "mount",
+        "id": "model-harper-40f720t-r03-kromax-atlantis-45",
+        "market_source_url": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-nastennyy-naklonno-povorotnyy-kromax-atlantis-45--do-65-dyuymov--vesa-400x400/103730423130",
+        "page_name": "POKUPKI_PRODUCT",
+        "page_path": "/kronshteyny/kromax-atlantis-45/",
+        "product_photo": "https://avatars.mds.yandex.net/get-mpic/18207042/2a0000019a9b76101cbf1678097257740f59/optimize",
+        "publishable": true,
+        "title": "Кронштейн для телевизора настенный наклонно-поворотный Kromax ATLANTIS-45 / до 65 дюймов / vesa 400x400",
+        "vid": "krepitvmodelharper40f720tr03kromaxatlantis45fc67b4822dbc"
+      },
+      "placement_id": "model-harper-40f720t-r03-kromax-atlantis-45",
+      "rank": 3
+    },
+    {
       "model_id": "harper-43f670ts",
       "model_path": "/modeli/harper-43f670ts/",
       "offer": {
-        "affiliate_href": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-holder-lcds-5066-chernyy-22-42-maks30kg-nastennyy-povorot-i-naklon/103193855557?refid=n3t9046rlfsts7ym5xrv0q4u8lyuqv7u&utm_referral_context=JN-SkT505BQJpfpaZgs3J8tBwGy7Wu3QHRSfTaDG4lmxWtOPt8Kz9Rpp_X_TYSw8I1fZ5G60SW5eZU8tcv9MM4nFSae2k9XOs2x6vKWFP8cAUcA7ZAs7NxcsIj4gbgIkXgRIi0ucm_ouMnLKjeXS5InrdQz3cv0l58u4uR9oGvx1rmp1YCg6BXOJajyVC0GHntA6EFtArwa8FJRO2p6rS-pXPYjHe-llSq7PUe7zDdtG4c4aAlE1D0zK-31l4dDm&clid=15238076&vid=krepitvmodelharper43f670tsr02holderlcds5066ebe0f8d381b0&mclid=1003&distr_type=7&utm_source=partner_network&pp=900&utm_medium=link&utm_campaign=15238076",
-        "checked_at": "2026-12-10T19:44:08.445Z",
+        "affiliate_href": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-holder-lcds-5066-chernyy-22-42-maks30kg-nastennyy-povorot-i-naklon/103193855557?refid=0k3njxncyj9pf5phd23xalqv2sp6hnsv&utm_referral_context=NicGP9BQ-dJr_U10OngaXgM6QQ3RY_SQ0za-5kuK-aTonbcWQ8VJmebWj2mL4MVDehNh7Wxp5fN7BJdnhb988dDmvsHtQpkS6NQCa5SdouZgLZgSYNDdAS9u061TJVyZ_Zeox1YgIh8ylXneaCBJESSWGYg0JdgIsDJAI9aoJE6Juej7rXLcfig-Vp41QVXsR3pd5HPR7DwSyzXCFjThBcJcfaqOxgSAEGnrwGYMsCFddwOHSJHE1lPHwK0dPvAZ&clid=15238076&vid=krepitvmodelharper43f670tsr02holderlcds5066ebe0f8d381b0&mclid=1003&distr_type=7&utm_source=partner_network&pp=900&utm_medium=link&utm_campaign=15238076",
+        "checked_at": "2026-12-11T20:55:54.684Z",
         "clid": "15238076",
         "compliance_mode": "non_ad_storefront",
         "creative": null,
@@ -96,6 +168,30 @@
       },
       "placement_id": "model-harper-43f670ts-r02-holder-lcds-5066",
       "rank": 2
+    },
+    {
+      "model_id": "harper-43f670ts",
+      "model_path": "/modeli/harper-43f670ts/",
+      "offer": {
+        "affiliate_href": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-nastennyy-naklonno-povorotnyy-kromax-atlantis-45--do-65-dyuymov--vesa-400x400/103730423130?refid=mty7y9qlmim07mi9rb37b6xq8xz2s71a&utm_referral_context=tQO-ftoBMS62NweHJ8buegmaKmHmx2xlqKbR30F-lmlK5S2btgKrIJWlweNR1ymnUHqxRYkuJKMFicJcsyFeb7CTI_vSuV-TAtR8QdOjI5ybPzWN4B--0BdTgm21JQBUEuTigTJ81SRY0RuswRc0stUSGYGUu2YAqmaXecLCIPqFV-6To3dVCj5R3Oh82ZIMxIYuxsbqZBLucc6lnQ6JBI06iOvDfW6x5jP73ksET4n1mjBYge_04jtcMW96mXs9&clid=15238076&vid=krepitvmodelharper43f670tsr03kromaxatlantis453513296d0b57&mclid=1003&distr_type=7&utm_source=partner_network&pp=900&utm_medium=link&utm_campaign=15238076",
+        "checked_at": "2026-12-11T20:55:55.298Z",
+        "clid": "15238076",
+        "compliance_mode": "non_ad_storefront",
+        "creative": null,
+        "eligibility": "publishable",
+        "entity_id": "kromax-atlantis-45",
+        "entity_kind": "mount",
+        "id": "model-harper-43f670ts-r03-kromax-atlantis-45",
+        "market_source_url": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-nastennyy-naklonno-povorotnyy-kromax-atlantis-45--do-65-dyuymov--vesa-400x400/103730423130",
+        "page_name": "POKUPKI_PRODUCT",
+        "page_path": "/kronshteyny/kromax-atlantis-45/",
+        "product_photo": "https://avatars.mds.yandex.net/get-mpic/18207042/2a0000019a9b76101cbf1678097257740f59/optimize",
+        "publishable": true,
+        "title": "Кронштейн для телевизора настенный наклонно-поворотный Kromax ATLANTIS-45 / до 65 дюймов / vesa 400x400",
+        "vid": "krepitvmodelharper43f670tsr03kromaxatlantis453513296d0b57"
+      },
+      "placement_id": "model-harper-43f670ts-r03-kromax-atlantis-45",
+      "rank": 3
     }
   ],
   "schema_version": 1
