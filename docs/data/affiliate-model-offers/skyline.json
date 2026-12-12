@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-11T21:00:22.502Z",
+  "generated_at": "2026-12-12T19:46:03.170Z",
   "placements": [
     {
       "model_id": "skyline-43lst6575",
       "model_path": "/modeli/skyline-43lst6575/",
       "offer": {
-        "affiliate_href": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-holder-lcds-5066-chernyy-22-42-maks30kg-nastennyy-povorot-i-naklon/103193855557?refid=xkis535xbe4n8rot6igre9vw1svkdgm9&utm_referral_context=EMnS0hq8hFwJ1Zr8OHs58qxuYcixexOIwuYfQQLpHz6TqLnntoYrF_xH_QEKUb5QedeEhxOLnJpRw1xVLAxhjv6Piu-glXP4vfgAbMqKUD-IF_h0vbMWp8ggiVln-I00R6LoTIkNyhrA2pEsYyZ99NZKakeoQW0m7CGzYsOO3ObRKWKughUcwD192RtdAF9Y0K-KiCd8WqAnhDbChffpQ1Xebvxx9Y4l7mMI97z6W7e-6F61cY_4Wp-XSy6-S4V-&clid=15238076&vid=krepitvmodelskyline43lst6575r02holderlcds506634112c4291d3&mclid=1003&distr_type=7&utm_source=partner_network&pp=900&utm_medium=link&utm_campaign=15238076",
-        "checked_at": "2026-12-11T20:58:49.835Z",
+        "affiliate_href": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-holder-lcds-5066-chernyy-22-42-maks30kg-nastennyy-povorot-i-naklon/103193855557?refid=9y6akx0t32f8nxpg5pq0rvnwkd8tigs2&utm_referral_context=2KJ8iDcMNgKoCemSbUkN0da_c1qafBDr7CVVFUmXLVeBdefoeKfh_b0NE2a3aFkGnHlYtCxYniW1rSCdiHOE4W28BPl4x96BxHRTyS1DWlyZRDQ55Ocw7UXzR6S-nli3tEm8WwZQphqxvRDsqtMOE4a1d_hQRACEUTiz59CqrCwLh6n9OsXEOfZ88vWKamGXXCMKuetrsWd4gjTLU_HKMcALqI8nXMenvWOFwAazT2ZxOvW_bKCPEttH5tuDbPDY&clid=15238076&vid=krepitvmodelskyline43lst6575r02holderlcds506634112c4291d3&mclid=1003&distr_type=7&utm_source=partner_network&pp=900&utm_medium=link&utm_campaign=15238076",
+        "checked_at": "2026-12-12T19:44:29.099Z",
         "clid": "15238076",
         "compliance_mode": "non_ad_storefront",
         "creative": null,
@@ -24,6 +24,30 @@
       },
       "placement_id": "model-skyline-43lst6575-r02-holder-lcds-5066",
       "rank": 2
+    },
+    {
+      "model_id": "skyline-43lst6575",
+      "model_path": "/modeli/skyline-43lst6575/",
+      "offer": {
+        "affiliate_href": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-nastennyy-naklonno-povorotnyy-kromax-atlantis-45--do-65-dyuymov--vesa-400x400/103730423130?refid=nq5irke16g9r9n1vsn7alx15bzjw1p34&utm_referral_context=MFOvVZSo3X3O248E1GGeWJelBf694pke9aCVtseu7LfqGQHVFbXyDehoiFuLYieJFetFTcOA43YIPcHtNlaqiyzc5EFZAah9v4BzG5tEuFtBEXHrIBU5ILChW36zTiSrWIcaGQwzzPspDvdX7uVYq_uIk4sDys8zN1fdjkR-2mHSxWsoDDa5NKk-GHstAGxVgpZOOLeYgXg2Yh3bHg98NDE4puoPLyAahO5zo6hhDkUruKrGCG2HV_qcP1BKTSUd&clid=15238076&vid=krepitvmodelskyline43lst6575r03kromaxatlantis453a73a8db352a&mclid=1003&distr_type=7&utm_source=partner_network&pp=900&utm_medium=link&utm_campaign=15238076",
+        "checked_at": "2026-12-12T19:44:29.709Z",
+        "clid": "15238076",
+        "compliance_mode": "non_ad_storefront",
+        "creative": null,
+        "eligibility": "publishable",
+        "entity_id": "kromax-atlantis-45",
+        "entity_kind": "mount",
+        "id": "model-skyline-43lst6575-r03-kromax-atlantis-45",
+        "market_source_url": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-nastennyy-naklonno-povorotnyy-kromax-atlantis-45--do-65-dyuymov--vesa-400x400/103730423130",
+        "page_name": "POKUPKI_PRODUCT",
+        "page_path": "/kronshteyny/kromax-atlantis-45/",
+        "product_photo": "https://avatars.mds.yandex.net/get-mpic/18207042/2a0000019a9b76101cbf1678097257740f59/optimize",
+        "publishable": true,
+        "title": "Кронштейн для телевизора настенный наклонно-поворотный Kromax ATLANTIS-45 / до 65 дюймов / vesa 400x400",
+        "vid": "krepitvmodelskyline43lst6575r03kromaxatlantis453a73a8db352a"
+      },
+      "placement_id": "model-skyline-43lst6575-r03-kromax-atlantis-45",
+      "rank": 3
     }
   ],
   "schema_version": 1

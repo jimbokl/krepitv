@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-11T21:00:22.502Z",
+  "generated_at": "2026-12-12T19:46:03.170Z",
   "placements": [
     {
       "model_id": "hyundai-h-led32bs5002",
       "model_path": "/modeli/hyundai-h-led32bs5002/",
       "offer": {
-        "affiliate_href": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-holder-lcds-5066-chernyy-22-42-maks30kg-nastennyy-povorot-i-naklon/103193855557?refid=ci48k50bpcq3rs19if3q56k6jrotgohi&utm_referral_context=3CR8_1HLTeUDyGWkVQpJNRozjpQsFHtr0tH2bnOj-NsCD9knhYYJ5VDo2KK9iIoYdVqqmGxePDt8vNKjEv23gY2oS2egya45x7chD8e_RrGrRPWtZyJXedinPwkZkbn9xhn7OltqW5WgFoIZi6bbF60pnANds-0t7mx8Z8aQqrNp_Q2VsYUv24YZPM2z08CcA9-DRvXztcl5USqbmfZ94_Rm0-QPFJHpn4m9H2lCYqH29YwyU52ffTWxX4-xovex&clid=15238076&vid=krepitvmodelhyundaihled32bs5002r02holderlcds506624cd80dd02ab&mclid=1003&distr_type=7&utm_source=partner_network&pp=900&utm_medium=link&utm_campaign=15238076",
-        "checked_at": "2026-12-11T20:56:50.449Z",
+        "affiliate_href": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-holder-lcds-5066-chernyy-22-42-maks30kg-nastennyy-povorot-i-naklon/103193855557?refid=q00q5mb3oino5oov996yf5x8zv8r49n4&utm_referral_context=xF4FxuPE4wJlbAqu6zZOdAK5QHKkkbwc16TdMiLpgbfeUAgiky1jWyU5i8kNlPoxWB4EsfEFDukg6A3-u_o-r-zbZqG6YFCBssNAHg1YLuY00eHhRGh-TPmoAgW34I0ozykzk1qxzDM5w2z97ReUBcbMgN0s7PetAM4Cj0E_N9SwjykuHDuOgPdRvqOi6wSjrBGLZ0CDv_VcN2CGryl6-4kcFMif17h_dK7pytaNqb32lw2_360259mDYLhMna8y&clid=15238076&vid=krepitvmodelhyundaihled32bs5002r02holderlcds506624cd80dd02ab&mclid=1003&distr_type=7&utm_source=partner_network&pp=900&utm_medium=link&utm_campaign=15238076",
+        "checked_at": "2026-12-12T19:42:28.255Z",
         "clid": "15238076",
         "compliance_mode": "non_ad_storefront",
         "creative": null,
@@ -26,11 +26,35 @@
       "rank": 2
     },
     {
+      "model_id": "hyundai-h-led32bs5002",
+      "model_path": "/modeli/hyundai-h-led32bs5002/",
+      "offer": {
+        "affiliate_href": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-nastennyy-naklonno-povorotnyy-kromax-atlantis-45--do-65-dyuymov--vesa-400x400/103730423130?refid=s4145ckqg8xot7ylm6q0tj603kfgvim2&utm_referral_context=uo7IDnIjJ51Ga5SJbZjW8PoMcpTQ10d2Dkdo5fpDoIThpf1O3nHTfpHmqpyxuMj8h4inZAG_tUCUIrqiTL40vXtRU8IHwcTygAZ2k6FGsPIZ-r32LIYGeDn5LlGPWCkbp2xn_KSTxyxLMGT-jPccYjFuDEW1CzFaMMAGeUm4ihRuY4mo1LGXylP4aPSR5W1gi096tn25Cpqh4LASQMbPeU-cBsDU-RJkNJF1BEiSExALsDqA80FEgBUu4RrCBm75&clid=15238076&vid=krepitvmodelhyundaihled32bs5002r03kromaxatlantis450edfce743126&mclid=1003&distr_type=7&utm_source=partner_network&pp=900&utm_medium=link&utm_campaign=15238076",
+        "checked_at": "2026-12-12T19:42:28.902Z",
+        "clid": "15238076",
+        "compliance_mode": "non_ad_storefront",
+        "creative": null,
+        "eligibility": "publishable",
+        "entity_id": "kromax-atlantis-45",
+        "entity_kind": "mount",
+        "id": "model-hyundai-h-led32bs5002-r03-kromax-atlantis-45",
+        "market_source_url": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-nastennyy-naklonno-povorotnyy-kromax-atlantis-45--do-65-dyuymov--vesa-400x400/103730423130",
+        "page_name": "POKUPKI_PRODUCT",
+        "page_path": "/kronshteyny/kromax-atlantis-45/",
+        "product_photo": "https://avatars.mds.yandex.net/get-mpic/18207042/2a0000019a9b76101cbf1678097257740f59/optimize",
+        "publishable": true,
+        "title": "Кронштейн для телевизора настенный наклонно-поворотный Kromax ATLANTIS-45 / до 65 дюймов / vesa 400x400",
+        "vid": "krepitvmodelhyundaihled32bs5002r03kromaxatlantis450edfce743126"
+      },
+      "placement_id": "model-hyundai-h-led32bs5002-r03-kromax-atlantis-45",
+      "rank": 3
+    },
+    {
       "model_id": "hyundai-h-led32bs5003",
       "model_path": "/modeli/hyundai-h-led32bs5003/",
       "offer": {
-        "affiliate_href": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-holder-lcds-5066-chernyy-22-42-maks30kg-nastennyy-povorot-i-naklon/103193855557?refid=9uc13hrkoeapw8fdkbnuh5nr4ja5hqqm&utm_referral_context=k0VNJtdBT7mcm9N7NklMC-esUKbjAWyfsgiwdmb6x96Yiu138rvVoe4DGmMXuX0YTsYLPDkXqJbT4b0d0MvG0NfDMrDzuqrYyK-G46-YscxIJgh99SmgCcPnw5sWEr-aSNIwTaNL14p-oHaccQqFSO9Yh0SJu5VUCoE7F0jshXI2PZsyFIjiAo9Vu8k7ffDxqVyU0_ae82aUu_Ew8SKMkqEgDEoBMzoeAGKpspalzRHQ3f3DSocjdQaZOBorcrKp&clid=15238076&vid=krepitvmodelhyundaihled32bs5003r02holderlcds506675ff27f732dd&mclid=1003&distr_type=7&utm_source=partner_network&pp=900&utm_medium=link&utm_campaign=15238076",
-        "checked_at": "2026-12-11T20:56:52.273Z",
+        "affiliate_href": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-holder-lcds-5066-chernyy-22-42-maks30kg-nastennyy-povorot-i-naklon/103193855557?refid=vq05v9t0iyicqlo0uys6bj0ar2gvditc&utm_referral_context=eu00zLR1g8pkVglnF9XVxY_62PXWZbn57akhBNyrLc8SakE5WxJexJDqxbVqbNF3EHh-S0lX6-gx73iZR5n8T6ZhY41NS0SgPdFwwxUbdOrS73kdS3Gtxcr62tkuvXdqliAnvyICJeECGf4Yvs9WKrgPKnqsl_fvDnBOd_bb4iH9ARv5nqjAD2NNVmoUk_IB9ugVzBnlODNZ9bjQSoThPBc7RFhigu5U4mReTkRsQUJeLA15KToWsAgT4G7zdbxp&clid=15238076&vid=krepitvmodelhyundaihled32bs5003r02holderlcds506675ff27f732dd&mclid=1003&distr_type=7&utm_source=partner_network&pp=900&utm_medium=link&utm_campaign=15238076",
+        "checked_at": "2026-12-12T19:42:30.613Z",
         "clid": "15238076",
         "compliance_mode": "non_ad_storefront",
         "creative": null,
@@ -50,11 +74,35 @@
       "rank": 2
     },
     {
+      "model_id": "hyundai-h-led32bs5003",
+      "model_path": "/modeli/hyundai-h-led32bs5003/",
+      "offer": {
+        "affiliate_href": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-nastennyy-naklonno-povorotnyy-kromax-atlantis-45--do-65-dyuymov--vesa-400x400/103730423130?refid=u0qompfn6lld3dshi4i2e83a75px5xub&utm_referral_context=ROCt9q8m5Fv4Gdp4vC8W188UwPgFB8Hdn6GJs2LUt3ALRgRhNSswyCKjZ9s8cK9eBtUcKq8kMk7zYDReOZhFcFZAurYRjcMcg4pPd5xvlWl35UyQyEJmeykiyvE1Lh-UnsC-XvlFWtteUBRBWS_9hFPrysgBFYFPJSq8mmRWtRuAPbvDDxb_qqvqfZ4XFhVvdepa6v3MvUy-aDFRlQqyF_5agEYdokGoWc69cv5DOn2lqEQfM64C-cMc2tdNibHE&clid=15238076&vid=krepitvmodelhyundaihled32bs5003r03kromaxatlantis458efdbd35e8a5&mclid=1003&distr_type=7&utm_source=partner_network&pp=900&utm_medium=link&utm_campaign=15238076",
+        "checked_at": "2026-12-12T19:42:31.243Z",
+        "clid": "15238076",
+        "compliance_mode": "non_ad_storefront",
+        "creative": null,
+        "eligibility": "publishable",
+        "entity_id": "kromax-atlantis-45",
+        "entity_kind": "mount",
+        "id": "model-hyundai-h-led32bs5003-r03-kromax-atlantis-45",
+        "market_source_url": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-nastennyy-naklonno-povorotnyy-kromax-atlantis-45--do-65-dyuymov--vesa-400x400/103730423130",
+        "page_name": "POKUPKI_PRODUCT",
+        "page_path": "/kronshteyny/kromax-atlantis-45/",
+        "product_photo": "https://avatars.mds.yandex.net/get-mpic/18207042/2a0000019a9b76101cbf1678097257740f59/optimize",
+        "publishable": true,
+        "title": "Кронштейн для телевизора настенный наклонно-поворотный Kromax ATLANTIS-45 / до 65 дюймов / vesa 400x400",
+        "vid": "krepitvmodelhyundaihled32bs5003r03kromaxatlantis458efdbd35e8a5"
+      },
+      "placement_id": "model-hyundai-h-led32bs5003-r03-kromax-atlantis-45",
+      "rank": 3
+    },
+    {
       "model_id": "hyundai-h-led40bs5011",
       "model_path": "/modeli/hyundai-h-led40bs5011/",
       "offer": {
-        "affiliate_href": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-holder-lcds-5066-chernyy-22-42-maks30kg-nastennyy-povorot-i-naklon/103193855557?refid=tettg1gpbsh0n5gyo0zhblsy8k0mgc9i&utm_referral_context=Ae1VjlRASGUYMjHKZsF352CcMM__zT-uCiK9d9UkkYQ3q2o9entj3a0dKGl65vMT5g3Ot4LQEKHBW1GQITKmrhG7l-gWJXrZbPR1oDvtSli9q7BRryo2KMRm1p1NNyjcinsCie7V__l77VT3RtFQ5XXNbT1Yz4OmVnv7EIbE_gSOzBiGq_cPEckIrkyVxxc_A_4hOJkC1qwuooxlQecQOCc-_SUEar0OMHhqLBQ1kEBewawuKr0LeCxNedeRvNT_&clid=15238076&vid=krepitvmodelhyundaihled40bs5011r02holderlcds5066f780f76bb78f&mclid=1003&distr_type=7&utm_source=partner_network&pp=900&utm_medium=link&utm_campaign=15238076",
-        "checked_at": "2026-12-11T20:56:54.128Z",
+        "affiliate_href": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-holder-lcds-5066-chernyy-22-42-maks30kg-nastennyy-povorot-i-naklon/103193855557?refid=17j5s4g1bjvecf53mkunfa9po9q0o5qo&utm_referral_context=d4AQqKbFKvpeDgtiDcEpAkbGHLf_JBGwBHBmjmVeHRsGqPSezJQfppT1jkXhfJ79-hCK-kSUkdJ5ftzuq8vFUY06axezXyO9c6QE1c8d-5Pom9MHB6MwC2sggiaFS_8pEWkXs0IMRaaLxUKSh74hWfC-n8qZkAY3MBYygXdX-kXkb741F-Bgjx3WGp20LmFlVK8Gq26J0GKTJAopS8duwuy-I8I_3qm03__zKlwnY2K8ObGkO7gz17ct5mM0l7LD&clid=15238076&vid=krepitvmodelhyundaihled40bs5011r02holderlcds5066f780f76bb78f&mclid=1003&distr_type=7&utm_source=partner_network&pp=900&utm_medium=link&utm_campaign=15238076",
+        "checked_at": "2026-12-12T19:42:32.436Z",
         "clid": "15238076",
         "compliance_mode": "non_ad_storefront",
         "creative": null,
@@ -72,6 +120,30 @@
       },
       "placement_id": "model-hyundai-h-led40bs5011-r02-holder-lcds-5066",
       "rank": 2
+    },
+    {
+      "model_id": "hyundai-h-led40bs5011",
+      "model_path": "/modeli/hyundai-h-led40bs5011/",
+      "offer": {
+        "affiliate_href": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-nastennyy-naklonno-povorotnyy-kromax-atlantis-45--do-65-dyuymov--vesa-400x400/103730423130?refid=fh81r8vwjzw6rly56d8zimbxpkaf7quh&utm_referral_context=5qmvf4c1UPLuV9cLlDRbBtgcCP-ghowv1OXS8MpKICvPJUq-c7eXxot_9iW-MzqXM4lCANDDcWjoRjF0xgNdM9Pa8r8jE_QOls3jLzScG-b6NyRKH7NQOzhQUnwzI30_WppIr3V4RE2XwpDKt1XlnfCC5TjZhMRX7GxLddYLzosmKE2Ugvw5m914S-kMzoF15l2d6Q2LjdG5eRkRxI-ZvIly118sj0jZt7Yefp_m3-BO6tgjhveQDxbraCMjx78i&clid=15238076&vid=krepitvmodelhyundaihled40bs5011r03kromaxatlantis455119c4077200&mclid=1003&distr_type=7&utm_source=partner_network&pp=900&utm_medium=link&utm_campaign=15238076",
+        "checked_at": "2026-12-12T19:42:33.038Z",
+        "clid": "15238076",
+        "compliance_mode": "non_ad_storefront",
+        "creative": null,
+        "eligibility": "publishable",
+        "entity_id": "kromax-atlantis-45",
+        "entity_kind": "mount",
+        "id": "model-hyundai-h-led40bs5011-r03-kromax-atlantis-45",
+        "market_source_url": "https://market.yandex.ru/card/kronshteyn-dlya-televizora-nastennyy-naklonno-povorotnyy-kromax-atlantis-45--do-65-dyuymov--vesa-400x400/103730423130",
+        "page_name": "POKUPKI_PRODUCT",
+        "page_path": "/kronshteyny/kromax-atlantis-45/",
+        "product_photo": "https://avatars.mds.yandex.net/get-mpic/18207042/2a0000019a9b76101cbf1678097257740f59/optimize",
+        "publishable": true,
+        "title": "Кронштейн для телевизора настенный наклонно-поворотный Kromax ATLANTIS-45 / до 65 дюймов / vesa 400x400",
+        "vid": "krepitvmodelhyundaihled40bs5011r03kromaxatlantis455119c4077200"
+      },
+      "placement_id": "model-hyundai-h-led40bs5011-r03-kromax-atlantis-45",
+      "rank": 3
     }
   ],
   "schema_version": 1
