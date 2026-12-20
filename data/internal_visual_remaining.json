@@ -57,7 +57,7 @@
     "src": "/assets/images/home-step-height.webp",
     "alt": "Человек примеряет расположение телевизора рулеткой",
     "caption": "Фото показывает примерку размеров и высоты, но не задаёт точки сверления. Габариты корпуса сверяйте отдельно.",
-    "ids": ["wall-planner", "tv-dimensions", "viewing-distance", "tv-zone-sockets", "wall-mounted-tv"]
+    "ids": ["xiaomi-rail-clearance", "wall-planner", "tv-dimensions", "viewing-distance", "tv-zone-sockets", "wall-mounted-tv"]
   },
   "mounting": {
     "src": "/assets/images/home-step-wall.webp",
@@ -69,7 +69,7 @@
     "src": "/assets/images/home-step-model.webp",
     "alt": "Человек ищет модель и сведения о креплении на телевизоре",
     "caption": "Фото иллюстрирует поиск данных. Пару отверстий VESA и винты сверяйте по паспорту вашей модели, а не по изображению.",
-    "ids": ["vesa", "vesa-200x200", "vesa-300x200", "vesa-200x100", "vesa-200x300", "vesa-400x300", "vesa-300x300", "vesa-400x400", "how-to-find-vesa"]
+    "ids": ["tcl-c6k-c7l-mount", "vesa", "vesa-200x200", "vesa-300x200", "vesa-200x100", "vesa-200x300", "vesa-400x300", "vesa-300x300", "vesa-400x400", "how-to-find-vesa"]
   },
   "mount-choice": {
     "src": "/assets/images/internal-mount-choice.webp",

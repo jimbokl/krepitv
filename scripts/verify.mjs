@@ -511,7 +511,9 @@ validateMarketModelPages(marketModelsManifest, models);
 const modelSearch = JSON.parse(
   await readFile(path.join(docs, "data/model-search.json"), "utf8"),
 );
+const modelGuideIds = ["tcl-c6k-c7l-mount", "xiaomi-rail-clearance"];
 const expectedIndexableUrlCount = baselineIndexableUrlCount
+  + modelGuideIds.length
   + 1 // Самостоятельная проверка крепления для монитора, 08.10.
   + 99 // Wi-Fi 5 ГГц сохраняет адрес, но теперь входит в основной SEO-реестр.
   + tvUniverseGuideIds.length
@@ -1940,6 +1942,7 @@ for (const id of tvUniverseGuideIds) {
   ) throw new Error(`Семантический спринт 06.10: неполный контракт руководства ${id}`);
 }
 const expectedGuideCount = expectedDailyGuideCount
+  + modelGuideIds.length
   + 99 // Wi-Fi 5 ГГц перенесён из смежного реестра в основной без второго URL.
   + tvUniverseGuideIds.length // Девять новых руководств и один расширенный canonical.
   + 20 // Спринт практических страниц 29.09.
@@ -2010,6 +2013,18 @@ for (const cohort of dailySeoCohorts) {
 }
 for (const page of dailyEvidenceGuidePages) {
   const html = htmlByRoute.get(dataPageRoute(page)) ?? "";
+  if (modelGuideIds.includes(page.id)) {
+    const linked = new Set(page.guide.steps.map((step) => step.model_id).filter(Boolean));
+    const expected = page.id === "xiaomi-rail-clearance" ? 3 : 2;
+    if (linked.size !== expected) throw new Error(`Проверьте число моделей в ${page.path}`);
+    for (const id of linked) {
+      const path = `/modeli/${id}/`;
+      if (!models.some((model) => model.id === id) || !html.includes(`href="${path}"`)
+        || !htmlByRoute.get(path)?.includes(`href="${page.path}"`)) {
+        throw new Error(`Проверьте взаимные ссылки ${page.path} и ${path}`);
+      }
+    }
+  }
   const expectedStepCount = page.id === "monitor-mount" ? 6 : 3;
   if (
     page.guide.steps.length !== expectedStepCount

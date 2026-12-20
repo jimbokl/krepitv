@@ -48,6 +48,7 @@ import { ConnectionHelper } from "../components/ConnectionHelper.jsx";
 import { CONNECTION_HELPERS } from "../lib/connectionHelpers.mjs";
 import { ViewingDistanceCalculator } from "../components/ViewingDistanceCalculator.jsx";
 import { PAGE_SCENES } from "../lib/instructionScenes.mjs";
+import { RailOverhangCalculator } from "../components/RailOverhangCalculator.jsx";
 import { modelHref } from "../lib/catalog.js";
 import { INTENT_TOOLS } from "../lib/intentTools.mjs";
 import { getInternalVisual } from "../lib/internalVisualPages.mjs";
@@ -404,6 +405,8 @@ function SeoArticle({ catalog, page }) {
     "monitor-workspace": "Крепления для мониторов",
   }[editorialPhoto.name] : seoPageKindLabel(page));
   const visualAction = {
+    "tcl-c6k-c7l-mount": { href: "#мастер", label: "Сравнить крепления" },
+    "xiaomi-rail-clearance": { href: "#мастер", label: "Проверить выступ" },
     "monitor-mount": { href: "#мастер", label: "Проверить монитор и крепление" },
     "phone-to-tv": { href: "#мастер-подключения", label: "Выбрать способ подключения" },
     "tv-no-signal": { href: "#мастер-проверки-сигнала", label: "Проверить сигнал" },
@@ -787,7 +790,17 @@ function SeoFollowupRoutes({ pageId }) {
   </nav>;
 }
 
+function GuideModelLink({ step }) {
+  if (!step.model_id) return null;
+  return (
+    <a className="mt-3 block font-bold text-technical underline underline-offset-4" href={modelHref({ id: step.model_id })}>
+      Кронштейны для {step.label}
+    </a>
+  );
+}
+
 function SeoEvidenceGuide({ guide, pageId }) {
+  const byModel = guide.steps.some((step) => step.model_id);
   const [selectedLabel, setSelectedLabel] = useState("");
   const selectedStep = guide.steps.find((step) => step.label === selectedLabel);
   const hasIntentTool = Boolean(INTENT_TOOLS[pageId]);
@@ -812,9 +825,10 @@ function SeoEvidenceGuide({ guide, pageId }) {
         {guide.heading}
       </h2>
       <p className="mt-3 max-w-4xl leading-relaxed text-muted">{guide.summary}</p>
+      {pageId === "xiaomi-rail-clearance" && <RailOverhangCalculator />}
       {pageId === "monitor-mount" ? <Suspense fallback={<p className="my-7 text-muted" role="status">Загружаем проверку монитора и крепления… Инструкция ниже уже доступна.</p>}><MonitorMountChecker /></Suspense> : pageId === "tv-aspect-ratio" ? <TvAspectRatioSimulator /> : SUBTITLE_PAGE_IDS.has(pageId) ? <Suspense fallback={<p className="my-7 text-muted" role="status">Загружаем помощник по субтитрам… Инструкция ниже уже доступна.</p>}><SubtitleHelpSection pageId={pageId} /></Suspense> : CONNECTION_HELPERS[pageId] ? <ConnectionHelper pageId={pageId} /> : hasIntentTool ? <IntentDecisionTool guide={guide} pageId={pageId} /> : (
       <fieldset className="mt-7 border-2 border-ink bg-white p-5" data-evidence-guide-tool="true">
-        <legend className="px-2 font-display text-2xl font-extrabold">Что вы наблюдаете?</legend>
+        <legend className="px-2 font-display text-2xl font-extrabold">{byModel ? "Код или серия на наклейке" : "Что вы наблюдаете?"}</legend>
         <div className="mt-2 grid gap-3 md:grid-cols-3">
           {guide.steps.map((step) => (
             <button
@@ -838,10 +852,11 @@ function SeoEvidenceGuide({ guide, pageId }) {
               <p className="font-mono text-xs uppercase text-action">Ваш следующий шаг</p>
               <h3 className="mt-2 font-display text-2xl font-extrabold">{selectedStep.title}</h3>
               <p className="mt-2 max-w-3xl leading-relaxed text-muted">{selectedStep.body}</p>
+              <GuideModelLink step={selectedStep} />
             </>
           ) : (
             <p className="max-w-2xl pt-3 leading-relaxed text-muted">
-              Выберите ближайшую ситуацию — подсказка формируется локально в браузере без регистрации и отправки данных.
+              {byModel ? "Выберите модель, чтобы увидеть размеры и ссылку на подбор кронштейна." : "Выберите ближайшую ситуацию — подсказка формируется локально в браузере без регистрации и отправки данных."}
             </p>
           )}
         </div>
@@ -865,7 +880,7 @@ function SeoEvidenceGuide({ guide, pageId }) {
               <tr className="border-t border-line align-top" id={`shag-${index + 1}`} data-evidence-guide-step={step.label} key={step.label}>
                 <th className="p-4 text-left font-display text-lg" scope="row">{step.label}</th>
                 <td className="p-4 font-semibold">{step.title}</td>
-                <td className="p-4 leading-relaxed text-muted">{step.body}</td>
+                <td className="p-4 leading-relaxed text-muted">{step.body}<GuideModelLink step={step} /></td>
               </tr>
             ))}
           </tbody>

@@ -170,6 +170,11 @@ export function getModelContextPages(model, pages) {
       label: `Кронштейны для телевизоров ${Number(model.diagonal_inches)}″`,
     },
   ];
+  for (const page of pages) {
+    if (page.guide?.steps?.some((step) => step.model_id === model.id)) {
+      candidates.unshift({ id: page.id, label: page.h1 });
+    }
+  }
   if (model.wall_mount_screws?.groups?.length) {
     candidates.push({
       id: "tv-mount-screws",

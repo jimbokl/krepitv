@@ -5,6 +5,7 @@ mod aspect_ratio;
 mod connection_helper;
 mod installation_kit;
 mod monitor_mount;
+mod rail;
 mod subtitle_help;
 mod tv_task_helper;
 

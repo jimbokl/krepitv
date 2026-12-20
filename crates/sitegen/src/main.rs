@@ -533,6 +533,8 @@ struct SeoEvidenceGuide {
 #[derive(Clone, Debug, Deserialize, Serialize)]
 #[serde(deny_unknown_fields)]
 struct SeoEvidenceStep {
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    model_id: Option<String>,
     label: String,
     title: String,
     body: String,
@@ -2610,6 +2612,16 @@ fn model_page_body(
             format!("Кронштейны для телевизоров {}″", tv.diagonal_inches),
         ),
     ];
+    for page in seo_pages.iter().filter(|page| {
+        page.guide.as_ref().is_some_and(|guide| {
+            guide
+                .steps
+                .iter()
+                .any(|step| step.model_id.as_deref() == Some(tv.id.as_str()))
+        })
+    }) {
+        context_candidates.insert(0, (page.id.clone(), page.h1.clone()));
+    }
     if tv.wall_mount_screws.is_some() {
         context_candidates.push((
             "tv-mount-screws".to_string(),
@@ -5128,8 +5140,12 @@ fn seo_evidence_guide_html(page: &SeoPage) -> String {
         .iter()
         .enumerate()
         .map(|(index, step)| {
+            let model_link = step.model_id.as_deref().map(|id| format!(
+                r#"<a class="mt-3 block font-bold text-technical underline underline-offset-4" href="/modeli/{}/">Кронштейны для {}</a>"#,
+                escape_html(id), escape_html(&step.label)
+            )).unwrap_or_default();
             format!(
-                "<tr class=\"border-t border-line align-top\" id=\"shag-{}\" data-evidence-guide-step=\"{}\"><th class=\"p-4 text-left font-display text-lg\" scope=\"row\">{}</th><td class=\"p-4 font-semibold\">{}</td><td class=\"p-4 leading-relaxed text-muted\">{}</td></tr>",
+                "<tr class=\"border-t border-line align-top\" id=\"shag-{}\" data-evidence-guide-step=\"{}\"><th class=\"p-4 text-left font-display text-lg\" scope=\"row\">{}</th><td class=\"p-4 font-semibold\">{}</td><td class=\"p-4 leading-relaxed text-muted\">{}{model_link}</td></tr>",
                 index + 1,
                 escape_html(&step.label),
                 escape_html(&step.label),
@@ -5430,6 +5446,8 @@ fn internal_visual_label(page_id: &str) -> Option<&'static str> {
 
 fn seo_visual_action(page_id: &str, has_guide: bool) -> (&'static str, &'static str) {
     match page_id {
+        "tcl-c6k-c7l-mount" => ("#мастер", "Сравнить крепления"),
+        "xiaomi-rail-clearance" => ("#мастер", "Проверить выступ"),
         "monitor-mount" => ("#мастер", "Проверить монитор и крепление"),
         "phone-to-tv" => ("#мастер-подключения", "Выбрать способ подключения"),
         "tv-no-signal" => ("#мастер-проверки-сигнала", "Проверить сигнал"),
