@@ -268,14 +268,6 @@ article:has(> figure img[data-technical-image="true"]) > figure:has(img[data-tec
   align-self: center;
 }
 
-[data-model-market-note] {
-  display: none;
-}
-
-#kronshteyny-na-markete:has(a[data-entity-id="kromax-flat-4"]) > [data-model-market-note] {
-  display: block;
-}
-
 article:has(> figure[data-editorial-scene="true"]) {
   display: grid;
   grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);

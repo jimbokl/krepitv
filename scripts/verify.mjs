@@ -11,9 +11,10 @@ const docs = path.join(root, "docs");
 const origin = "https://krepitv.ru";
 const maximumAffiliateAgeMs = 48 * 60 * 60 * 1000;
 const affiliateFutureToleranceMs = 5 * 60 * 1000;
-const corePagesUpdatedAt = "2026-08-20";
+const corePagesUpdatedAt = "2026-12-20";
 const marketModelsUpdatedAt = "2026-08-05";
-const modelCatalogUpdatedAt = "2026-09-13";
+const modelCatalogUpdatedAt = "2026-12-20";
+const purchaseNotes = JSON.parse(await readFile(new URL("../data/model_purchase_notes.json", import.meta.url), "utf8"));
 const modelPagesUpdatedAt = "2026-09-18";
 const commercialProfilesBaselineUpdatedAt = "2026-08-20";
 const trafficPagesUpdatedAt = "2026-08-06";
@@ -878,6 +879,14 @@ assertUnique(seoPages.map((page) => page.title), "SEO-материалы, title"
 assertUnique(trustPages.map((page) => page.path), "Доверительные страницы, пути");
 assertUnique(trustPages.map((page) => page.title), "Доверительные страницы, title");
 assertUnique(models.map((item) => item.source_url), "Модели телевизоров, источники");
+for (const model of models.filter(item => item.brand === "TCL")) {
+  const match = new URL(model.source_url).pathname.match(/product_spec\.([A-Za-z0-9_+=-]+)\.json$/);
+  if (!match) continue;
+  const sku = Buffer.from(match[1], "base64").toString("utf8").split("/").at(-1);
+  if (/^\d{2,3}[a-z]/i.test(sku) && sku.toLowerCase() !== model.model.toLowerCase()) {
+    throw new Error(model.id + " ссылается на спецификацию другой модели TCL");
+  }
+}
 assertUnique(mounts.map((item) => item.source_url), "Кронштейны, источники");
 assertUnique(
   publishableAffiliateOffers.map((offer) => offer.id),
@@ -2505,6 +2514,7 @@ for (const model of models) {
       model.wall_mount_screws?.checked_at,
       profile ? (profile.updated_at ?? commercialProfilesBaselineUpdatedAt) : undefined,
       modelPagesUpdatedAt,
+      purchaseNotes[model.id] && "2026-12-20",
     ].filter(Boolean).sort().at(-1);
     if (sitemapLastmods.get(route) !== expectedLastmod) {
       throw new Error(`Модель имеет неточный sitemap lastmod: ${route}`);

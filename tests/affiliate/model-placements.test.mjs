@@ -4,6 +4,7 @@ import os from "node:os";
 import path from "node:path";
 import test from "node:test";
 
+import { isMarketOfferExcludedForModel } from "../../web/src/lib/affiliateOffer.mjs";
 import { buildMarketAffiliateRequestUrl } from "../../scripts/affiliate/lib.mjs";
 import {
   buildModelPrivateSnapshot,
@@ -444,13 +445,20 @@ test("real catalog produces deterministic top-three placements for all 161 model
   );
   const sourceBackedMounts = new Set(realSource.cards.map((card) => card.entity_id));
   for (const modelEntry of generated.models) {
+    // Preserve historical VID mappings, while requiring a complete storefront block
+    // and no verified edges whenever passport sources disagree.
+    const disputed = Boolean(realModels.find(tv => tv.id === modelEntry.model_id).wall_mount_screws?.vesa_conflict);
+    assert.equal(isMarketOfferExcludedForModel(null, modelEntry.model_id), disputed);
+    if (disputed) {
+      assert.ok(!rustGraph.some(edge => edge.tv_id === modelEntry.model_id && edge.fit_status === "verified-fit"));
+    }
     assert.deepEqual(
       modelEntry.placements.map((placement) => placement.entity_id),
       rustGraph
         .filter((edge) =>
           edge.tv_id === modelEntry.model_id &&
           edge.compatible &&
-          edge.fit_status === "verified-fit" &&
+          edge.fit_status === (disputed ? "source-conflict" : "verified-fit") &&
           sourceBackedMounts.has(edge.mount_id))
         .slice(0, 3)
         .map((edge) => edge.mount_id),

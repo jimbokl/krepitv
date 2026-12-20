@@ -9,11 +9,11 @@ use std::time::{SystemTime, UNIX_EPOCH};
 
 const MAX_AFFILIATE_AGE_SECONDS: i64 = 48 * 60 * 60;
 const AFFILIATE_FUTURE_TOLERANCE_SECONDS: i64 = 5 * 60;
-const CORE_PAGES_UPDATED_AT: &str = "2026-08-20";
+const CORE_PAGES_UPDATED_AT: &str = "2026-12-20";
 const TRAFFIC_PAGES_UPDATED_AT: &str = "2026-08-06";
 const SEO_FUNNEL_UPDATED_AT: &str = "2026-08-08";
 const MARKET_MODELS_UPDATED_AT: &str = "2026-08-05";
-const MODEL_CATALOG_UPDATED_AT: &str = "2026-09-13";
+const MODEL_CATALOG_UPDATED_AT: &str = "2026-12-20";
 const MODEL_PAGES_UPDATED_AT: &str = "2026-09-18";
 const COMMERCIAL_PROFILES_BASELINE_UPDATED_AT: &str = "2026-08-20";
 const LEGACY_VERIFIED_MODEL_ROUTES: [(&str, &str); 4] = [
@@ -2438,6 +2438,24 @@ fn model_weight_reserve_explanation(tv: &TvModel) -> &'static str {
     }
 }
 
+#[derive(Deserialize)]
+#[serde(deny_unknown_fields)]
+struct ModelPurchaseNote {
+    tip: String,
+    upright_note: Option<String>,
+    source_label: String,
+    source_url: String,
+    checked_at: String,
+}
+
+fn model_purchase_notes() -> &'static BTreeMap<String, ModelPurchaseNote> {
+    static NOTES: OnceLock<BTreeMap<String, ModelPurchaseNote>> = OnceLock::new();
+    NOTES.get_or_init(|| {
+        serde_json::from_str(include_str!("../../../data/model_purchase_notes.json"))
+            .expect("Неверный формат источников для подбора кронштейна")
+    })
+}
+
 fn model_page_body(
     tv: &TvModel,
     matches: &[MountMatch],
@@ -2460,15 +2478,9 @@ fn model_page_body(
         .iter()
         .filter(|matched| matched.compatible && matched.fit_status == "conditional-fit")
         .count();
-    let market_tip = match tv.id.as_str() {
-        "tcl-55c6k" => Some("Перед покупкой сверьте винты с инструкцией своего телевизора."),
-        "tcl-43p7l" => Some(
-            "Для угла проверьте, хватит ли вылета поворотного кронштейна, чтобы экран не задевал стену.",
-        ),
-        "hisense-65u7s" => Some("Выбирайте кронштейн, рассчитанный на 65″."),
-        _ => None,
-    };
-    let show_market_route = market_tip.is_some() && verified_count > 0 && vesa_conflict.is_none();
+    let purchase_note = model_purchase_notes().get(&tv.id);
+    let show_market_route =
+        purchase_note.is_some() && verified_count > 0 && vesa_conflict.is_none();
     static MARKET_OFFER_EXCLUSIONS: OnceLock<BTreeMap<String, Vec<String>>> = OnceLock::new();
     let excluded_cards = MARKET_OFFER_EXCLUSIONS
         .get_or_init(|| {
@@ -2552,17 +2564,9 @@ fn model_page_body(
     let affiliate_section =
         format!("<div data-model-offers-island=\"true\">{affiliate_section_content}</div>");
     let (early_offers, late_offers) = if show_market_route {
-        let (scroll_margin, market_note) = if tv.id == "hisense-65u7s" {
-            (
-                "scroll-mt-6",
-                "<p class=\"mt-4 border-l-2 border-action pl-4 text-sm leading-snug\" data-model-market-note=\"true\">В заголовке на Маркете — до 60″. Характеристики и <a class=\"font-semibold underline underline-offset-4\" href=\"https://www.kromax.ru/produce/tilt_frame/3462/\" rel=\"noreferrer\">паспорт KROMAX</a> подтверждают 65″.</p>",
-            )
-        } else {
-            ("scroll-mt-24", "")
-        };
         (
             format!(
-                "<div id=\"kronshteyny-na-markete\" class=\"{scroll_margin}\">{market_note}{affiliate_section}</div>"
+                "<div id=\"kronshteyny-na-markete\" class=\"scroll-mt-24\">{affiliate_section}</div>"
             ),
             String::new(),
         )
@@ -2571,7 +2575,12 @@ fn model_page_body(
     };
     let model_intro = if vesa_conflict.is_some() {
         "Официальные источники расходятся по расстоянию между отверстиями. Сначала измерьте VESA на своём телевизоре и сверьте инструкцию, затем выбирайте кронштейн. Ни один вариант ниже пока не подтверждён для этой модели.".to_string()
-    } else if let Some(tip) = market_tip {
+    } else if let Some(note) = purchase_note {
+        let mut tip = escape_html(&note.tip);
+        if let Some(warning) = &note.upright_note {
+            tip.push(' ');
+            tip.push_str(&escape_html(warning));
+        }
         format!(
             "Размер крепления — {}×{} мм (VESA). {tip}",
             tv.vesa_width_mm, tv.vesa_height_mm
@@ -2685,8 +2694,12 @@ fn model_page_body(
             "<div class=\"mt-5 border-l-2 border-action pl-4\"><h3 class=\"font-display text-xl font-bold\">Границы паспортных данных</h3><ul class=\"mt-3 list-disc space-y-2 pl-5 text-sm leading-relaxed text-muted\">{items}</ul></div>"
         )
     };
+    let purchase_source = purchase_note.map(|note| format!(
+        r#"<p class="mt-3 text-sm" data-purchase-source="true">Перед покупкой · <a class="font-semibold underline underline-offset-4" href="{}" rel="noreferrer">{}</a> · Проверено {}</p>"#,
+        escape_html(&note.source_url), escape_html(&note.source_label), escape_html(&note.checked_at),
+    )).unwrap_or_default();
     let source_evidence = format!(
-        "<section class=\"border-t border-line py-8\" data-source-evidence=\"true\"><p class=\"font-mono text-xs uppercase text-action\">Паспортная проверка</p><h2 class=\"mt-2 font-display text-3xl font-extrabold\">Что подтверждено источником</h2><p class=\"mt-4 max-w-4xl text-lg leading-relaxed\">{source_fact}</p>{limitations}<a class=\"mt-5 inline-flex font-semibold text-technical underline underline-offset-4\" href=\"{source}\" rel=\"noreferrer\">Источник характеристик: {source_label}</a></section>",
+        "<section class=\"border-t border-line py-8\" data-source-evidence=\"true\"><p class=\"font-mono text-xs uppercase text-action\">Паспортная проверка</p><h2 class=\"mt-2 font-display text-3xl font-extrabold\">Что подтверждено источником</h2><p class=\"mt-4 max-w-4xl text-lg leading-relaxed\">{source_fact}</p>{limitations}<a class=\"mt-5 inline-flex font-semibold text-technical underline underline-offset-4\" href=\"{source}\" rel=\"noreferrer\">Источник характеристик: {source_label}</a>{purchase_source}</section>",
         source_fact = escape_html(&tv.source_fact),
         limitations = limitations,
         source = escape_html(&tv.source_url),
@@ -5653,6 +5666,16 @@ fn write(path: &Path, content: &str) {
 }
 
 fn validate_models(models: &[TvModel]) {
+    for (id, note) in model_purchase_notes() {
+        assert!(
+            models.iter().any(|tv| &tv.id == id)
+                && !note.tip.trim().is_empty()
+                && !note.source_label.trim().is_empty()
+                && note.source_url.starts_with("https://")
+                && is_valid_iso_date(&note.checked_at),
+            "Не подтверждён совет для {id}"
+        );
+    }
     let mut ids = HashSet::new();
     for tv in models {
         assert!(
@@ -7361,6 +7384,9 @@ fn main() {
             .filter(|tv| is_indexable_model(&tv.id, &compatibility_graph))
             .map(|tv| {
                 let mut lastmod = tv.checked_at.as_str().max(MODEL_PAGES_UPDATED_AT);
+                if model_purchase_notes().contains_key(&tv.id) {
+                    lastmod = lastmod.max("2026-12-20");
+                }
                 if let Some(hardware) = &tv.wall_mount_screws {
                     lastmod = lastmod.max(hardware.checked_at.as_str());
                 }
@@ -8424,7 +8450,10 @@ mod tests {
             assert!(html.contains(&format!("href=\"/podbor/?model={}\"", tv.id)));
             assert_eq!(html.matches("data-model-installation-kit=").count(), 1);
             assert_eq!(html.matches("data-model-offers-island=\"true\"").count(), 1);
-            if matches!(tv.id.as_str(), "tcl-55c6k" | "tcl-43p7l" | "hisense-65u7s") {
+            if let Some(note) = super::model_purchase_notes().get(&tv.id) {
+                assert!(html.contains(&super::escape_html(&note.tip)));
+                assert!(html.contains(&super::escape_html(&note.source_url)));
+                assert!(html.contains("data-purchase-source"));
                 assert!(html.contains("href=\"#kronshteyny-na-markete\""));
                 assert_eq!(html.matches("id=\"kronshteyny-na-markete\"").count(), 1);
                 assert!(html.contains("Предложения обновляются"));

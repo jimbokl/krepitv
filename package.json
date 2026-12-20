@@ -56,6 +56,7 @@
     "indexnow:test": "node --test tests/indexnow/*.test.mjs",
     "analytics:goals:check": "node scripts/analytics/manage-metrika-goals.mjs",
     "analytics:goals:apply": "node scripts/analytics/manage-metrika-goals.mjs --apply",
+    "analytics:progress": "node scripts/analytics/report-commercial-progress.mjs",
     "analytics:funnel-report": "node scripts/analytics/report-metrika-funnel.mjs",
     "analytics:gsc-report": "node scripts/analytics/report-google-search-console.mjs",
     "analytics:gsc-submit-sitemap": "node scripts/analytics/submit-google-sitemap.mjs",

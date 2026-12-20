@@ -1,3 +1,4 @@
+import { uprightNote } from "../lib/quickMountChoices.mjs";
 import { QuickMountChoices } from "../components/installation-kit/QuickMountChoices.jsx";
 import { emitKitStage } from "../lib/installationKitInteraction.mjs";
 import { vesaConflictFor } from "../lib/vesaModelLookup.mjs";
@@ -29,6 +30,10 @@ const mechanisms = [
   { id: "tilt", title: "С наклоном", description: "Можно изменить вертикальный угол", Icon: ArrowsVertical },
   { id: "full-motion", title: "Поворотный", description: "Выдвижение, наклон и поворот", Icon: ArrowsClockwise },
 ];
+
+const uprightMechanisms = mechanisms.filter(item => item.id !== "tilt").map(item =>
+  item.id === "full-motion" ? { ...item, description: "Поворот без наклона экрана" } : item
+);
 
 const STEP_COPY = {
   1: ["Сначала выберите марку телевизора", "Посмотрите название марки на рамке телевизора или на наклейке сзади."],
@@ -92,6 +97,7 @@ export function GuidedSelectionPage({ catalog, embedded = false }) {
   const brandOptions = useMemo(() => getGuidedBrandOptions(catalog.models), [catalog.models]);
   const modelOptions = useMemo(() => getGuidedModelOptions(catalog.models, state.brand), [catalog.models, state.brand]);
   const selectedModel = useMemo(() => findGuidedModel(catalog.models, state.brand, state.modelId), [catalog.models, state.brand, state.modelId]);
+  const upright = uprightNote(selectedModel);
   const disputed = Boolean(vesaConflictFor(selectedModel));
   const compatibility = useCompatibility(!disputed && selectedModel && state.mechanism ? selectedModel : null, catalog.mounts, state.mechanism ?? "any", compatibilityAttempt);
   const compatible = useMemo(() => rankCompatibilityMatches(verifiedCompatibilityMatches(compatibility.matches)), [compatibility.matches]);
@@ -177,13 +183,13 @@ export function GuidedSelectionPage({ catalog, embedded = false }) {
               {!embedded ? <div className="hidden lg:block"><Breadcrumbs items={[{ href: "/", label: "Главная" }, { label: "Подбор кронштейна" }]} /></div> : null}
               <p className="hidden font-mono text-xs uppercase tracking-wide text-muted lg:block">Шаг {state.step} из 6</p>
               <h1 className="mt-2 break-words font-display text-[clamp(2rem,5vw,4rem)] font-extrabold leading-[1.02] outline-none" ref={stepHeadingRef} tabIndex={-1}>{compactModel ? "Сверьте модель" : heading}{!compactModel && state.step === 2 && state.brand ? ` ${state.brand}` : ""}</h1>
-              {!compactModel ? <p className="mt-3 max-w-[900px] text-base leading-relaxed text-muted sm:text-lg">{description}</p> : null}
+              {!compactModel ? <p className="mt-3 max-w-[900px] text-base leading-relaxed text-muted sm:text-lg">{state.step === 4 && upright ? upright : description}</p> : null}
               <div className={state.step === 1 ? "mt-5 grid gap-8 xl:grid-cols-[minmax(0,1fr)_minmax(19rem,0.72fr)] xl:gap-12" : compactModel ? "mt-3" : "mt-7"}>
                 <div className="relative z-20 min-w-0" data-analytics-tool="installation_kit" data-analytics-events="input change">
                   {state.step === 1 ? <BrandStep brand={state.brand} brandOptions={brandOptions} onChange={(value) => dispatch({ type: "set-brand", value })} onSubmit={advance} /> : null}
                   {state.step === 2 ? <ModelStep compact={compactModel} model={selectedModel} catalog={catalog} disputed={disputed} brand={state.brand} modelId={state.modelId} modelOptions={modelOptions} onChange={(value) => dispatch({ type: "set-model", value })} onSubmit={advance} /> : null}
                   {state.step === 3 ? <WallProfileStep onChange={(value) => dispatch({ type: "set-wall-profile", value })} value={state.wallProfile} /> : null}
-                  {state.step === 4 ? <ChoiceGrid label="Механизм кронштейна" onChange={(value) => dispatch({ type: "set-mechanism", value })} options={mechanisms} value={state.mechanism} /> : null}
+                  {state.step === 4 ? <ChoiceGrid label="Механизм кронштейна" onChange={(value) => dispatch({ type: "set-mechanism", value })} options={upright ? uprightMechanisms : mechanisms} value={state.mechanism} /> : null}
                   {state.step === 5 ? <MountChoiceStep compatibility={compatibility} matches={compatible} onChange={(value) => dispatch({ type: "set-mount", value })} onRetry={() => setCompatibilityAttempt((value) => value + 1)} value={state.mountId} /> : null}
                   {state.step === 6 ? <PlacementCableStep modelPortPassport={modelPortPassport} onSubmit={({ placement, cables }) => { dispatch({ type: "set-placement", value: placement }); dispatch({ type: "set-cables", value: cables }); }} /> : null}
                 </div>

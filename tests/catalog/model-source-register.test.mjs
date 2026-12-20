@@ -92,7 +92,13 @@ test("verified source register is the exact operational catalog source", () => {
     "tuvio-td65ufbhh12",
   ].includes(row.id));
   assert.equal(cohort.length, 10);
-  assert.ok(cohort.every((row) => row.checked_at === "2026-08-20"));
+  assert.ok(cohort.every((row) => row.checked_at === (row.id === "tcl-43p7l" ? "2026-12-20" : "2026-08-20")));
+  for (const id of ["tcl-43p7l", "tcl-50p7l"]) {
+    const row = register.find(tv => tv.id === id);
+    const encoded = row.source_url.split("product_spec.")[1].split(".json")[0];
+    assert.equal(Buffer.from(encoded, "base64").toString("utf8").split("/").at(-1), row.model.toLowerCase());
+    assert.equal(row.checked_at, "2026-12-20");
+  }
   assert.ok(cohort.every((row) => row.source_fact.includes(row.model)));
   assert.ok(cohort.every((row) => row.limitations?.length >= 1));
   assert.ok(cohort.every((row) => row.sources?.length >= 1));

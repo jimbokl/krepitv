@@ -2644,10 +2644,10 @@
     "depth_mm": 68.7,
     "vesa_width_mm": 300,
     "vesa_height_mm": 300,
-    "source_url": "https://www.tcl.com/content/brandsite/ru/ru/tvs/p7l/jcr:content/root/container/container/container/subnav_menus/specifications1/product_spec.L2NvbnRlbnQvYnJhbmRzaXRlLXByb2R1Y3QvcnUvcnUvdHZzL3A3bC80M3A3bA==.json",
+    "source_url": "https://www.tcl.com/content/brandsite/ru/ru/tvs/p7l/jcr:content/root/container/container/container/subnav_menus/specifications1/product_spec.L2NvbnRlbnQvYnJhbmRzaXRlLXByb2R1Y3QvcnUvcnUvdHZzL3A3bC81MHA3bA==.json",
     "source_label": "Официальные характеристики TCL Россия",
     "source_fact": "Официальные российские карточка и страница поддержки TCL подтверждают точную модель 50P7L 2026 года, диагональ 50 дюймов, VESA 300×300 мм, корпус 1111×646×68,7 мм и массу 8,7 кг без подставки.",
-    "checked_at": "2026-08-04"
+    "checked_at": "2026-12-20"
   },
   {
     "id": "samsung-ue55du7100uxru",
@@ -3566,10 +3566,10 @@
     "depth_mm": 72,
     "vesa_width_mm": 200,
     "vesa_height_mm": 100,
-    "source_url": "https://www.tcl.com/content/brandsite/ru/ru/tvs/p7l/jcr:content/root/container/container/container/subnav_menus/specifications1/product_spec.L2NvbnRlbnQvYnJhbmRzaXRlLXByb2R1Y3QvcnUvcnUvdHZzL3A3bC81NXA3bA==.json",
+    "source_url": "https://www.tcl.com/content/brandsite/ru/ru/tvs/p7l/jcr:content/root/container/container/container/subnav_menus/specifications1/product_spec.L2NvbnRlbnQvYnJhbmRzaXRlLXByb2R1Y3QvcnUvcnUvdHZzL3A3bC80M3A3bA==.json",
     "source_label": "Официальные характеристики TCL 43P7L",
     "source_fact": "Официальная российская страница TCL подтверждает точную модель 43P7L, диагональ 43 дюйма, VESA 200×100 мм, массу корпуса 6,6 кг и размеры 956×559×72 мм без подставки.",
-    "checked_at": "2026-08-20",
+    "checked_at": "2026-12-20",
     "source_region": "Россия",
     "limitations": [
       "Резьба и длина винтов настенного крепления на странице характеристик не указаны; перед монтажом их нужно сверить с руководством и фактической глубиной резьбовых втулок."

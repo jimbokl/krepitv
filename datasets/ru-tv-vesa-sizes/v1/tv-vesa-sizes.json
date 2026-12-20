@@ -9,7 +9,7 @@
   "models_count": 161,
   "brands_count": 22,
   "vesa_pairs_count": 14,
-  "last_verified_at": "2026-08-20",
+  "last_verified_at": "2026-12-20",
   "records": [
     {
       "model_id": "akai-ta32bh500",
@@ -2463,9 +2463,9 @@
       "conflicting_catalog_value": null,
       "conflicting_manual_value": null,
       "conflict_note": null,
-      "checked_at": "2026-08-20",
+      "checked_at": "2026-12-20",
       "source_label": "Официальные характеристики TCL 43P7L",
-      "source_url": "https://www.tcl.com/content/brandsite/ru/ru/tvs/p7l/jcr:content/root/container/container/container/subnav_menus/specifications1/product_spec.L2NvbnRlbnQvYnJhbmRzaXRlLXByb2R1Y3QvcnUvcnUvdHZzL3A3bC81NXA3bA==.json",
+      "source_url": "https://www.tcl.com/content/brandsite/ru/ru/tvs/p7l/jcr:content/root/container/container/container/subnav_menus/specifications1/product_spec.L2NvbnRlbnQvYnJhbmRzaXRlLXByb2R1Y3QvcnUvcnUvdHZzL3A3bC80M3A3bA==.json",
       "krepitv_model_url": "https://krepitv.ru/modeli/tcl-43p7l/"
     },
     {
@@ -2505,9 +2505,9 @@
       "conflicting_catalog_value": null,
       "conflicting_manual_value": null,
       "conflict_note": null,
-      "checked_at": "2026-08-04",
+      "checked_at": "2026-12-20",
       "source_label": "Официальные характеристики TCL Россия",
-      "source_url": "https://www.tcl.com/content/brandsite/ru/ru/tvs/p7l/jcr:content/root/container/container/container/subnav_menus/specifications1/product_spec.L2NvbnRlbnQvYnJhbmRzaXRlLXByb2R1Y3QvcnUvcnUvdHZzL3A3bC80M3A3bA==.json",
+      "source_url": "https://www.tcl.com/content/brandsite/ru/ru/tvs/p7l/jcr:content/root/container/container/container/subnav_menus/specifications1/product_spec.L2NvbnRlbnQvYnJhbmRzaXRlLXByb2R1Y3QvcnUvcnUvdHZzL3A3bC81MHA3bA==.json",
       "krepitv_model_url": "https://krepitv.ru/modeli/tcl-50p7l/"
     },
     {

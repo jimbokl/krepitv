@@ -2,7 +2,7 @@ import { useEffect, useRef } from "react";
 import { AffiliateLink } from "../AffiliateOffer.jsx";
 import { useCompatibility } from "../../hooks/useCompatibility.js";
 import { getAffiliatePresentation } from "../../lib/affiliateOffer.mjs";
-import { quickMountChoices } from "../../lib/quickMountChoices.mjs";
+import { quickMountChoices, uprightNote } from "../../lib/quickMountChoices.mjs";
 import { emitKitStage } from "../../lib/installationKitInteraction.mjs";
 
 const captions = {
@@ -36,12 +36,14 @@ export function QuickMountChoices({ model, catalog }) {
 }
 
 export function QuickMountList({ model, choices }) {
+  const upright = uprightNote(model);
   return (
     <section className="mt-5 border-t-2 border-ink pt-4" data-quick-mounts="true" aria-labelledby="quick-mounts-title">
       <h2 className="font-display text-2xl font-extrabold" id="quick-mounts-title">Кронштейны для {model.title}</h2>
       <p className="mt-1 text-sm leading-relaxed text-muted">
         Проверили диагональ {model.diagonal_inches}″, отверстия {model.vesa_width_mm}×{model.vesa_height_mm} мм и нагрузку с запасом 25%. Стену и винты проверьте отдельно.
       </p>
+      {upright ? <p className="mt-1 text-sm font-semibold">{upright}</p> : null}
       <ul className="mt-3 divide-y divide-line border-b border-line">
         {choices.map(({ mount, offer }) => {
           const ad = offer && getAffiliatePresentation(offer);
@@ -49,7 +51,7 @@ export function QuickMountList({ model, choices }) {
             <li className="grid gap-3 py-4 sm:grid-cols-[minmax(0,1fr)_auto] sm:items-center" key={mount.id}>
               <div>
                 <h3 className="font-display text-xl font-bold">{captions[mount.mechanism]}</h3>
-                <p className="mt-1 text-sm">{motion[mount.mechanism]} · От стены {mount.wall_distance_min_mm} мм · До {mount.max_load_kg.toLocaleString("ru-RU")} кг</p>
+                <p className="mt-1 text-sm">{upright && mount.mechanism === "full-motion" ? "Поворот без наклона" : motion[mount.mechanism]} · От стены {mount.wall_distance_min_mm} мм · До {mount.max_load_kg.toLocaleString("ru-RU")} кг</p>
                 <a className="mt-1 inline-block font-semibold text-action underline underline-offset-4" href={offer?.page_path ?? `/kronshteyny/${mount.id}/`}>{mount.title}</a>
               </div>
               {ad ? (

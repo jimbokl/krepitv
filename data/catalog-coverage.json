@@ -111,9 +111,9 @@
         "model_year": 2026,
         "monthly_exact_searches": 6942,
         "demand_rank": 5,
-        "model_source_url": "https://www.tcl.com/content/brandsite/ru/ru/tvs/p7l/jcr:content/root/container/container/container/subnav_menus/specifications1/product_spec.L2NvbnRlbnQvYnJhbmRzaXRlLXByb2R1Y3QvcnUvcnUvdHZzL3A3bC81NXA3bA==.json",
+        "model_source_url": "https://www.tcl.com/content/brandsite/ru/ru/tvs/p7l/jcr:content/root/container/container/container/subnav_menus/specifications1/product_spec.L2NvbnRlbnQvYnJhbmRzaXRlLXByb2R1Y3QvcnUvcnUvdHZzL3A3bC80M3A3bA==.json",
         "model_source_label": "Официальные характеристики TCL 43P7L",
-        "model_checked_at": "2026-08-20",
+        "model_checked_at": "2026-12-20",
         "operator_query": "\"[43P7L]\""
       },
       {
@@ -2043,10 +2043,10 @@
       "series": "P7L",
       "diagonal_inches": 50,
       "model_year": 2026,
-      "catalog_source_url": "https://www.tcl.com/content/brandsite/ru/ru/tvs/p7l/jcr:content/root/container/container/container/subnav_menus/specifications1/product_spec.L2NvbnRlbnQvYnJhbmRzaXRlLXByb2R1Y3QvcnUvcnUvdHZzL3A3bC80M3A3bA==.json",
-      "dimension_source_url": "https://www.tcl.com/content/brandsite/ru/ru/tvs/p7l/jcr:content/root/container/container/container/subnav_menus/specifications1/product_spec.L2NvbnRlbnQvYnJhbmRzaXRlLXByb2R1Y3QvcnUvcnUvdHZzL3A3bC80M3A3bA==.json",
+      "catalog_source_url": "https://www.tcl.com/content/brandsite/ru/ru/tvs/p7l/jcr:content/root/container/container/container/subnav_menus/specifications1/product_spec.L2NvbnRlbnQvYnJhbmRzaXRlLXByb2R1Y3QvcnUvcnUvdHZzL3A3bC81MHA3bA==.json",
+      "dimension_source_url": "https://www.tcl.com/content/brandsite/ru/ru/tvs/p7l/jcr:content/root/container/container/container/subnav_menus/specifications1/product_spec.L2NvbnRlbnQvYnJhbmRzaXRlLXByb2R1Y3QvcnUvcnUvdHZzL3A3bC81MHA3bA==.json",
       "dimension_source_label": "Официальные характеристики TCL Россия",
-      "checked_at": "2026-08-04"
+      "checked_at": "2026-12-20"
     },
     {
       "model_id": "samsung-ue55du7100uxru",
@@ -2461,10 +2461,10 @@
       "series": "P7L",
       "diagonal_inches": 43,
       "model_year": 2026,
-      "catalog_source_url": "https://www.tcl.com/content/brandsite/ru/ru/tvs/p7l/jcr:content/root/container/container/container/subnav_menus/specifications1/product_spec.L2NvbnRlbnQvYnJhbmRzaXRlLXByb2R1Y3QvcnUvcnUvdHZzL3A3bC81NXA3bA==.json",
-      "dimension_source_url": "https://www.tcl.com/content/brandsite/ru/ru/tvs/p7l/jcr:content/root/container/container/container/subnav_menus/specifications1/product_spec.L2NvbnRlbnQvYnJhbmRzaXRlLXByb2R1Y3QvcnUvcnUvdHZzL3A3bC81NXA3bA==.json",
+      "catalog_source_url": "https://www.tcl.com/content/brandsite/ru/ru/tvs/p7l/jcr:content/root/container/container/container/subnav_menus/specifications1/product_spec.L2NvbnRlbnQvYnJhbmRzaXRlLXByb2R1Y3QvcnUvcnUvdHZzL3A3bC80M3A3bA==.json",
+      "dimension_source_url": "https://www.tcl.com/content/brandsite/ru/ru/tvs/p7l/jcr:content/root/container/container/container/subnav_menus/specifications1/product_spec.L2NvbnRlbnQvYnJhbmRzaXRlLXByb2R1Y3QvcnUvcnUvdHZzL3A3bC80M3A3bA==.json",
       "dimension_source_label": "Официальные характеристики TCL 43P7L",
-      "checked_at": "2026-08-20"
+      "checked_at": "2026-12-20"
     },
     {
       "model_id": "tcl-55p7l",
