@@ -6725,183 +6725,157 @@
   {
     "tv_id": "hisense-55u7s-pro",
     "mount_id": "kromax-atlantis-45",
-    "fit_status": "verified-fit",
+    "fit_status": "source-conflict",
     "compatible": true,
     "score": 110,
-    "reasons": [
-      "Поддерживает VESA 400x300",
-      "Нагрузка до 45 кг покрывает запас 25%",
-      "Диагональ 55″ входит в диапазон 22–65″"
+    "reasons": [],
+    "warnings": [
+      "Источники расходятся по VESA. Сверьте отверстия на телевизоре."
     ],
-    "warnings": [],
     "required_load_kg": 17.6
   },
   {
     "tv_id": "hisense-55u7s-pro",
     "mount_id": "kromax-atlantis-65",
-    "fit_status": "verified-fit",
+    "fit_status": "source-conflict",
     "compatible": true,
     "score": 110,
-    "reasons": [
-      "Поддерживает VESA 400x300",
-      "Нагрузка до 45 кг покрывает запас 25%",
-      "Диагональ 55″ входит в диапазон 40–90″"
+    "reasons": [],
+    "warnings": [
+      "Источники расходятся по VESA. Сверьте отверстия на телевизоре."
     ],
-    "warnings": [],
     "required_load_kg": 17.6
   },
   {
     "tv_id": "hisense-55u7s-pro",
     "mount_id": "kromax-dix-18",
-    "fit_status": "verified-fit",
+    "fit_status": "source-conflict",
     "compatible": true,
     "score": 110,
-    "reasons": [
-      "Поддерживает VESA 400x300",
-      "Нагрузка до 40 кг покрывает запас 25%",
-      "Диагональ 55″ входит в диапазон 22–65″"
+    "reasons": [],
+    "warnings": [
+      "Источники расходятся по VESA. Сверьте отверстия на телевизоре."
     ],
-    "warnings": [],
     "required_load_kg": 17.6
   },
   {
     "tv_id": "hisense-55u7s-pro",
     "mount_id": "kromax-flat-4",
-    "fit_status": "verified-fit",
+    "fit_status": "source-conflict",
     "compatible": true,
     "score": 110,
-    "reasons": [
-      "Поддерживает VESA 400x300",
-      "Нагрузка до 55 кг покрывает запас 25%",
-      "Диагональ 55″ входит в диапазон 22–65″"
+    "reasons": [],
+    "warnings": [
+      "Источники расходятся по VESA. Сверьте отверстия на телевизоре."
     ],
-    "warnings": [],
     "required_load_kg": 17.6
   },
   {
     "tv_id": "hisense-55u7s-pro",
     "mount_id": "kromax-ideal-4w-new",
-    "fit_status": "verified-fit",
+    "fit_status": "source-conflict",
     "compatible": true,
     "score": 110,
-    "reasons": [
-      "Поддерживает VESA 400x300",
-      "Нагрузка до 50 кг покрывает запас 25%",
-      "Диагональ 55″ входит в диапазон 22–65″"
+    "reasons": [],
+    "warnings": [
+      "Источники расходятся по VESA. Сверьте отверстия на телевизоре."
     ],
-    "warnings": [],
     "required_load_kg": 17.6
   },
   {
     "tv_id": "hisense-55u7s-pro",
     "mount_id": "onkron-m6l",
-    "fit_status": "verified-fit",
+    "fit_status": "source-conflict",
     "compatible": true,
     "score": 110,
-    "reasons": [
-      "Поддерживает VESA 400x300",
-      "Нагрузка до 70 кг покрывает запас 25%",
-      "Диагональ 55″ входит в диапазон 40–75″"
+    "reasons": [],
+    "warnings": [
+      "Источники расходятся по VESA. Сверьте отверстия на телевизоре."
     ],
-    "warnings": [],
     "required_load_kg": 17.6
   },
   {
     "tv_id": "hisense-55u7s-pro",
     "mount_id": "onkron-nn24",
-    "fit_status": "verified-fit",
+    "fit_status": "source-conflict",
     "compatible": true,
     "score": 110,
-    "reasons": [
-      "Поддерживает VESA 400x300",
-      "Нагрузка до 50 кг покрывает запас 25%",
-      "Диагональ 55″ входит в диапазон 32–65″"
+    "reasons": [],
+    "warnings": [
+      "Источники расходятся по VESA. Сверьте отверстия на телевизоре."
     ],
-    "warnings": [],
     "required_load_kg": 17.6
   },
   {
     "tv_id": "hisense-55u7s-pro",
     "mount_id": "onkron-tm5-bw",
-    "fit_status": "verified-fit",
+    "fit_status": "source-conflict",
     "compatible": true,
     "score": 110,
-    "reasons": [
-      "Поддерживает VESA 400x300",
-      "Нагрузка до 60 кг покрывает запас 25%",
-      "Диагональ 55″ входит в диапазон 32–70″"
+    "reasons": [],
+    "warnings": [
+      "Источники расходятся по VESA. Сверьте отверстия на телевизоре."
     ],
-    "warnings": [],
     "required_load_kg": 17.6
   },
   {
     "tv_id": "hisense-55u7s-pro",
     "mount_id": "onkron-tm6",
-    "fit_status": "verified-fit",
+    "fit_status": "source-conflict",
     "compatible": true,
     "score": 110,
-    "reasons": [
-      "Поддерживает VESA 400x300",
-      "Нагрузка до 68.2 кг покрывает запас 25%",
-      "Диагональ 55″ входит в диапазон 43–85″"
+    "reasons": [],
+    "warnings": [
+      "Источники расходятся по VESA. Сверьте отверстия на телевизоре."
     ],
-    "warnings": [],
     "required_load_kg": 17.6
   },
   {
     "tv_id": "hisense-55u7s-pro",
     "mount_id": "onkron-uf4",
-    "fit_status": "verified-fit",
+    "fit_status": "source-conflict",
     "compatible": true,
     "score": 110,
-    "reasons": [
-      "Поддерживает VESA 400x300",
-      "Нагрузка до 80 кг покрывает запас 25%",
-      "Диагональ 55″ входит в диапазон 55–100″"
+    "reasons": [],
+    "warnings": [
+      "Источники расходятся по VESA. Сверьте отверстия на телевизоре."
     ],
-    "warnings": [],
     "required_load_kg": 17.6
   },
   {
     "tv_id": "hisense-55u7s-pro",
     "mount_id": "itech-p4f",
-    "fit_status": "verified-fit",
+    "fit_status": "source-conflict",
     "compatible": true,
     "score": 110,
-    "reasons": [
-      "Поддерживает VESA 400x300",
-      "Нагрузка до 45 кг покрывает запас 25%",
-      "Диагональ 55″ входит в диапазон 32–75″"
+    "reasons": [],
+    "warnings": [
+      "Источники расходятся по VESA. Сверьте отверстия на телевизоре."
     ],
-    "warnings": [],
     "required_load_kg": 17.6
   },
   {
     "tv_id": "hisense-55u7s-pro",
     "mount_id": "itech-plb440nt",
-    "fit_status": "verified-fit",
+    "fit_status": "source-conflict",
     "compatible": true,
     "score": 110,
-    "reasons": [
-      "Поддерживает VESA 400x300",
-      "Нагрузка до 45 кг покрывает запас 25%",
-      "Диагональ 55″ входит в диапазон 32–75″"
+    "reasons": [],
+    "warnings": [
+      "Источники расходятся по VESA. Сверьте отверстия на телевизоре."
     ],
-    "warnings": [],
     "required_load_kg": 17.6
   },
   {
     "tv_id": "hisense-55u7s-pro",
     "mount_id": "itech-plb640nt",
-    "fit_status": "verified-fit",
+    "fit_status": "source-conflict",
     "compatible": true,
     "score": 110,
-    "reasons": [
-      "Поддерживает VESA 400x300",
-      "Нагрузка до 45 кг покрывает запас 25%",
-      "Диагональ 55″ входит в диапазон 37–86″"
+    "reasons": [],
+    "warnings": [
+      "Источники расходятся по VESA. Сверьте отверстия на телевизоре."
     ],
-    "warnings": [],
     "required_load_kg": 17.6
   },
   {
@@ -6910,12 +6884,10 @@
     "fit_status": "conditional-fit",
     "compatible": true,
     "score": 98,
-    "reasons": [
-      "Поддерживает VESA 400x300",
-      "Нагрузка до 120 кг покрывает запас 25%"
-    ],
+    "reasons": [],
     "warnings": [
-      "Диагональ вне рекомендованного диапазона 60–120″; перепроверьте геометрию пластины"
+      "Диагональ вне рекомендованного диапазона 60–120″; перепроверьте геометрию пластины",
+      "Источники расходятся по VESA. Сверьте отверстия на телевизоре."
     ],
     "required_load_kg": 17.6
   },
