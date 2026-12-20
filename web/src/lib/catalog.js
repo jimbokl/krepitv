@@ -2,6 +2,7 @@ import { getFreshAffiliateOffers } from "./affiliateOffer.mjs";
 import { parseCommercialProfiles } from "./commercialProfiles.mjs";
 import { getFreshHubAffiliateOffers } from "./hubAffiliateOffers.mjs";
 import { getFreshModelAffiliateOffers } from "./modelAffiliateOffers.mjs";
+import { vesaConflictFor } from "./vesaModelLookup.mjs";
 import { buildInstallationKitWithEngine } from "./installationKit.js";
 export {
   filterModelSearchResults,
@@ -254,6 +255,7 @@ export function loadEngine() {
 }
 
 export async function findCompatibleMounts(model, mounts, mechanism = "any") {
+  if (vesaConflictFor(model)) return [];
   const engine = await loadEngine();
   const response = JSON.parse(
     engine.match_mounts_json(

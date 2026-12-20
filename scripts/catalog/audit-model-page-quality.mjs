@@ -1,3 +1,4 @@
+import { isMarketOfferExcludedForModel } from "../../web/src/lib/affiliateOffer.mjs";
 import { readFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
@@ -45,6 +46,7 @@ for (const edge of graph) {
 }
 
 for (const placement of publicModelOffers.placements) {
+  if (isMarketOfferExcludedForModel(placement.offer, placement.model_id)) continue;
   const group = publicOffersByModel.get(placement.model_id) ?? [];
   group.push(placement);
   publicOffersByModel.set(placement.model_id, group);
@@ -59,7 +61,7 @@ for (const model of models) {
   requireValue(/^\d{4}-\d{2}-\d{2}$/u.test(model.checked_at), model.id, "нет даты проверки источника");
   requireValue(model.vesa_width_mm > 0 && model.vesa_height_mm > 0, model.id, "нет подтверждённого VESA");
   requireValue(model.weight_kg > 0, model.id, "нет паспортной массы для расчёта");
-  requireValue(matches.length > 0, model.id, "нет ни одного проверенного кронштейна");
+  requireValue(needsVesaRecheck ? matches.length === 0 : matches.length > 0, model.id, "статус кронштейнов не соответствует проверке VESA");
   requireValue(sitemapPaths.has(route), model.id, "полная модель отсутствует в sitemap");
 
   for (const placement of publicOffers) {
@@ -147,7 +149,7 @@ for (const model of models) {
 for (const record of market.records) {
   if (record.page_kind === "verified") {
     requireValue(
-      compatibleMountsByModel.has(record.verified_model_id),
+      compatibleMountsByModel.has(record.verified_model_id) || models.some((model) => model.id === record.verified_model_id && model.wall_mount_screws?.vesa_conflict),
       record.record_id,
       "карточка Маркета привязана к модели без проверенного кронштейна",
     );
@@ -177,7 +179,7 @@ process.stdout.write(
   `Аудит пройден: ${models.length - vesaRecheckCount}/${models.length} паспортных моделей показывают проверенный крепёж, ${vesaRecheckCount} требует ручной сверки VESA; `
     + `${publicOffersByModel.size}/${models.length} имеют точное актуальное предложение Яндекс Маркета, `
     + `${models.length - publicOffersByModel.size} используют общий проверенный fallback `
-    + `(${publicModelOffers.placements.length} проверенных размещений); `
+    + `(${[...publicOffersByModel.values()].flat().length} проверенных размещений); `
     + `${market.summary.verified_routes} наблюдений Маркета ведут на проверенные модели; `
     + `${market.summary.alias_routes} дублей закрыты от индекса и канонизированы; `
     + `${market.summary.observed_canonicals} неподтверждённых карточек безопасно закрыты от индекса без рекомендации крепежа.\n`,
@@ -197,20 +199,21 @@ function auditDocument(html, id, minimumWords) {
   const internalLinks = new Set(
     [...html.matchAll(/href="(\/[^"]*)"/gu)].map((match) => match[1]),
   );
-  const words = html
+  const visible = html
     .replace(/<script\b[\s\S]*?<\/script>/giu, " ")
     .replace(/<style\b[\s\S]*?<\/style>/giu, " ")
     .replace(/<[^>]+>/gu, " ")
     .replace(/&[^;]+;/gu, " ")
     .replace(/\s+/gu, " ")
-    .trim()
+    .trim();
+  const words = visible
     .split(" ")
     .filter(Boolean).length;
   requireValue(h1Count === 1, id, `ожидался один H1, получено ${h1Count}`);
   requireValue(h2Count >= 3, id, `слишком мало самостоятельных разделов: ${h2Count}`);
   requireValue(internalLinks.size >= 3, id, `слишком мало внутренних переходов: ${internalLinks.size}`);
   requireValue(words >= minimumWords, id, `страница похожа на заглушку: ${words} слов из ${minimumWords}`);
-  requireValue(!/(?:lorem ipsum|TODO|контент скоро появится|страница в разработке)/iu.test(html), id, "найден текст заглушки");
+  requireValue(!/(?:lorem ipsum|TODO|контент скоро появится|страница в разработке)/iu.test(visible), id, "найден текст заглушки");
 }
 
 function hasNoindex(html) {

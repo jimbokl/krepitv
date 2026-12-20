@@ -133,8 +133,10 @@ export function getAffiliatePresentation(
 }
 
 export function isMarketOfferExcludedForModel(offer, modelId) {
-  const excludedUrls = modelOfferExclusions[modelId];
-  return Array.isArray(excludedUrls) && excludedUrls.includes(offer?.market_source_url);
+  const excluded = modelOfferExclusions[modelId];
+  if (!Array.isArray(excluded)) return false;
+  const card = offer?.market_source_url?.split(/[?#]/)[0].split("/").filter(Boolean).at(-1);
+  return excluded.includes("*") || excluded.includes(card);
 }
 
 export function selectAffiliateOffer(offers, identity, options) {

@@ -1,3 +1,4 @@
+import { vesaConflictFor } from "../lib/vesaModelLookup.mjs";
 import { useEffect, useMemo, useReducer, useRef, useState } from "react";
 import { ArrowLeft, ArrowRight, ArrowsClockwise, ArrowsVertical, CaretDown, CheckCircle, Info, PushPin, Ruler } from "@phosphor-icons/react";
 import { Brand } from "../components/Brand.jsx";
@@ -89,7 +90,8 @@ export function GuidedSelectionPage({ catalog, embedded = false }) {
   const brandOptions = useMemo(() => getGuidedBrandOptions(catalog.models), [catalog.models]);
   const modelOptions = useMemo(() => getGuidedModelOptions(catalog.models, state.brand), [catalog.models, state.brand]);
   const selectedModel = useMemo(() => findGuidedModel(catalog.models, state.brand, state.modelId), [catalog.models, state.brand, state.modelId]);
-  const compatibility = useCompatibility(selectedModel && state.mechanism ? selectedModel : null, catalog.mounts, state.mechanism ?? "any", compatibilityAttempt);
+  const disputed = Boolean(vesaConflictFor(selectedModel));
+  const compatibility = useCompatibility(!disputed && selectedModel && state.mechanism ? selectedModel : null, catalog.mounts, state.mechanism ?? "any", compatibilityAttempt);
   const compatible = useMemo(() => rankCompatibilityMatches(verifiedCompatibilityMatches(compatibility.matches)), [compatibility.matches]);
   const selectedMatch = compatible.find((match) => match.mount.id === state.mountId) ?? null;
   const selectedMount = selectedMatch?.mount ?? null;
@@ -137,6 +139,7 @@ export function GuidedSelectionPage({ catalog, embedded = false }) {
   const [heading, description] = STEP_COPY[state.step];
   function advance(event) {
     event?.preventDefault();
+    if (disputed) return;
     dispatch({ type: "advance" });
   }
 
@@ -163,7 +166,7 @@ export function GuidedSelectionPage({ catalog, embedded = false }) {
               <div className={state.step === 1 ? "mt-5 grid gap-8 xl:grid-cols-[minmax(0,1fr)_minmax(19rem,0.72fr)] xl:gap-12" : "mt-7"}>
                 <div className="relative z-20 min-w-0" data-analytics-tool="installation_kit" data-analytics-events="input change">
                   {state.step === 1 ? <BrandStep brand={state.brand} brandOptions={brandOptions} onChange={(value) => dispatch({ type: "set-brand", value })} onSubmit={advance} /> : null}
-                  {state.step === 2 ? <ModelStep brand={state.brand} modelId={state.modelId} modelOptions={modelOptions} onChange={(value) => dispatch({ type: "set-model", value })} onSubmit={advance} /> : null}
+                  {state.step === 2 ? <ModelStep disputed={disputed} brand={state.brand} modelId={state.modelId} modelOptions={modelOptions} onChange={(value) => dispatch({ type: "set-model", value })} onSubmit={advance} /> : null}
                   {state.step === 3 ? <WallProfileStep onChange={(value) => dispatch({ type: "set-wall-profile", value })} value={state.wallProfile} /> : null}
                   {state.step === 4 ? <ChoiceGrid label="Механизм кронштейна" onChange={(value) => dispatch({ type: "set-mechanism", value })} options={mechanisms} value={state.mechanism} /> : null}
                   {state.step === 5 ? <MountChoiceStep compatibility={compatibility} matches={compatible} onChange={(value) => dispatch({ type: "set-mount", value })} onRetry={() => setCompatibilityAttempt((value) => value + 1)} value={state.mountId} /> : null}
@@ -197,8 +200,15 @@ function BrandStep({ brand, brandOptions, onChange, onSubmit }) {
   return <form data-guided-brand-step="true" onSubmit={onSubmit}><label className="block font-display text-lg font-bold" htmlFor="guided-tv-brand">Марка телевизора</label><div className="mt-3 grid gap-3 lg:grid-cols-[minmax(0,1fr)_auto]"><Select id="guided-tv-brand" onChange={onChange} value={brand}><option value="">Выберите марку</option>{brandOptions.map((option) => <option key={option.brand} value={option.brand}>{option.brand} — {option.count} {pluralizeRu(option.count, "модель", "модели", "моделей")}</option>)}</Select><button className="primary-button w-full lg:w-auto" data-kit-primary-action="true" disabled={!brand} type="submit">Дальше: модель <ArrowRight aria-hidden="true" /></button></div><p className="mt-3 text-sm text-muted">Марки нет в списке? Пока не будем угадывать совместимость.</p></form>;
 }
 
-function ModelStep({ brand, modelId, modelOptions, onChange, onSubmit }) {
-  return <form data-guided-model-step="true" onSubmit={onSubmit}><label className="block font-display text-lg font-bold" htmlFor="guided-tv-model">Модель телевизора</label><div className="mt-3 grid gap-3 lg:grid-cols-[minmax(0,1fr)_auto]"><Select id="guided-tv-model" onChange={onChange} value={modelId ?? ""}><option value="">Выберите</option>{modelOptions.map((model) => <option key={model.id} value={model.id}>{model.title}</option>)}</Select><button className="primary-button w-full lg:w-auto" data-kit-primary-action="true" disabled={!modelId} type="submit">Проверить стену <ArrowRight aria-hidden="true" /></button></div><p className="mt-3 font-mono text-xs text-muted" data-guided-model-count={modelOptions.length}>{modelOptions.length} проверенных моделей марки {brand}</p></form>;
+function ModelStep({ disputed, brand, modelId, modelOptions, onChange, onSubmit }) {
+  return <form data-guided-model-step="true" onSubmit={onSubmit}><label className="block font-display text-lg font-bold" htmlFor="guided-tv-model">Модель телевизора</label><div className="mt-3 grid gap-3 lg:grid-cols-[minmax(0,1fr)_auto]"><Select id="guided-tv-model" onChange={onChange} value={modelId ?? ""}><option value="">Выберите</option>{modelOptions.map((model) => <option key={model.id} value={model.id}>{model.title}</option>)}</Select><button className="primary-button w-full lg:w-auto" data-kit-primary-action="true" disabled={!modelId || disputed} type="submit">Проверить стену <ArrowRight aria-hidden="true" /></button></div>
+    {disputed ? (
+      <p className="mt-4 border-l-4 border-action pl-4" role="alert">
+        Данные о расстоянии между отверстиями (VESA) расходятся. Автоподбор для этой модели остановлен.{" "}
+        <a className="text-action underline" href={`/modeli/${modelId}/`}>Что сверить на телевизоре</a>
+      </p>
+    ) : null}
+    <p className="mt-3 font-mono text-xs text-muted" data-guided-model-count={modelOptions.length}>{modelOptions.length} проверенных моделей марки {brand}</p></form>;
 }
 
 function Select({ children, id, onChange, value }) {

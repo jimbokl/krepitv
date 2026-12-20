@@ -34,7 +34,8 @@ pub struct Evidence {
 pub struct ScrewGroup {
     pub location: String,
     pub thread: String,
-    pub length_mm: f64,
+    // Engagement depth is not a screw length. Only an explicit total length can verify a group.
+    pub length_mm: Option<f64>,
     pub quantity: u32,
 }
 
@@ -304,8 +305,9 @@ fn evidence_is_valid(evidence: &Evidence) -> bool {
 fn screw_group_is_valid(group: &ScrewGroup) -> bool {
     !group.location.trim().is_empty()
         && matches!(group.thread.as_str(), "M4" | "M5" | "M6" | "M8")
-        && group.length_mm.is_finite()
-        && (1.0..=200.0).contains(&group.length_mm)
+        && group
+            .length_mm
+            .is_some_and(|length| (1.0..=200.0).contains(&length))
         && (1..=8).contains(&group.quantity)
 }
 
@@ -809,7 +811,8 @@ pub fn build_installation_kit(input: &InstallationKitInput) -> Result<Installati
         model_id: input.model.id.clone(),
         mount_id: input.mount.id.clone(),
         overall_status: checklist_status,
-        market_eligible: compatibility.status == KitSectionStatus::Verified
+        market_eligible: checklist_status != KitSectionStatus::Blocked
+            && compatibility.status == KitSectionStatus::Verified
             && cables
                 .clearance
                 .as_ref()
@@ -865,7 +868,7 @@ mod tests {
             screw_groups: vec![ScrewGroup {
                 location: "Верхний ряд".into(),
                 thread: "M6".into(),
-                length_mm: 16.0,
+                length_mm: Some(16.0),
                 quantity: 2,
             }],
             screw_evidence: Some(Evidence {
@@ -942,6 +945,27 @@ mod tests {
                 spare_length_cm: Some(30.0),
                 connector_clearance: None,
             },
+        }
+    }
+
+    #[test]
+    fn incomplete_screw_groups_do_not_block_plan_or_invent_length() {
+        for fields in [
+            serde_json::json!({"length_unknown": true}),
+            serde_json::json!({"engagement_min_mm": 9.5, "engagement_max_mm": 11.5}),
+        ] {
+            let mut input = base_input();
+            let mut group = serde_json::to_value(&input.model.screw_groups[0]).unwrap();
+            let object = group.as_object_mut().unwrap();
+            object.remove("length_mm");
+            object.extend(fields.as_object().unwrap().clone());
+            input
+                .model
+                .screw_groups
+                .push(serde_json::from_value(group).unwrap());
+            let plan = build_installation_kit(&input).unwrap();
+            assert_eq!(plan.screws.status, KitSectionStatus::NeedsCheck);
+            assert!(plan.screws.groups.is_empty());
         }
     }
 

@@ -1902,24 +1902,42 @@ fn build_compatibility_graph(models: &[TvModel], mounts: &[Mount]) -> Vec<Compat
             model_mount_matches(tv, mounts)
                 .into_iter()
                 .filter(|matched| matched.compatible)
-                .map(move |matched| CompatibilityEdge {
-                    tv_id: tv.id.clone(),
-                    mount_id: matched.mount.id,
-                    fit_status: matched.fit_status,
-                    compatible: matched.compatible,
-                    score: matched.score,
-                    reasons: matched.reasons,
-                    warnings: matched.warnings,
-                    required_load_kg: matched.required_load_kg,
+                .map(move |mut matched| {
+                    // A numeric match is only a candidate until conflicting manuals agree.
+                    if tv
+                        .wall_mount_screws
+                        .as_ref()
+                        .and_then(|v| v.vesa_conflict.as_ref())
+                        .is_some()
+                    {
+                        if matched.fit_status == "verified-fit" {
+                            matched.fit_status = "source-conflict".into();
+                        }
+                        matched.reasons.clear();
+                        matched.warnings.push(
+                            "Источники расходятся по VESA. Сверьте отверстия на телевизоре.".into(),
+                        );
+                    }
+                    CompatibilityEdge {
+                        tv_id: tv.id.clone(),
+                        mount_id: matched.mount.id,
+                        fit_status: matched.fit_status,
+                        compatible: matched.compatible,
+                        score: matched.score,
+                        reasons: matched.reasons,
+                        warnings: matched.warnings,
+                        required_load_kg: matched.required_load_kg,
+                    }
                 })
         })
         .collect()
 }
 
 fn is_indexable_model(model_id: &str, graph: &[CompatibilityEdge]) -> bool {
-    graph
-        .iter()
-        .any(|edge| edge.tv_id == model_id && edge.fit_status == "verified-fit")
+    graph.iter().any(|edge| {
+        edge.tv_id == model_id
+            && matches!(edge.fit_status.as_str(), "verified-fit" | "source-conflict")
+    })
 }
 
 fn is_indexable_mount(mount_id: &str, graph: &[CompatibilityEdge]) -> bool {
@@ -1941,6 +1959,7 @@ fn fit_label(value: &str) -> &'static str {
     match value {
         "verified-fit" => "подходит по трём проверкам",
         "conditional-fit" => "подходит условно",
+        "source-conflict" => "нужно сверить VESA",
         _ => "не подходит",
     }
 }
@@ -2451,7 +2470,7 @@ fn model_page_body(
     };
     let show_market_route = market_tip.is_some() && verified_count > 0 && vesa_conflict.is_none();
     static MARKET_OFFER_EXCLUSIONS: OnceLock<BTreeMap<String, Vec<String>>> = OnceLock::new();
-    let excluded_market_urls = MARKET_OFFER_EXCLUSIONS
+    let excluded_cards = MARKET_OFFER_EXCLUSIONS
         .get_or_init(|| {
             serde_json::from_str(include_str!(
                 "../../../data/affiliate/model-offer-exclusions.json"
@@ -2489,8 +2508,16 @@ fn model_page_body(
                 && placement.model_path == format!("/modeli/{}/", tv.id)
                 && (1..=3).contains(&placement.rank)
                 && placement.placement_id == placement.offer.id
-                && !excluded_market_urls
-                    .is_some_and(|urls| urls.contains(&placement.offer.market_source_url))
+                && !excluded_cards.is_some_and(|ids| {
+                    let url = placement
+                        .offer
+                        .market_source_url
+                        .split(['?', '#'])
+                        .next()
+                        .unwrap_or("");
+                    let card = url.trim_end_matches('/').rsplit('/').next().unwrap_or("");
+                    ids.iter().any(|id| id == "*" || id == card)
+                })
                 && vesa_conflict.is_none()
                 && is_publishable_affiliate_offer(&placement.offer, affiliate_now_seconds)
                 && matches.iter().any(|matched| {
@@ -2914,7 +2941,13 @@ fn mount_page_body(
         .collect::<Vec<_>>();
     let conditional_rows = graph
         .iter()
-        .filter(|edge| edge.mount_id == mount.id && edge.fit_status == "conditional-fit")
+        .filter(|edge| {
+            edge.mount_id == mount.id
+                && matches!(
+                    edge.fit_status.as_str(),
+                    "conditional-fit" | "source-conflict"
+                )
+        })
         .filter_map(&television_row)
         .collect::<Vec<_>>();
     let verified_count = verified_rows.len();
@@ -2930,7 +2963,7 @@ fn mount_page_body(
         let conditional_rows =
             brand_catalog_html(conditional_rows, "Моделей", "div", "border-b border-line");
         format!(
-            "<section class=\"mt-7 border-y-2 border-action py-5\"><h3 class=\"font-display text-2xl font-extrabold text-action\">Кандидаты после проверки диагонали</h3><p class=\"mt-2 max-w-3xl text-muted\">VESA и нагрузка совпали, но паспортный диапазон диагонали требует ручной проверки геометрии пластины.</p><div class=\"mt-4\">{conditional_rows}</div></section>"
+            "<section class=\"mt-7 border-y-2 border-action py-5\"><h3 class=\"font-display text-2xl font-extrabold text-action\">Требуют ручной проверки</h3><p class=\"mt-2 max-w-3xl text-muted\">Сверьте указанные для каждой модели ограничения по диагонали или расстоянию между отверстиями.</p><div class=\"mt-4\">{conditional_rows}</div></section>"
         )
     };
     let distance = if (mount.wall_distance_min_mm - mount.wall_distance_max_mm).abs() < f64::EPSILON
@@ -6635,7 +6668,8 @@ fn validate_commercial_profiles(
         let verified_count = graph
             .iter()
             .filter(|edge| {
-                edge.fit_status == "verified-fit"
+                (edge.fit_status == "verified-fit"
+                    || (profile.entity_kind == "model" && edge.fit_status == "source-conflict"))
                     && match profile.entity_kind.as_str() {
                         "model" => edge.tv_id == profile.entity_id,
                         "mount" => edge.mount_id == profile.entity_id,
@@ -8409,7 +8443,8 @@ mod tests {
         let checked_at = "2026-12-07T12:00:00Z";
         for (model_id, rank, mount_id, should_display) in [
             ("tcl-55c6k", 2, "kromax-dix-18", true),
-            ("hisense-65u7s", 3, "kromax-flat-4", true),
+            ("hisense-65u7s", 3, "kromax-flat-4", false),
+            ("tcl-55c6k", 3, "kromax-flat-4", true),
             ("tcl-43p7l", 3, "holder-lcds-5066", false),
         ] {
             let tv = models.iter().find(|tv| tv.id == model_id).unwrap();
@@ -8417,6 +8452,8 @@ mod tests {
             let offer_id = format!("model-{model_id}-r{rank:02}-{mount_id}");
             let source_url = if mount_id == "holder-lcds-5066" {
                 "https://market.yandex.ru/card/kronshteyn-dlya-televizora-holder-lcds-5066-chernyy-22-42-maks30kg-nastennyy-povorot-i-naklon/103193855557"
+            } else if mount_id == "kromax-flat-4" {
+                "https://market.yandex.ru/card/flat-4/103196138017"
             } else {
                 "https://market.yandex.ru/card/example/123"
             };

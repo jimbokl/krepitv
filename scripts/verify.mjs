@@ -781,7 +781,7 @@ for (const profile of commercialProfiles) {
   });
   const verifiedCount = compatibilityEdges.filter(
     (edge) =>
-      edge.fit_status === "verified-fit" &&
+      (edge.fit_status === "verified-fit" || (profile.entity_kind === "model" && edge.fit_status === "source-conflict")) &&
       (profile.entity_kind === "model"
         ? edge.tv_id === profile.entity_id
         : edge.mount_id === profile.entity_id),
@@ -1153,7 +1153,7 @@ for (const edge of compatibilityEdges) {
   if (!mounts.some((mount) => mount.id === edge.mount_id)) {
     throw new Error(`Граф ссылается на неизвестный кронштейн ${edge.mount_id}`);
   }
-  if (!edge.compatible || !["verified-fit", "conditional-fit"].includes(edge.fit_status)) {
+  if (!edge.compatible || !["verified-fit", "conditional-fit", "source-conflict"].includes(edge.fit_status)) {
     throw new Error(`Граф содержит неизвестный статус ${edge.fit_status}`);
   }
 }
@@ -1161,6 +1161,12 @@ for (const model of models) {
   const verifiedEdges = compatibilityEdges.filter(
     (edge) => edge.tv_id === model.id && edge.compatible && edge.fit_status === "verified-fit",
   );
+  if (model.wall_mount_screws?.vesa_conflict) {
+    if (verifiedEdges.length || !compatibilityEdges.some((edge) => edge.tv_id === model.id && edge.fit_status === "source-conflict")) {
+      throw new Error(`При конфликте VESA разрешены только кандидаты для сверки: ${model.id}`);
+    }
+    continue;
+  }
   if (verifiedEdges.length < 2) {
     throw new Error(
       `Проверенная модель должна иметь минимум два подтверждённых кронштейна: ${model.id} (${verifiedEdges.length})`,
@@ -1767,7 +1773,7 @@ for (const model of models) {
     .map((edge) => edge.mount_id);
   const vesaConflict = Boolean(model.wall_mount_screws?.vesa_conflict);
   if (
-    verifiedMountIds.length < 2
+    (!vesaConflict && verifiedMountIds.length < 2)
     || !html.includes("data-page-kind=\"model\"")
     || (!vesaConflict && !html.includes(`VESA ${model.vesa_width_mm}×${model.vesa_height_mm}`))
     || (vesaConflict && !html.includes("VESA нужно проверить"))
@@ -1796,7 +1802,7 @@ for (const record of marketModelsManifest.records) {
     const mountHeading = verifiedModel?.wall_mount_screws?.vesa_conflict
       ? "Кронштейны для проверки"
       : "Подходящие кронштейны";
-    if (!verifiedModel || !hasVerifiedMount || !html.includes(mountHeading)) {
+    if (!verifiedModel || (!hasVerifiedMount && !verifiedModel.wall_mount_screws?.vesa_conflict) || !html.includes(mountHeading)) {
       throw new Error(`Наблюдение Маркета не ведёт на полноценную проверенную модель: ${record.record_id}`);
     }
     continue;
@@ -2480,7 +2486,7 @@ for (const model of models) {
     throw new Error(`Ссылка на предложения и её цель не согласованы: ${route}`);
   }
   const indexable = compatibilityEdges.some(
-    (edge) => edge.tv_id === model.id && edge.fit_status === "verified-fit",
+    (edge) => edge.tv_id === model.id && ["verified-fit", "source-conflict"].includes(edge.fit_status),
   );
   const robots = metaContent(htmlByRoute.get(route), "robots");
   if (indexable && (/\bnoindex\b/i.test(robots) || !sitemapPaths.has(route))) {

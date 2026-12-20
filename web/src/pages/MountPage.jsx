@@ -61,7 +61,7 @@ export function MountPage({ catalog, mountId }) {
     (edge) => edge.fit_status === "verified-fit",
   );
   const conditionalModels = compatibleModels.filter(
-    (edge) => edge.fit_status === "conditional-fit",
+    (edge) => edge.fit_status === "conditional-fit" || edge.fit_status === "source-conflict",
   );
   const contextLinks = mountContextLinks(mount);
   const commercialProfile = selectCommercialProfile(catalog.commercialProfiles, {
@@ -223,10 +223,10 @@ export function MountPage({ catalog, mountId }) {
                   <WarningCircle aria-hidden="true" className="size-10 shrink-0 text-action" weight="fill" />
                   <div>
                     <h2 className="font-display text-2xl font-extrabold text-action sm:text-3xl">
-                      Кандидаты после проверки диагонали
+                      Требуют ручной проверки
                     </h2>
                     <p className="mt-2 text-sm leading-relaxed text-muted">
-                      VESA и нагрузка совпали, но паспортный диапазон диагонали требует ручной проверки геометрии пластины.
+                      Сверьте указанные для каждой модели ограничения по диагонали или расстоянию между отверстиями.
                     </p>
                   </div>
                 </div>
@@ -293,7 +293,7 @@ function ModelRows({ conditional = false, items }) {
                   <div>
                     <h3 className="font-display text-2xl font-extrabold">{model.title}</h3>
                     <p className="mt-1 text-sm text-muted">
-                      {conditional ? "VESA и нагрузка совпали; диагональ требует проверки" : "Подходит по VESA, нагрузке и диагонали"}
+                      {model.wall_mount_screws?.vesa_conflict ? "Сначала уточните VESA по месту" : conditional ? "Диагональ требует проверки" : "Подходит по VESA, нагрузке и диагонали"}
                     </p>
                     <p className="mt-2 font-mono text-xs">VESA {model.vesa_width_mm}×{model.vesa_height_mm} мм · {formatNumber(model.weight_kg)} кг {modelWeightSuffix(model)}</p>
                     {conditional && warnings.length ? (

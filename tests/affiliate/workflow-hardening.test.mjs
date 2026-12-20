@@ -105,7 +105,10 @@ test("affiliate workflow is scheduled with pinned actions and one scoped OAuth s
     /install -d -m 700 \.private[\s\S]*?affiliate:check-market/,
   );
   assert.match(workflow, /GH_TOKEN:\s*\$\{\{\s*github\.token\s*\}\}/);
-  assert.match(workflow, /gh auth setup-git\s*\n\s*git push origin HEAD:main/);
+  assert.match(workflow, /gh auth setup-git[\s\S]*?for delay in 0 10 30[\s\S]*?if git push origin HEAD:main; then/);
+  assert.doesNotMatch(workflow, /git push .*--force/);
+  assert.match(workflow, /actions: read/);
+  assert.match(workflow, /upload-pages-artifact@[\s\S]*?actions\/runs\/\$GITHUB_RUN_ID\/artifacts\?name=github-pages[\s\S]*?deploy-pages@/);
   assert.match(workflow, /affiliate:validate-hubs/);
   assert.match(workflow, /affiliate:check-hubs/);
   assert.match(workflow, /affiliate:publish-hub-snapshot/);

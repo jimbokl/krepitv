@@ -18,6 +18,7 @@ jobs:
       name: github-pages
     permissions:
       contents: write
+      actions: read
       pages: write
       id-token: write
     if: github.repository == 'jimbokl/krepitv' && github.ref == 'refs/heads/main'
@@ -182,8 +183,15 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "chore: rebuild verified Market offers [skip ci]"
           gh auth setup-git
-          git push origin HEAD:main
-          echo "changed=true" >> "$GITHUB_OUTPUT"
+          # Only ordinary fast-forward pushes. A concurrent change to main must win.
+          for delay in 0 10 30; do
+            sleep "$delay"
+            if git push origin HEAD:main; then
+              echo "changed=true" >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+          done
+          exit 1
 
       - name: Настроить GitHub Pages
         if: steps.commit.outputs.changed == 'true'
@@ -194,6 +202,23 @@ jobs:
         uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
         with:
           path: docs
+
+      - name: Дождаться появления сборки Pages в API
+        if: steps.commit.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          for delay in 0 3 6 12 24 30; do
+            sleep "$delay"
+            if gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts?name=github-pages" \
+              --jq '.artifacts[] | select(.expired == false and .name == "github-pages") | .id' | grep -Eq '^[0-9]+$'; then
+              exit 0
+            fi
+          done
+          echo "::error::Сборка Pages отсутствует в API текущего запуска"
+          exit 1
 
       - name: Опубликовать изменившийся production artifact
         if: steps.commit.outputs.changed == 'true'

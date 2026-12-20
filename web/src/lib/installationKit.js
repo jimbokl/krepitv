@@ -206,6 +206,9 @@ export function buildInstallationKitInput(values) {
   if (!values?.model || !values?.mount) {
     throw new Error("Выберите точную модель телевизора и кронштейн.");
   }
+  if (values.model.wall_mount_screws?.vesa_conflict) {
+    throw new Error("Источники расходятся по VESA. Сверьте отверстия на телевизоре с инструкцией.");
+  }
   const model = buildModel(values.model, values.modelPortPassport);
   const cables = values.cables ?? {};
   return {
