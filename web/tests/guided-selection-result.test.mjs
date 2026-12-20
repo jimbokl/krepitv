@@ -228,6 +228,20 @@ test("проверенный комплект показывает ровно о
       compliance_mode: "non_ad_storefront",
       creative: null,
     };
+    const { QuickMountList } = await vite.ssrLoadModule("/src/components/installation-kit/QuickMountChoices.jsx");
+    const mount = { id: offer.entity_id, title: offer.title, mechanism: "full-motion", max_load_kg: 40, wall_distance_min_mm: 60 };
+    const model = { title: "Тест", diagonal_inches: 55, vesa_width_mm: 200, vesa_height_mm: 200 };
+    const quick = (item) => renderToStaticMarkup(React.createElement(QuickMountList, {
+      model, choices: [{mount, offer: item}],
+    }));
+    const live = quick({ ...offer, id: "mount-test" });
+    assert.equal((live.match(/href="https:\/\/market\.yandex\.ru/g) ?? []).length, 1);
+    assert.ok(live.includes('data-affiliate-placement-id="mount-test"'));
+    assert.ok(live.includes('rel="sponsored nofollow noopener noreferrer"'));
+    assert.ok(live.includes('Партнёрская ссылка'));
+    assert.ok(!quick(null).includes("market.yandex.ru"));
+    assert.ok(!quick({ ...offer, checked_at: "2001-01-01T00:00:00Z" }).includes("market.yandex.ru"));
+    assert.ok(quick(null).includes(offer.title));
     const verified = { status: "verified", warnings: [] };
     const plan = {
       overall_status: "verified",

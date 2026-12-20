@@ -122,10 +122,10 @@ test("interaction URL requests only controlled goal-parameter levels", () => {
   });
   assert.equal(
     url.searchParams.get("metrics"),
-    "ym:s:goal104reaches",
+    "ym:ep:eventsNumber",
   );
-  assert.match(url.searchParams.get("dimensions"), /goal104paramsLevel1/u);
-  assert.equal(url.searchParams.has("filters"), false);
+  assert.match(url.searchParams.get("dimensions"), /ym:ep:eventParamsLevel1/u);
+  assert.equal(url.searchParams.get("filters"), "ym:ep:actionGoal==104");
 });
 
 test("tool usage URL запрашивает параметры событий только нужной цели", () => {
@@ -300,7 +300,7 @@ test("report keeps authoritative users total and strips source labels and token"
         data_lag: 0,
       });
     }
-    if (url.searchParams.get("dimensions")?.includes("goal104paramsLevel1")) {
+    if (url.searchParams.get("filters") === "ym:ep:actionGoal==104") {
       return response({
         totals: [3],
         data: [
@@ -394,12 +394,15 @@ test("report keeps authoritative users total and strips source labels and token"
   });
   assert.deepEqual(report.installation_kit_interactions, {
     breakdown_state: "available",
-    coverage: "Только контролируемые действия со сводкой монтажного комплекта",
-    total_reaches: 3,
+    coverage: "События этапов подбора и действий со сводкой по всем источникам",
+    parameter_events: 3,
     actions: {
       checks_opened: 2,
       cable_check_opened: 0,
       print_started: 1,
+      offers_ready: 0, matches_only: 0, no_match: 0, vesa_conflict: 0,
+      wall_step: 0, motion_step: 0, mount_step: 0, placement_step: 0,
+      match_error: 0, plan_error: 0,
     },
     revenue_interpretation: "not_revenue",
   });
@@ -546,7 +549,7 @@ test("parameter-event counts never replace or silently divide goal reaches", asy
     if (metric === "ym:s:goal105reaches" || metric === "ym:s:goal101reaches") {
       return response({ totals: [metric.includes("105") ? 1 : 0], data: [], sampled: false, sample_share: 1, data_lag: 0 });
     }
-    if (/paramsLevel/u.test(url.searchParams.get("dimensions") ?? "")) {
+    if (/paramsLevel|eventParamsLevel/u.test(url.searchParams.get("dimensions") ?? "")) {
       return response({ totals: [0], data: [], sampled: false, sample_share: 1, data_lag: 0 });
     }
     return response({ totals: [0, 0, 0, 0, 0, 0], data: [], sampled: false, sample_share: 1, data_lag: 0 });

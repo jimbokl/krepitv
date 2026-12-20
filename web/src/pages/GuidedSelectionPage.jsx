@@ -1,3 +1,5 @@
+import { QuickMountChoices } from "../components/installation-kit/QuickMountChoices.jsx";
+import { emitKitStage } from "../lib/installationKitInteraction.mjs";
 import { vesaConflictFor } from "../lib/vesaModelLookup.mjs";
 import { useEffect, useMemo, useReducer, useRef, useState } from "react";
 import { ArrowLeft, ArrowRight, ArrowsClockwise, ArrowsVertical, CaretDown, CheckCircle, Info, PushPin, Ruler } from "@phosphor-icons/react";
@@ -136,6 +138,19 @@ export function GuidedSelectionPage({ catalog, embedded = false }) {
     revealGuidedStep(resultRef.current);
   }, [kit.status, state.revision]);
 
+  useEffect(() => {
+    if (disputed) emitKitStage(window, "vesa_conflict");
+  }, [disputed]);
+  useEffect(() => {
+    const stage = [null, null, null, "wall_step", "motion_step", "mount_step", "placement_step"][state.step];
+    if (stage) emitKitStage(window, stage);
+  }, [state.step]);
+  useEffect(() => {
+    if (kit.status === "error") emitKitStage(window, "plan_error");
+    if (compatibility.status === "error") emitKitStage(window, "match_error");
+  }, [kit.status, compatibility.status]);
+
+  const compactModel = embedded && state.step === 2 && Boolean(selectedModel);
   const [heading, description] = STEP_COPY[state.step];
   function advance(event) {
     event?.preventDefault();
@@ -146,7 +161,7 @@ export function GuidedSelectionPage({ catalog, embedded = false }) {
   const shell = (
     <div className="mx-auto grid min-h-screen max-w-[1487px] content-start lg:grid-cols-[18.5rem_minmax(0,1fr)]" data-guided-selection-page="true" data-guided-selection-step={state.step} data-kit-shell="true">
           <aside className="self-start border-b border-line bg-panel px-5 py-3 lg:sticky lg:top-0 lg:h-screen lg:border-b-0 lg:border-r lg:px-8 lg:py-8">
-            <div className="flex items-center justify-between gap-3 lg:block"><Brand compact /><span className="font-mono text-xs text-muted lg:hidden">Шаг {state.step} из 6</span></div>
+            <div className="flex items-center justify-between gap-3 lg:block">{!embedded ? <Brand compact /> : null}<span className="font-mono text-xs text-muted lg:hidden">Шаг {state.step} из 6</span></div>
             <p className="mt-3 hidden max-w-48 text-sm leading-snug text-muted lg:block">От модели телевизора до безопасного плана установки</p>
             <div className="mt-5 hidden items-center gap-3 border-y border-line py-3 font-mono text-[0.68rem] uppercase leading-relaxed text-muted lg:flex" data-kit-ruler="true">
               <Ruler aria-hidden="true" className="size-5 shrink-0 text-action" />
@@ -159,14 +174,14 @@ export function GuidedSelectionPage({ catalog, embedded = false }) {
 
           <div className="min-w-0">
             <section className="border-b border-line px-5 py-6 sm:px-10 lg:px-12 lg:py-12" data-guided-step-content="true" data-kit-step-layout="true">
-              <div className="hidden lg:block"><Breadcrumbs items={[{ href: "/", label: "Главная" }, { label: "Подбор кронштейна" }]} /></div>
+              {!embedded ? <div className="hidden lg:block"><Breadcrumbs items={[{ href: "/", label: "Главная" }, { label: "Подбор кронштейна" }]} /></div> : null}
               <p className="hidden font-mono text-xs uppercase tracking-wide text-muted lg:block">Шаг {state.step} из 6</p>
-              <h1 className="mt-2 break-words font-display text-[clamp(2rem,5vw,4rem)] font-extrabold leading-[1.02] outline-none" ref={stepHeadingRef} tabIndex={-1}>{heading}{state.step === 2 && state.brand ? ` ${state.brand}` : ""}</h1>
-              <p className="mt-3 max-w-[900px] text-base leading-relaxed text-muted sm:text-lg">{description}</p>
-              <div className={state.step === 1 ? "mt-5 grid gap-8 xl:grid-cols-[minmax(0,1fr)_minmax(19rem,0.72fr)] xl:gap-12" : "mt-7"}>
+              <h1 className="mt-2 break-words font-display text-[clamp(2rem,5vw,4rem)] font-extrabold leading-[1.02] outline-none" ref={stepHeadingRef} tabIndex={-1}>{compactModel ? "Сверьте модель" : heading}{!compactModel && state.step === 2 && state.brand ? ` ${state.brand}` : ""}</h1>
+              {!compactModel ? <p className="mt-3 max-w-[900px] text-base leading-relaxed text-muted sm:text-lg">{description}</p> : null}
+              <div className={state.step === 1 ? "mt-5 grid gap-8 xl:grid-cols-[minmax(0,1fr)_minmax(19rem,0.72fr)] xl:gap-12" : compactModel ? "mt-3" : "mt-7"}>
                 <div className="relative z-20 min-w-0" data-analytics-tool="installation_kit" data-analytics-events="input change">
                   {state.step === 1 ? <BrandStep brand={state.brand} brandOptions={brandOptions} onChange={(value) => dispatch({ type: "set-brand", value })} onSubmit={advance} /> : null}
-                  {state.step === 2 ? <ModelStep disputed={disputed} brand={state.brand} modelId={state.modelId} modelOptions={modelOptions} onChange={(value) => dispatch({ type: "set-model", value })} onSubmit={advance} /> : null}
+                  {state.step === 2 ? <ModelStep compact={compactModel} model={selectedModel} catalog={catalog} disputed={disputed} brand={state.brand} modelId={state.modelId} modelOptions={modelOptions} onChange={(value) => dispatch({ type: "set-model", value })} onSubmit={advance} /> : null}
                   {state.step === 3 ? <WallProfileStep onChange={(value) => dispatch({ type: "set-wall-profile", value })} value={state.wallProfile} /> : null}
                   {state.step === 4 ? <ChoiceGrid label="Механизм кронштейна" onChange={(value) => dispatch({ type: "set-mechanism", value })} options={mechanisms} value={state.mechanism} /> : null}
                   {state.step === 5 ? <MountChoiceStep compatibility={compatibility} matches={compatible} onChange={(value) => dispatch({ type: "set-mount", value })} onRetry={() => setCompatibilityAttempt((value) => value + 1)} value={state.mountId} /> : null}
@@ -200,15 +215,37 @@ function BrandStep({ brand, brandOptions, onChange, onSubmit }) {
   return <form data-guided-brand-step="true" onSubmit={onSubmit}><label className="block font-display text-lg font-bold" htmlFor="guided-tv-brand">Марка телевизора</label><div className="mt-3 grid gap-3 lg:grid-cols-[minmax(0,1fr)_auto]"><Select id="guided-tv-brand" onChange={onChange} value={brand}><option value="">Выберите марку</option>{brandOptions.map((option) => <option key={option.brand} value={option.brand}>{option.brand} — {option.count} {pluralizeRu(option.count, "модель", "модели", "моделей")}</option>)}</Select><button className="primary-button w-full lg:w-auto" data-kit-primary-action="true" disabled={!brand} type="submit">Дальше: модель <ArrowRight aria-hidden="true" /></button></div><p className="mt-3 text-sm text-muted">Марки нет в списке? Пока не будем угадывать совместимость.</p></form>;
 }
 
-function ModelStep({ disputed, brand, modelId, modelOptions, onChange, onSubmit }) {
-  return <form data-guided-model-step="true" onSubmit={onSubmit}><label className="block font-display text-lg font-bold" htmlFor="guided-tv-model">Модель телевизора</label><div className="mt-3 grid gap-3 lg:grid-cols-[minmax(0,1fr)_auto]"><Select id="guided-tv-model" onChange={onChange} value={modelId ?? ""}><option value="">Выберите</option>{modelOptions.map((model) => <option key={model.id} value={model.id}>{model.title}</option>)}</Select><button className="primary-button w-full lg:w-auto" data-kit-primary-action="true" disabled={!modelId || disputed} type="submit">Проверить стену <ArrowRight aria-hidden="true" /></button></div>
-    {disputed ? (
-      <p className="mt-4 border-l-4 border-action pl-4" role="alert">
-        Данные о расстоянии между отверстиями (VESA) расходятся. Автоподбор для этой модели остановлен.{" "}
-        <a className="text-action underline" href={`/modeli/${modelId}/`}>Что сверить на телевизоре</a>
-      </p>
-    ) : null}
-    <p className="mt-3 font-mono text-xs text-muted" data-guided-model-count={modelOptions.length}>{modelOptions.length} проверенных моделей марки {brand}</p></form>;
+function ModelStep({ compact, model, catalog, disputed, brand, modelId, modelOptions, onChange, onSubmit }) {
+  return (
+    <form data-guided-model-step="true" onSubmit={onSubmit}>
+      <label className="block font-display text-lg font-bold" htmlFor="guided-tv-model">Модель телевизора</label>
+      <div className="mt-2 max-w-xl">
+        <Select id="guided-tv-model" onChange={onChange} value={modelId ?? ""}>
+          <option value="">Выберите</option>
+          {modelOptions.map((item) => <option key={item.id} value={item.id}>{item.title}</option>)}
+        </Select>
+      </div>
+      {!compact ? <p className="mt-2 font-mono text-xs text-muted" data-guided-model-count={modelOptions.length}>
+        {brand} · Моделей в каталоге {modelOptions.length}
+      </p> : null}
+      {disputed ? (
+        <p className="mt-4 border-l-4 border-action pl-4" role="alert">
+          Данные о расстоянии между отверстиями (VESA) расходятся. Автоподбор для этой модели остановлен.{" "}
+          <a className="text-action underline" href={`/modeli/${modelId}/`}>Что сверить на телевизоре</a>
+        </p>
+      ) : model ? (
+        <>
+          <QuickMountChoices key={model.id} model={model} catalog={catalog} />
+          <div className="mt-5 flex flex-wrap items-center gap-3">
+            <button className="secondary-button w-full sm:w-auto" data-kit-primary-action="true" type="submit">
+              Рассчитать монтаж <ArrowRight aria-hidden="true" />
+            </button>
+            <p className="text-sm text-muted">Проверить стену, высоту экрана и кабели</p>
+          </div>
+        </>
+      ) : null}
+    </form>
+  );
 }
 
 function Select({ children, id, onChange, value }) {

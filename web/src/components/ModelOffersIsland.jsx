@@ -1,6 +1,8 @@
+import { isMarketOfferExcludedForModel } from "../lib/affiliateOffer.mjs";
 import AffiliateOffer from "./AffiliateOffer.jsx";
 
 export function ModelOffersIsland({ offers, modelId }) {
+  if (isMarketOfferExcludedForModel(null, modelId)) return null;
   if (!offers.length) {
     return (
       <section className="border-b-2 border-ink py-8" aria-label="Предложения Яндекс Маркета" id="predlozheniya">

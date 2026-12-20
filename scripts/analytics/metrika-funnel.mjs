@@ -1,3 +1,4 @@
+import { KIT_STAGES } from "../../web/src/lib/installationKitInteraction.mjs";
 import { KNOWN_TOOL_IDS } from "../../web/src/lib/toolUsage.mjs";
 
 const DATA_ENDPOINT = "https://api-metrika.yandex.net/stat/v1/data";
@@ -12,6 +13,7 @@ const INSTALLATION_KIT_ACTIONS = Object.freeze([
   "checks_opened",
   "cable_check_opened",
   "print_started",
+  ...KIT_STAGES,
 ]);
 const SOURCE_IDS = new Set([
   "ad",
@@ -141,19 +143,7 @@ export function buildMetrikaInteractionUrl({ counterId, date1, date2, goalIds })
   if (!/^\d+$/.test(String(goalId ?? ""))) {
     throw new Error(`missing numeric goal id for ${INSTALLATION_KIT_INTERACTION_EVENT}`);
   }
-  const metric = `ym:s:goal${goalId}reaches`;
-  const url = new URL(DATA_ENDPOINT);
-  url.searchParams.set("ids", String(counterId));
-  url.searchParams.set("date1", date1);
-  url.searchParams.set("date2", date2);
-  url.searchParams.set("accuracy", "full");
-  url.searchParams.set("limit", "1000");
-  url.searchParams.set("dimensions", [1, 2, 3, 4, 5]
-    .map((level) => `ym:s:goal${goalId}paramsLevel${level}`)
-    .join(","));
-  url.searchParams.set("metrics", metric);
-  url.searchParams.set("sort", `-${metric}`);
-  return url;
+  return buildMetrikaToolUsageUrl({ counterId, date1, date2, goalId });
 }
 
 export function buildMetrikaToolUsageUrl({ counterId, date1, date2, goalId }) {
@@ -349,8 +339,8 @@ function interactionTotals(payload) {
   }
   return {
     breakdown_state: "available",
-    coverage: "Только контролируемые действия со сводкой монтажного комплекта",
-    total_reaches: payload.totals[0],
+    coverage: "События этапов подбора и действий со сводкой по всем источникам",
+    parameter_events: payload.totals[0],
     actions,
     revenue_interpretation: "not_revenue",
   };
@@ -598,7 +588,12 @@ function marketClickAttributionTotals(payload, placementAttributionIndex, goalId
     if (matchedVids.length !== 1) {
       throw new Error("Metrika market click attribution row matches multiple placements");
     }
-    const placement = placementAttributionIndex.get(matchedVids[0]);
+    const registered = placementAttributionIndex.get(matchedVids[0]);
+    // The wizard reuses a signed mount link. Its event path distinguishes
+    // clicks, but the partner's order report still identifies only the link.
+    const placement = eventPath === "/podbor/" && registered.surface === "mount_page"
+      ? { ...registered, surface: "guided_selection", landing_path: eventPath }
+      : registered;
     if (eventPath !== placement.landing_path) {
       suppressedParameterRows += 1;
       continue;
